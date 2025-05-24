@@ -1,0 +1,16 @@
+.app__header {
+  background-color: var(--color-black); /*cor de fundo*/
+}
+
+.app__header-h1 {
+  font-family: var(--font-base); /* fonte do título */
+  color: var(--color-golden); /* cor do título */
+  letter-spacing: 0.04em; /* espaçamento entre letras */
+  text-transform: uppercase; /* transforma o texto em maiúsculo */
+  line-height: 117px; /* altura da linha */
+  font-size: 90px; /* tamanho da fonte */
+}
+
+.app__header-img img {
+  width: 80%; /* largura da imagem */
+}

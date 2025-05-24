@@ -1,0 +1,78 @@
+import React, { useState } from 'react';
+//importar os icons para o menu hamburguer e o menu de restaurante
+import { GiHamburgerMenu } from 'react-icons/gi';
+import { MdOutlineRestaurantMenu } from 'react-icons/md';
+//importar as imagens
+import images from '../../constants/images';
+//importar o css para a navbar
+import './Navbar.css';
+
+const Navbar = () => {
+  const [toggleMenu, setToggleMenu] = useState(false);
+  return (
+    <nav className="app__navbar">
+      <div class="app__navbar-logo">
+        <img src={images.gericht} alt="app logo" />
+        {/*gerich é o nome da imagem; p__opensans é a classe que estiliza o texto*/}
+      </div>
+      <ul className="app__navbar-links">
+        <li className="p__opensans">
+          <a href="#home">Home</a>
+        </li>
+        <li className="p__opensans">
+          <a href="#about">About</a>
+        </li>
+        <li className="p__opensans">
+          <a href="#menu">Menu</a>
+        </li>
+        <li className="p__opensans">
+          <a href="#awards">Awards</a>
+        </li>
+      </ul>
+      <div class="app__navbar-login">
+        <a href="#login" className="p__opensans">
+          Log In / Register
+        </a>
+        {/*usado para criar espaço (se colocar um br faz a mesma coisa !? - faz a quebra mas não dá para estilizar*/}
+        <div />
+        {/*href aparece / que direciona para a home page*/}
+        <a href="/" className="p__opensans">
+          Book Table
+        </a>
+      </div>
+      {/*app__navbar-smallscreen navbar for small devices*/}
+      <div class="app__navbar-smallscreen">
+        <GiHamburgerMenu
+          color="#fff"
+          fontSize={27}
+          onClick={() => setToggleMenu(true)}
+        />
+
+        {toggleMenu && (
+          <div className="app__navbar-smallscreen_overlay flex__center slide-bottom">
+            <MdOutlineRestaurantMenu
+              fontSize={27}
+              className="overlay__close"
+              onClick={() => setToggleMenu(false)}
+            />
+            <ul className="app__navbar-smallscreen_links">
+              <li className="p__opensans">
+                <a href="#home">Home</a>
+              </li>
+              <li className="p__opensans">
+                <a href="#about">About</a>
+              </li>
+              <li className="p__opensans">
+                <a href="#menu">Menu</a>
+              </li>
+              <li className="p__opensans">
+                <a href="#awards">Awards</a>
+              </li>
+            </ul>
+          </div>
+        )}
+      </div>
+    </nav>
+  );
+};
+export default Navbar;

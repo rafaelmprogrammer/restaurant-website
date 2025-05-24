@@ -1,0 +1,137 @@
+.app__navbar {
+  width: 100%;
+  display: flex; /*position the elements*/
+  justify-content: space-between; /*position the first element on the left and the second oh the right*/
+  align-items: center; /*alinhamento vertical*/
+  background-color: var(
+    --color-black
+  ); /*variável para a cor de fundo que está no index.css*/
+
+  padding: 1rem 2rem; /*espaçamento interno*/
+}
+
+.app__navbar-logo {
+  display: flex; /*position the elements*/
+  justify-content: flex-start; /*aparece no inicio*/
+  align-items: center; /*alinhamento vertical*/
+}
+
+.app__navbar-logo img {
+  width: 150px; /*tamanho do logo*/
+}
+
+.app__navbar-links {
+  flex: 1; /*para ocupar o espaço restante*/
+  display: flex; /*position the elements*/
+  justify-content: center; /*aparece no meio*/
+  align-items: center; /*alinhamento vertical*/
+
+  list-style: none; /*remove os pontos da lista*/
+}
+
+.app__navbar-links li {
+  margin: 0 1rem; /*espaçamento entre os elementos*/
+  cursor: pointer; /*aparece a mãozinha quando passa o mouse - indicação ao utilizador que é um elemento clicável*/
+}
+
+.app__navbar-links li:hover {
+  color: var(--color-grey); /*muda a cor quando passa o mouse*/
+}
+
+.app__navbar-login {
+  display: flex; /*position the elements*/
+  justify-content: flex-end; /*aparece no fim*/
+  align-items: center; /*alinhamento vertical*/
+}
+
+.app__navbar-login a {
+  margin: 0 1rem; /*espaçamento entre os elementos*/
+  text-decoration: none; /*remove o sublinhado*/
+  transition: 0.5s ease; /*transição suave*/
+}
+
+.app__navbar-login a:hover {
+  border-bottom: 1px solid var(--color-golden); /*muda a cor quando passa o mouse*/
+}
+
+.app__navbar-login div {
+  width: 1px; /*tamanho da linha*/
+  height: 30px; /*tamanho da linha*/
+  background-color: var(--color-grey); /*cor da linha*/
+}
+
+.app__navbar-smallscreen {
+  display: none; /*esconde o menu*/
+}
+
+.app__navbar-smallscreen_overlay {
+  position: fixed; /*posição fixa*/
+  /*aparecer no ecrã inteiro*/
+  top: 0; /*topo*/
+  left: 0; /*esquerda*/
+  width: 100%; /*largura total*/
+  height: 100vh; /*altura total*/
+
+  background-color: var(--color-black); /*cor de fundo com opacidade*/
+  transition: 0.5s ease; /*transição suave*/
+
+  flex-direction: column; /*direção dos elementos*/
+  z-index: 5; /*posição acima dos outros elementos*/
+}
+
+.app__navbar-smallscreen_overlay .overlay__close {
+  font-size: 27px; /*tamanho da letra*/
+  color: var(--color-golden); /*cor da letra*/
+  cursor: pointer; /*aparece a mãozinha quando passa o mouse - indicação ao utilizador que é um elemento clicável*/
+
+  position: absolute; /*posição absoluta*/
+  top: 20px; /*distância do topo*/
+  right: 20px; /*distância da direita*/
+}
+
+.app__navbar-smallscreen_links {
+  list-style: none; /*remove os pontos da lista*/
+}
+
+.app__navbar-smallscreen_links li {
+  margin: 2rem; /*espaçamento entre os elementos*/
+  cursor: pointer; /*aparece a mãozinha quando passa o mouse - indicação ao utilizador que é um elemento clicável*/
+  color: var(--color-golden); /*cor da letra*/
+  font-size: 2rem; /*tamanho da letra*/
+  text-align: center; /*alinhamento do texto*/
+  font-family: var(--font-base); /*fonte do texto*/
+}
+
+.app__navbar-smallscreen_links li:hover {
+  color: var(--color-white); /*muda a cor quando passa o mouse*/
+}
+
+@media screen and (max-width: 2000px) {
+  .app__navbar-logo img {
+    width: 210px; /*tamanho do logo*/
+  }
+}
+
+@media screen and (max-width: 1150px) {
+  .app__navbar-links {
+    display: none; /*esconde o menu em navbar*/
+  }
+
+  .app__navbar-smallscreen {
+    display: flex; /*mostra o menu do hamburguer menu*/
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .app__navbar {
+    padding: 1rem; /*espaçamento interno*/
+  }
+
+  .app__navbar-login {
+    display: none; /*esconde o menu em navbar*/
+  }
+
+  .app__navbar-logo img {
+    width: 110px; /*tamanho do logo*/
+  }
+}
