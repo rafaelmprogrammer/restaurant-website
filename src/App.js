@@ -8,6 +8,7 @@ import Reservations from './pages/reservations';
 
 import './App.css';
 import Navbar from './components/Navbar/Navbar';
+import Footer from './container/Footer/Footer';
 
 const App = () => (
   <div>
@@ -21,6 +22,7 @@ const App = () => (
         <Route path="/reservations" element={<Reservations />} />
         
       </Routes>
+      <Footer />
     </Router>
     
     

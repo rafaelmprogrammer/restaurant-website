@@ -4,7 +4,6 @@ import {
   AboutUs,
   Chef,
   FindUs,
-  Footer,
   Gallery,
   Header,
   Intro,
@@ -23,7 +22,6 @@ function Home() {
         <Laurels />
         <Gallery />
         <FindUs />
-        <Footer />
   </div>
 );
 }

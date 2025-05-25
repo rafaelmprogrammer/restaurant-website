@@ -1,7 +1,6 @@
 import React from 'react';
 import { BsInstagram, BsArrowLeftShort, BsArrowRightShort } from 'react-icons/bs';
 
-import { SubHeading } from '../../components';
 import { images } from '../../constants';
 import './Gallery.css';
 
@@ -24,14 +23,6 @@ const Gallery = () => {
   
   return (
     <div className="app__gallery flex__center">
-
-      <div className="app__gallery-content">
-        <SubHeading title="Instagram"/>
-        <h1 className="headtext__cormorant">Photo Gallery</h1>
-        <p className="p__opensans" style= {{color: '#AAA', marginTop: '2rem'}}>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
-        <button type="button" className="custom__button">View More</button>
-      </div>
-
       <div className="app__gallery-images">
         <div className="app__gallery-images_container" ref={scrollRef}>
           {galleryImages.map((image, index) => (

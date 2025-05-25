@@ -3,29 +3,14 @@
     flex-direction: row;
 
     background: var(--color-black);
-    padding: 4rem 0 4rem 6rem;
-}
-
-.app__gallery-content {
-    flex: 1; 
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    flex-direction: column;
-
-    min-width: 500px;
-    padding-right: 2rem;
-}
-
-.app__gallery-content button{
-    margin-top: 1rem;
+    padding: 4rem 0 4rem 0;
 }
 
 .app__gallery-images{
     flex: 1; 
     display: flex; 
     flex-direction: row;
-    max-width: 50%;
+    max-width: 80%;
     position: relative;
 }
 
@@ -101,10 +86,6 @@
 
 
 @media screen and (min-width: 2000px){
-    .app__gallery-content{
-        min-width: 1000px;
-        padding-right: 4rem;
-    }
 
     .app__gallery-images_card{
         min-width: 400px;
@@ -132,10 +113,6 @@
 @media screen and (max-width: 650px){
     .app__gallery{
         padding: 4rem 0 4rem 2rem;
-    }
-
-    .app__gallery-content{
-        min-width: 100%;
     }
  
     .app__gallery-images_card{
