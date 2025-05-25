@@ -1,125 +1,145 @@
 .app__navbar {
   width: 100%;
-  display: flex; /*position the elements*/
+  display: grid; /*position the elements*/
+  grid-template-columns: 1fr auto 1fr;
   justify-content: space-between; /*position the first element on the left and the second oh the right*/
   align-items: center; /*alinhamento vertical*/
-  background-color: var(
-    --color-black
-  ); /*variável para a cor de fundo que está no index.css*/
+  background-color: var(--color-black); /*variável para a cor de fundo que está no index.css*/
 
-  padding: 1rem 2rem; /*espaçamento interno*/
+  padding: 0; /*espaçamento interno*/
+  position: relative;
 }
 
-.app__navbar-logo {
-  display: flex; /*position the elements*/
-  justify-content: flex-start; /*aparece no inicio*/
-  align-items: center; /*alinhamento vertical*/
+.app__navbar-section.left {
+  justify-self: end;
+  display: flex;
+  gap: 10rem;
 }
 
-.app__navbar-logo img {
-  width: 150px; /*tamanho do logo*/
+.app__navbar-section.right {
+  justify-self: start;
+  display: flex;
+  gap: 10rem;
 }
 
-.app__navbar-links {
-  flex: 1; /*para ocupar o espaço restante*/
-  display: flex; /*position the elements*/
-  justify-content: center; /*aparece no meio*/
-  align-items: center; /*alinhamento vertical*/
+.app__navbar-section {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  position: relative;
+} 
 
-  list-style: none; /*remove os pontos da lista*/
+.logo-with-lines {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-.app__navbar-links li {
-  margin: 0 1rem; /*espaçamento entre os elementos*/
-  cursor: pointer; /*aparece a mãozinha quando passa o mouse - indicação ao utilizador que é um elemento clicável*/
+.line {
+  position: absolute;
+  top: 0;
+  height: 2px;
+  background-color: var(--color-white);
 }
 
-.app__navbar-links li:hover {
-  color: var(--color-grey); /*muda a cor quando passa o mouse*/
+.left-line {
+  width: 560px;
+  left: -90px;
+  translate: 350px 120px;
 }
 
-.app__navbar-login {
-  display: flex; /*position the elements*/
-  justify-content: flex-end; /*aparece no fim*/
-  align-items: center; /*alinhamento vertical*/
+.right-line {
+  width: 560px;
+  right: -90px;
+  translate: -350px 120px;
 }
 
-.app__navbar-login a {
-  margin: 0 1rem; /*espaçamento entre os elementos*/
-  text-decoration: none; /*remove o sublinhado*/
-  transition: 0.5s ease; /*transição suave*/
+
+.navbar-center-logo {
+  height: 30vh; 
+  object-fit: contain;
+  display: block;
+  z-index: 1;
 }
 
-.app__navbar-login a:hover {
-  border-bottom: 1px solid var(--color-golden); /*muda a cor quando passa o mouse*/
+.app__navbar-logo-center{
+  padding: 0 40px 0 40px;
+  margin-top: 90px;
+  justify-self: center;
 }
 
-.app__navbar-login div {
-  width: 1px; /*tamanho da linha*/
-  height: 30px; /*tamanho da linha*/
-  background-color: var(--color-grey); /*cor da linha*/
+.navbar-link {
+  text-decoration: none;
+  color: var(--color-white);
+  font-weight: 500;
+  font-size: 1.2rem;
 }
+
+.navbar-link:hover {
+  color: var(--color-grey); 
+}
+
 
 .app__navbar-smallscreen {
-  display: none; /*esconde o menu*/
-}
-
-.app__navbar-smallscreen_overlay {
-  position: fixed; /*posição fixa*/
-  /*aparecer no ecrã inteiro*/
-  top: 0; /*topo*/
-  left: 0; /*esquerda*/
-  width: 100%; /*largura total*/
-  height: 100vh; /*altura total*/
-
-  background-color: var(--color-black); /*cor de fundo com opacidade*/
-  transition: 0.5s ease; /*transição suave*/
-
-  flex-direction: column; /*direção dos elementos*/
-  z-index: 5; /*posição acima dos outros elementos*/
-}
-
-.app__navbar-smallscreen_overlay .overlay__close {
-  font-size: 27px; /*tamanho da letra*/
-  color: var(--color-golden); /*cor da letra*/
-  cursor: pointer; /*aparece a mãozinha quando passa o mouse - indicação ao utilizador que é um elemento clicável*/
-
-  position: absolute; /*posição absoluta*/
-  top: 20px; /*distância do topo*/
-  right: 20px; /*distância da direita*/
-}
-
-.app__navbar-smallscreen_links {
-  list-style: none; /*remove os pontos da lista*/
-}
-
-.app__navbar-smallscreen_links li {
-  margin: 2rem; /*espaçamento entre os elementos*/
-  cursor: pointer; /*aparece a mãozinha quando passa o mouse - indicação ao utilizador que é um elemento clicável*/
-  color: var(--color-golden); /*cor da letra*/
-  font-size: 2rem; /*tamanho da letra*/
-  text-align: center; /*alinhamento do texto*/
-  font-family: var(--font-base); /*fonte do texto*/
+  display: none;
 }
 
 .app__navbar-smallscreen_links li:hover {
-  color: var(--color-white); /*muda a cor quando passa o mouse*/
+  color: var(--color-white); 
 }
+
+.app__navbar-smallscreen_links li {
+  margin: 2rem; 
+  cursor: pointer; 
+  color: var(--color-golden); 
+  font-size: 2rem; 
+  text-align: center; 
+  font-family: var(--font-base); 
+  list-style: none;
+}
+
+.app__navbar-smallscreen_overlay {
+  position: fixed; 
+  
+  top: 0; 
+  left: 0; 
+  width: 100%;
+  height: 100vh; 
+
+  background-color: var(--color-black); 
+  transition: 0.5s ease; 
+
+  flex-direction: column; 
+  z-index: 5; 
+}
+
+.app__navbar-smallscreen_overlay .overlay__close {
+  font-size: 27px; 
+  color: var(--color-golden); 
+  cursor: pointer; 
+
+  position: absolute; 
+  top: 20px; 
+  right: 20px; 
+}
+
 
 @media screen and (max-width: 2000px) {
   .app__navbar-logo img {
     width: 210px; /*tamanho do logo*/
   }
+
+  .app__navbar-smallscreen {
+    display: none; /*mostra o menu do hamburguer menu*/
+  }
 }
 
 @media screen and (max-width: 1150px) {
-  .app__navbar-links {
-    display: none; /*esconde o menu em navbar*/
+  .app__navbar-smallscreen {
+    display: none; /*mostra o menu do hamburguer menu*/
   }
 
-  .app__navbar-smallscreen {
-    display: flex; /*mostra o menu do hamburguer menu*/
-  }
 }
 
 @media screen and (max-width: 650px) {
@@ -133,5 +153,19 @@
 
   .app__navbar-logo img {
     width: 110px; /*tamanho do logo*/
+  }
+
+  .app__navbar-logo-center{
+    padding-top: 0px;
+  }
+
+  .app__navbar-section{
+    display: none;
+  }
+
+  .app__navbar-smallscreen {
+    display: block;
+    position: absolute;
+    right: 2rem;
   }
 }

@@ -10,36 +10,25 @@ import './Navbar.css';
 const Navbar = () => {
   const [toggleMenu, setToggleMenu] = useState(false);
   return (
-    <nav className="app__navbar">
-      <div class="app__navbar-logo">
-        <img src={images.gericht} alt="app logo" />
-        {/*gerich é o nome da imagem; p__opensans é a classe que estiliza o texto*/}
+    <nav className="app__navbar p__opensans">
+      <div class="app__navbar-section left">
+        <a href="#" className="navbar-link">Menu & Takeaway</a>
+        <a href="#" className="navbar-link">Specialities</a>
       </div>
-      <ul className="app__navbar-links">
-        <li className="p__opensans">
-          <a href="#home">Home</a>
-        </li>
-        <li className="p__opensans">
-          <a href="#about">About</a>
-        </li>
-        <li className="p__opensans">
-          <a href="#menu">Menu</a>
-        </li>
-        <li className="p__opensans">
-          <a href="#awards">Awards</a>
-        </li>
-      </ul>
-      <div class="app__navbar-login">
-        <a href="#login" className="p__opensans">
-          Log In / Register
-        </a>
-        {/*usado para criar espaço (se colocar um br faz a mesma coisa !? - faz a quebra mas não dá para estilizar*/}
-        <div />
-        {/*href aparece / que direciona para a home page*/}
-        <a href="/" className="p__opensans">
-          Book Table
-        </a>
+      <div className="app__navbar-logo-center">
+        <div className="logo-with-lines">
+          <span className="line left-line"></span>
+          <img src={images.casulo} alt="logo" className="navbar-center-logo" />
+          <span className="line right-line"></span>
+        </div>
       </div>
+
+      
+      <div className="app__navbar-section right">
+        <a href="#" className='navbar-link'>Group Menu</a>
+        <a href="#" className='navbar-link'>Reservations</a>
+      </div>
+  
       {/*app__navbar-smallscreen navbar for small devices*/}
       <div class="app__navbar-smallscreen">
         <GiHamburgerMenu
@@ -57,16 +46,16 @@ const Navbar = () => {
             />
             <ul className="app__navbar-smallscreen_links">
               <li className="p__opensans">
-                <a href="#home">Home</a>
+                <a href="#">Menu & Takeaway</a>
               </li>
               <li className="p__opensans">
-                <a href="#about">About</a>
+                <a href="#">Specialities</a>
               </li>
               <li className="p__opensans">
-                <a href="#menu">Menu</a>
+                <a href="#">Group Menu</a>
               </li>
               <li className="p__opensans">
-                <a href="#awards">Awards</a>
+                <a href="#">Reservations</a>
               </li>
             </ul>
           </div>
