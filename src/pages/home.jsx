@@ -14,12 +14,12 @@ function Home() {
   return (    
   <div>
         <Header />
-        {/*<AboutUs />*/}
+        {/*<AboutUs />
         <Chef />
         <Intro />
         <Laurels />
         <Gallery />
-        <FindUs />
+        <FindUs />*/}
   </div>
 );
 }

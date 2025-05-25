@@ -26,7 +26,7 @@ const Footer = () => (
        <div className="footer__bottom">
       <p className="p__opensans copyright">2021 Geícht. All Rights reserved.</p>
       <p className="p__opensans policies">
-        <a href="/privacidade">Política de privacidade</a>,&nbsp;
+        <a href="/src/pages/privacypolicy.jsx">Política de privacidade</a>,&nbsp;
         <a href="/aviso-legal">Aviso Legal</a>,&nbsp;
         <a href="/cookies">Política de Cookies</a>
       </p>
