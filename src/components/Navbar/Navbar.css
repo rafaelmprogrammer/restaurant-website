@@ -73,7 +73,7 @@
   text-decoration: none;
   color: var(--color-white);
   font-weight: 500;
-  font-size: 1.2rem;
+  font-size: 0.95rem;
 }
 
 .navbar-link:hover {
@@ -145,27 +145,34 @@
 @media screen and (max-width: 650px) {
   .app__navbar {
     padding: 1rem; /*espaçamento interno*/
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
   }
 
-  .app__navbar-login {
-    display: none; /*esconde o menu em navbar*/
-  }
-
-  .app__navbar-logo img {
-    width: 110px; /*tamanho do logo*/
-  }
-
-  .app__navbar-logo-center{
-    padding-top: 0px;
-  }
-
-  .app__navbar-section{
+  .navbar-link{
     display: none;
   }
+  
+  .line {
+    display: none;
+  }
+  
+  .app__navbar-logo-center{
+    padding: 0;
+    margin-top: 0;
+  }
+  
+  .navbar-center-logo {
+    height: 15vh; /*tamanho do logo*/
+   }
 
   .app__navbar-smallscreen {
     display: block;
     position: absolute;
     right: 2rem;
+    top: 40%;
   }
+
+  
 }

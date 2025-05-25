@@ -12,22 +12,21 @@ const Navbar = () => {
   return (
     <nav className="app__navbar p__opensans">
       <div class="app__navbar-section left">
-        <a href="#" className="navbar-link">Menu & Takeaway</a>
-        <a href="#" className="navbar-link">Specialities</a>
+        <a href="/src/pages/menutakeaway.jsx" className="navbar-link">Menu & Takeaway</a>
+        <a href="/src/pages/specialities.jsx" className="navbar-link">Specialities</a>
       </div>
       <div className="app__navbar-logo-center">
         <div className="logo-with-lines">
           <span className="line left-line"></span>
-          <img src={images.casulo} alt="logo" className="navbar-center-logo" />
+          <a href="/"><img src={images.casulo} alt="logo" className="navbar-center-logo" /></a>
           <span className="line right-line"></span>
         </div>
-        
       </div>
 
       
       <div className="app__navbar-section right">
-        <a href="#" className='navbar-link'>Group Menu</a>
-        <a href="#" className='navbar-link'>Reservations</a>
+        <a href="/src/pages/groupmenu.jsx" className='navbar-link'>Group Menu</a>
+        <a href="/src/pages/reservations.jsx" className='navbar-link'>Reservations</a>
       </div>
   
       {/*app__navbar-smallscreen navbar for small devices*/}
@@ -47,16 +46,16 @@ const Navbar = () => {
             />
             <ul className="app__navbar-smallscreen_links">
               <li className="p__opensans">
-                <a href="#">Menu & Takeaway</a>
+                <a href="/src/pages/menutakeaway.jsx">Menu & Takeaway</a>
               </li>
               <li className="p__opensans">
-                <a href="#">Specialities</a>
+                <a href="/src/pages/specialities.jsx">Specialities</a>
               </li>
               <li className="p__opensans">
-                <a href="#">Group Menu</a>
+                <a href="/src/pages/groupmenu.jsx">Group Menu</a>
               </li>
               <li className="p__opensans">
-                <a href="#">Reservations</a>
+                <a href="/src/pages/reservations.jsx">Reservations</a>
               </li>
             </ul>
           </div>
