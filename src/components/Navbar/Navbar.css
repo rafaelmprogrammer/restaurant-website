@@ -39,7 +39,7 @@
 .line {
   position: absolute;
   top: 0;
-  height: 2px;
+  height: 1px;
   background-color: var(--color-white);
 }
 

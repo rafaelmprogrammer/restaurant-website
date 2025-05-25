@@ -21,6 +21,7 @@ const Navbar = () => {
           <img src={images.casulo} alt="logo" className="navbar-center-logo" />
           <span className="line right-line"></span>
         </div>
+        
       </div>
 
       
