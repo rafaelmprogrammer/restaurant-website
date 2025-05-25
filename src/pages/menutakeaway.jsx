@@ -1,10 +1,15 @@
 import React from 'react';
 
+import { SpecialMenu } from '../container';
+
 function MenuAndTakeaway() {
   return (    
-  <div>
-      <h1>Menu And Takeaway</h1>
-  </div>
+  
+    <div>
+      <SpecialMenu />
+
+    </div>
+  
 );
 }
 

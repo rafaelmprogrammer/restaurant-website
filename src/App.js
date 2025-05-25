@@ -1,8 +1,8 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
-import MenuAndTakeaway from './pages/menutakeaway';
 import Home from './pages/home';
 import Specialities from './pages/specialities';
+import MenuAndTakeaway from './pages/menutakeaway';
 import GroupMenu from './pages/groupmenu';
 import Reservations from './pages/reservations';
 
@@ -16,10 +16,10 @@ const App = () => (
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/menu" element={<MenuAndTakeaway />} />
-        <Route path="/specialities" element={<Specialities />} />
-        <Route path="/groupmenu" element={<GroupMenu />} />
-        <Route path="/reservations" element={<Reservations />} />
+        <Route path="/src/pages/menutakeaway.jsx" element={<MenuAndTakeaway />} />
+        <Route path="/src/pages/specialities.jsx" element={<Specialities />} />
+        <Route path="/src/pages/groupmenu.jsx" element={<GroupMenu />} />
+        <Route path="/src/pages/reservations.jsx" element={<Reservations />} />
         
       </Routes>
       <Footer />

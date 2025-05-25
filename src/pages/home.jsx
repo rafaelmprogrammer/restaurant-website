@@ -8,15 +8,13 @@ import {
   Header,
   Intro,
   Laurels,
-  SpecialMenu,
 } from '../container';
 
 function Home() {
   return (    
   <div>
         <Header />
-        <AboutUs />
-        <SpecialMenu />
+        {/*<AboutUs />*/}
         <Chef />
         <Intro />
         <Laurels />
