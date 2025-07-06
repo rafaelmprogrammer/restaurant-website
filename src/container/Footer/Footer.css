@@ -3,7 +3,7 @@
     display: flex;
     flex-direction: column;
     background: var(--color-black);
-    padding: 4rem 2rem;
+    padding: 2rem 2rem;
 }
 
 .app__footer-top {
@@ -11,7 +11,7 @@
   justify-content: space-between; 
   align-items: flex-start; 
   gap: 2rem;
-  margin-bottom: 2rem;
+  height: 20vh;
 }
 
 .app__footer-left {
@@ -20,14 +20,18 @@
   gap: 1rem;
 }
 
+
 .footer-logo {
-  width: 210px;
+  height: 10vh;  
 }
 
 /* Navbar horizontal */
 footer .app__navbar {
   display: flex;
   gap: 2rem;
+  width: 100%;
+  height: 10vh;
+  margin-top: 10vh;
 }
 
 footer .navbar-link {
@@ -41,12 +45,48 @@ footer .navbar-link:hover {
   color: var(--color-golden);
 }
 
+.footer-dropup {
+  position: relative;
+  display: inline-block;
+}
+
+.footer-dropup-content {
+  display: none;
+  position: absolute;
+  bottom: 100%;
+  left: 60%;
+  transform: translateX(-40%);
+  background-color: var(--color-black);
+  min-width: 170px;
+  z-index: 1;
+  border: none;
+}
+
+.footer-dropup:hover .footer-dropup-content {
+  display: block;
+}
+
+.footer-dropup-content a {
+  color: var(--color-white);
+  padding: 10px;
+  text-decoration: none;
+  display: block;
+}
+
 
 .app__footer-right {
   display: flex;
+  flex-direction: column;
   align-items: center;
   align-self: flex-end;
   gap: 1rem;
+  margin-bottom: 20px;
+}
+
+.footer__social-icons {
+  display: flex;
+  gap: 2rem;
+  margin-top: 10px;
 }
 
 .app__footer-right svg {
@@ -65,7 +105,7 @@ footer .navbar-link:hover {
   height: 1px;
   background-color: var(--color-white);
   width: 100%;
-  margin-bottom: 1.5rem;
+  margin-bottom: 1rem;
 }
 
 .footer__bottom {
@@ -126,9 +166,4 @@ footer .navbar-link:hover {
         margin: 0 0 1rem 0;
         gap: 0;
     }
-
-    footer .section__padding {
-        padding: 1rem 1rem;
-    }
-
 }

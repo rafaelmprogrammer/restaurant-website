@@ -1,4 +1,4 @@
-import SubHeading from './SubHeading/SubHeading';
+import SubHeading from '../container/SubHeading/SubHeading';
 import MenuItem from './Menuitem/MenuItem';
 import Navbar from './Navbar/Navbar';
 
