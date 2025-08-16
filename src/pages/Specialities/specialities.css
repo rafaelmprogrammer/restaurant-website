@@ -1,0 +1,30 @@
+/* Contêiner principal da página*/
+.app__specialMenu {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 100%;
+  min-height: 80vh;
+}
+
+
+/* Estilos para a secção do título (SubHeading) */
+.app__specialMenu .app__wrapper_info {
+  width: 100%;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+
+.app__specialMenu-title {
+  text-align: center;
+  width: 100%;
+}
+
+.app__specialMenu-menu_img{
+    height: 100%;
+    min-width: 300px;
+    object-fit: cover;
+    margin-top: 50px;
+}

@@ -1,3 +1,7 @@
+html {
+    font-size: 62.5%; /* Isso faz com que 1rem seja igual a 10px */
+}
+
 .app__header {
   background-color: var(--color-black); /*cor de fundo*/
   display: flex;
@@ -11,14 +15,66 @@
   color: var(--color-golden); /* cor do título */
   letter-spacing: 0.04em; /* espaçamento entre letras */
   text-transform: uppercase; /* transforma o texto em maiúsculo */
-  line-height: 117px; /* altura da linha */
-  font-size: 90px; /* tamanho da fonte */
+  font-size: 9rem; /* 90px */
+  line-height: 11.7rem; /* 117px */
+}
+
+.p__opensans {
+    font-size: 1.6rem; /* 16px */
+    line-height: 2.8rem; /* 28px */
 }
 
 .app__wrapper_info,
 .app__wrapper_gallery {
   flex: 1;
   max-width: 60%;
+}
+
+
+@media screen and (min-width: 2001px) {
+
+  .app__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* min-height: 100vh; */
+  }
+  .app__header-h1 {
+    font-size: 12rem; /* Aumenta o tamanho para ecrãs grandes */
+    line-height: 15rem;
+  }
+  .p__opensans {
+    font-size: 2rem;
+  }
+
+  .custom__button{
+    margin-top: 50px;
+  }
+
+
+}
+
+@media screen and (max-width: 2000px) {}
+
+@media screen and (max-width: 1150px) and (min-width: 901px) {
+  .app__wrapper_info,
+  .app__wrapper_gallery {
+    flex: 1;
+    max-width: 90%;
+  }
+  .custom__button{
+    align-self: center; /* centraliza o botão */
+    margin-top: 30px;
+  }
+
+  .app__header-h1 {
+    font-size: 6.5rem; /* 65px */
+    line-height: 8rem; /* 80px */
+  }
+
+  .p__opensans {
+    font-size: 1.8rem; /* 18px */
+  }
 }
 
 @media screen and (max-width: 900px) {
@@ -29,5 +85,47 @@
   .app__wrapper_info,
   .app__wrapper_gallery {
     max-width: 100%;
+  }
+
+  .app__header-h1 {
+    font-size: 4.5rem; /* 45px */
+    line-height: 6rem; /* 60px */
+  }
+
+  .p__opensans {
+    font-size: 1.6rem; /* 16px */
+    line-height: 2.4rem; /* 24px */
+  }
+
+  .custom__button{
+    align-self: center; /* centraliza o botão */
+    margin-top: 30px;
+  }
+}
+
+
+@media screen and (max-width: 650px) {
+    .app__header {
+    flex-direction: column;
+  }
+
+  .app__wrapper_info,
+  .app__wrapper_gallery {
+    max-width: 100%;
+  }
+
+  .app__header-h1 {
+    font-size: 4rem; /* 40px */
+    line-height: 5rem; /* 50px */
+  }
+
+  .p__opensans {
+    font-size: 1.4rem; /* 14px */
+    line-height: 2rem; /* 20px */
+  }
+
+  .custom__button{
+    align-self: center; /* centraliza o botão */
+    margin-top: 30px;
   }
 }

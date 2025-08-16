@@ -1,39 +1,41 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import Home from './pages/home';
-import Specialities from './pages/specialities';
-import MenuAndTakeaway from './pages/menutakeaway';
-import GroupMenu from './pages/groupmenu';
+import Specialities from './pages/Specialities/specialities';
+import MenuAndTakeaway from './pages/MenuAndTakeaway/menutakeaway';
+import GroupMenu from './pages/GroupMenu/groupmenu';
 import Reservations from './pages/reservations';
 import PrivacyPolicy from './pages/privacypolicy';
 
 import './App.css';
 import Navbar from './components/Navbar/Navbar';
 import Footer from './container/Footer/Footer';
-import GroupMenuUm from './pages/groupmenu1';
-import GroupMenuDois from './pages/groupmenu2';
+import GroupMenuUm from './pages/MenusIndividuais/groupmenu1';
+import GroupMenuDois from './pages/MenusIndividuais/groupmenu2';
 import Events from './pages/events';
 import LegalWarn from './pages/legalwarn';
 import CookiesPolicy from './pages/cookiespolicy';
 
 const App = () => (
-  <div>
+  <div className="page-container">
     <Router>
       <Navbar />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/src/pages/menutakeaway.jsx" element={<MenuAndTakeaway />} />
-        <Route path="/src/pages/groupmenu.jsx" element={<GroupMenu />} />
-        <Route path="/src/pages/groupmenu1.jsx" element={<GroupMenuUm />} />
-        <Route path="/src/pages/groupmenu2.jsx" element={<GroupMenuDois />} />
-        <Route path="/src/pages/specialities.jsx" element={<Specialities />} />
-        <Route path="/src/pages/events.jsx" element={<Events />} />
-        <Route path="/src/pages/reservations.jsx" element={<Reservations />} />
-        <Route path="/src/pages/privacypolicy.jsx" element={<PrivacyPolicy />} />
-        <Route path="/src/pages/legalwarn.jsx" element={<LegalWarn />} />
-        <Route path="/src/pages/cookiespolicy.jsx" element={<CookiesPolicy />} />
-        
-      </Routes>
+      <main className="app__content">
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/src/pages/menutakeaway.jsx" element={<MenuAndTakeaway />} />
+          <Route path="/src/pages/groupmenu.jsx" element={<GroupMenu />} />
+          <Route path="/src/pages/groupmenu1.jsx" element={<GroupMenuUm />} />
+          <Route path="/src/pages/groupmenu2.jsx" element={<GroupMenuDois />} />
+          <Route path="/src/pages/specialities.jsx" element={<Specialities />} />
+          <Route path="/src/pages/events.jsx" element={<Events />} />
+          <Route path="/src/pages/reservations.jsx" element={<Reservations />} />
+          <Route path="/src/pages/privacypolicy.jsx" element={<PrivacyPolicy />} />
+          <Route path="/src/pages/legalwarn.jsx" element={<LegalWarn />} />
+          <Route path="/src/pages/cookiespolicy.jsx" element={<CookiesPolicy />} />
+          
+        </Routes>
+      </main>
       <Footer />
     </Router>
     

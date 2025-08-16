@@ -1,3 +1,26 @@
+/* Estilos globais */
+html,
+body,
+#root { /* Adicionar #root para garantir que o contentor principal tem altura total */
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* O contentor que envolve o conteúdo das páginas */
+.app__content {
+  flex-grow: 1; /* Esta propriedade é a mais importante. Faz com que este contentor ocupe todo o espaço disponível. */
+  display: flex; /* Adiciona display flex para controlar o alinhamento interno */
+  flex-direction: column;
+}
+
+.page-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+
 .section__padding {
   padding: 4rem 6rem;
 }
@@ -175,3 +198,5 @@
     line-height: 70px;
   }
 }
+
+

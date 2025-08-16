@@ -1,0 +1,55 @@
+/* Contêiner principal da página*/
+.app__menuGroup {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 100%;
+  min-height: 80vh;
+}
+
+
+/* Estilos para a secção do título (SubHeading) */
+.app__menuGroup .app__wrapper_info {
+  width: 100%;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+
+/* Contêiner que agora usa Grid */
+.app__menuGroup-content {
+  display: grid;
+  grid-template-columns: auto 1fr; 
+  column-gap: 50px; 
+  justify-content: center;
+  align-items: center;    
+  width: 100%;
+  margin-top: 50px;
+}
+
+/* Contêiner da Imagem - Alinhamento à esquerda na sua coluna */
+.app__menuGroup-menu {
+  justify-self: start; 
+}
+
+/* Contêiner do Texto e do Botão - Alinhamento ao centro na sua coluna */
+.app__menuGroup-text-button {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; 
+  text-align: center;
+  justify-self: center;
+  width: 50%;
+}
+
+/* A imagem em si */
+.app__groupMenu-menu_img {
+  max-width: 400px; 
+  width: 100%;      
+  height: auto;
+  object-fit: cover;
+  margin-left: 50px;
+}
+

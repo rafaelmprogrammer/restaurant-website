@@ -1,82 +1,105 @@
 import React, { useState } from 'react';
-//importar os icons para o menu hamburguer e o menu de restaurante
+import { useTranslation } from 'react-i18next';
 import { GiHamburgerMenu } from 'react-icons/gi';
 import { MdOutlineRestaurantMenu } from 'react-icons/md';
-//importar as imagens
+import { IoIosArrowDown } from 'react-icons/io'; // Importa o ícone de seta
 import images from '../../constants/images';
-//importar o css para a navbar
 import './Navbar.css';
 
 const Navbar = () => {
-  const [toggleMenu, setToggleMenu] = useState(false);
-  return (
-    <nav className="app__navbar p__opensans">
-      <div class="app__navbar-section left">
-        <a href="/src/pages/menutakeaway.jsx" className="navbar-link">Menu</a>
-        <div className="navbar-dropdown">
-          <a href="/src/pages/groupmenu.jsx" className='navbar-link'>Group Menu</a>
+    const [toggleMenu, setToggleMenu] = useState(false);
+    const [toggleDropdown, setToggleDropdown] = useState(false);
+    const { t, i18n } = useTranslation();
 
-          <div className="navbar-dropdown-content">
-            <a href="/src/pages/groupmenu1.jsx" className='navbar-link'>Group Menu 1</a>
-            <a href="/src/pages/groupmenu2.jsx"className='navbar-link'>Group Menu 2</a>
-          </div>
-        </div>
+    const changeLanguage = (lng) => {
+        i18n.changeLanguage(lng);
+        document.cookie = `language=${lng};path=/;max-age=31536000`;
+    };
 
-        
-        
-        <a href="/src/pages/specialities.jsx" className="navbar-link">Specialities</a>
-      </div>
-      <div className="app__navbar-logo-center">
-        <div className="logo-with-lines">
-          <span className="line left-line"></span>
-          <a href="/"><img src={images.logo} alt="logo" className="navbar-center-logo" /></a>
-          <span className="line right-line"></span>
-        </div>
-      </div>
+    React.useEffect(() => {
+        const match = document.cookie.match(/language=(\w+)/);
+        if (match) i18n.changeLanguage(match[1]);
+    }, [i18n]);
 
-       
-      <div className="app__navbar-section right">
-        <a href="/src/pages/events.jsx" className='navbar-link'>Events</a>
-        <a href="/src/pages/reservations.jsx" className='navbar-link'>Reservations</a>
-        <div className='navbar-languages'>
-          <a href="/" className='navbar-link'>EN</a>
-          <a href="/" className='navbar-link'>PT</a>
-        </div>
-      </div>
-  
-      {/*app__navbar-smallscreen navbar for small devices*/}
-      <div class="app__navbar-smallscreen">
-        <GiHamburgerMenu
-          color="#fff"
-          fontSize={27}
-          onClick={() => setToggleMenu(true)}
-        />
+    return (
+        <nav className="app__navbar p__opensans">
+            <div className="app__navbar-section left">
+                <a href="/src/pages/menutakeaway.jsx" className="navbar-link">{t('menu')}</a>
+                <div className="navbar-dropdown">
+                    <a href="/src/pages/groupmenu.jsx" className='navbar-link'>{t('groupMenu')}</a>
+                    <div className="navbar-dropdown-content">
+                        <a href="/src/pages/groupmenu1.jsx" className='navbar-link'>{t('groupMenu1')}</a>
+                        <a href="/src/pages/groupmenu2.jsx"className='navbar-link'>{t('groupMenu2')}</a>
+                    </div>
+                </div>
+                <a href="/src/pages/specialities.jsx" className="navbar-link">{t('specialities')}</a>
+            </div>
+            
+            <div className="app__navbar-logo-center">
+                <div className="logo-with-lines">
+                    <span className="line left-line"></span>
+                    <a href="/"><img src={images.logo} alt="logo" className="navbar-center-logo" /></a>
+                    <span className="line right-line"></span>
+                </div>
+            </div>
 
-        {toggleMenu && (
-          <div className="app__navbar-smallscreen_overlay flex__center slide-bottom">
-            <MdOutlineRestaurantMenu
-              fontSize={27}
-              className="overlay__close"
-              onClick={() => setToggleMenu(false)}
-            />
-            <ul className="app__navbar-smallscreen_links">
-              <li className="p__opensans">
-                <a href="/src/pages/menutakeaway.jsx">Menu & Takeaway</a>
-              </li>
-              <li className="p__opensans">
-                <a href="/src/pages/specialities.jsx">Specialities</a>
-              </li>
-              <li className="p__opensans">
-                <a href="/src/pages/groupmenu.jsx">Group Menu</a>
-              </li>
-              <li className="p__opensans">
-                <a href="/src/pages/reservations.jsx">Reservations</a>
-              </li>
-            </ul>
-          </div>
-        )}
-      </div>
-    </nav>
-  );
+            <div className="app__navbar-section right">
+                <a href="/src/pages/events.jsx" className='navbar-link'>{t('events')}</a>
+                <a href="/src/pages/reservations.jsx" className='navbar-link'>{t('reservations')}</a>
+                <div className='navbar-languages'>
+                    <button type="button" className='navbar-link' onClick={() => changeLanguage('en')}>EN</button>
+                    <button type="button" className='navbar-link' onClick={() => changeLanguage('pt')}>PT</button>
+                </div>
+            </div>
+            
+            <div className="app__navbar-smallscreen">
+                <GiHamburgerMenu
+                    color="#fff"
+                    fontSize={27}
+                    onClick={() => setToggleMenu(true)}
+                />
+
+                {toggleMenu && (
+                    <div className="app__navbar-smallscreen_overlay flex__center slide-bottom">
+                        <MdOutlineRestaurantMenu
+                            fontSize={27}
+                            className="overlay__close"
+                            onClick={() => {
+                                setToggleMenu(false);
+                                setToggleDropdown(false); // Fechar o dropdown quando o menu fecha
+                            }}
+                        />
+                        <ul className="app__navbar-smallscreen_links">
+                            <li className="p__opensans">
+                                <a href="/src/pages/menutakeaway.jsx">{t('menuTakeaway')}</a>
+                            </li>
+                            <li className="p__opensans">
+                                <a href="/src/pages/specialities.jsx">{t('specialities')}</a>
+                            </li>
+                            <li className="p__opensans app__navbar-smallscreen_dropdown-container">
+                                {/* O link principal que navega para a página de menu de grupo */}
+                                <a href="/src/pages/groupmenu.jsx" className="app__navbar-smallscreen_dropdown-link">{t('groupMenu')}</a>
+                                {/* O ícone que abre o dropdown */}
+                                <IoIosArrowDown
+                                    onClick={() => setToggleDropdown(!toggleDropdown)}
+                                    className={`app__navbar-smallscreen_dropdown-icon ${toggleDropdown ? 'open' : ''}`}
+                                />
+                                {/* Renderização condicional do dropdown */}
+                                {toggleDropdown && (
+                                    <div className="app__navbar-smallscreen_dropdown">
+                                        <a href="/src/pages/groupmenu1.jsx" className="p__opensans">{t('groupMenu1')}</a>
+                                        <a href="/src/pages/groupmenu2.jsx" className="p__opensans">{t('groupMenu2')}</a>
+                                    </div>
+                                )}
+                            </li>
+                            <li className="p__opensans">
+                                <a href="/src/pages/reservations.jsx">{t('reservations')}</a>
+                            </li>
+                        </ul>
+                    </div>
+                )}
+            </div>
+        </nav>
+    );
 };
 export default Navbar;

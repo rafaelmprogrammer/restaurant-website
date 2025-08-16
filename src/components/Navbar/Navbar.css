@@ -1,32 +1,35 @@
 .app__navbar {
   width: 100%;
   height: 25vh;
-  display: grid; /*position the elements*/
+  display: grid;
   grid-template-columns: 1fr auto 1fr;
-  justify-content: space-between; /*position the first element on the left and the second oh the right*/
-  align-items: center; /*alinhamento vertical*/
-  background-color: var(--color-black); /*variável para a cor de fundo que está no index.css*/
-  padding: 0; /*espaçamento interno*/
+  grid-template-areas: "left center right";
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--color-black);
+  padding: 0;
   position: relative;
 }
 
 .app__navbar-section.left {
   justify-self: end;
   display: flex;
-  gap: 8rem;
+  gap: 8rem; /* 80px */
+  grid-area: left;
 }
 
 .app__navbar-section.right {
   justify-self: start;
   display: flex;
-  gap: 8rem;
+  gap: 8rem; /* 80px */
+  grid-area: right;
 }
 
 .app__navbar-section {
   display: flex;
   align-items: center;
   position: relative;
-} 
+}
 
 .logo-with-lines {
   position: relative;
@@ -38,34 +41,34 @@
 .line {
   position: absolute;
   top: 0;
-  height: 1px;
+  height: 0.1rem; /* 1px */
   background-color: var(--color-white);
 }
 
 .left-line {
-  width: 560px;
-  left: -90px;
-  translate: 350px 100px;
+  width: 57rem; /* 570px */
+  left: -9rem; /* -90px */
+  translate: 35rem 10rem; /* 350px 100px */
 }
 
 .right-line {
-  width: 560px;
-  right: -90px;
-  translate: -350px 100px;
+  width: 57rem; /* 570px */
+  right: -9rem; /* -90px */
+  translate: -35rem 10rem; /* -350px 100px */
 }
 
-
 .navbar-center-logo {
-  height: 10vh; 
+  height: 10vh;
   object-fit: contain;
   display: block;
   z-index: 1;
-  margin: 70px 50px 0 50px;
+  margin: 7rem 5rem 0 5rem; /* 70px 50px */
 }
 
-.app__navbar-logo-center{
-  padding: 0 50px 0 50px;
+.app__navbar-logo-center {
+  padding: 0 5rem 0 5rem; /* 50px */
   justify-self: center;
+  grid-area: center;
 }
 
 .navbar-link {
@@ -76,13 +79,21 @@
 }
 
 .navbar-link:hover {
-  color: var(--color-golden); 
+  color: var(--color-golden);
 }
 
-.navbar-languages{
+.navbar-languages {
   display: flex;
   align-items: center;
   gap: 1rem;
+}
+
+.navbar-languages button {
+    /* Remove a aparência padrão do botão */
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
 }
 
 .app__navbar-smallscreen {
@@ -90,42 +101,95 @@
 }
 
 .app__navbar-smallscreen_links li:hover {
-  color: var(--color-white); 
+  color: var(--color-white);
 }
 
 .app__navbar-smallscreen_links li {
-  margin: 2rem; 
-  cursor: pointer; 
-  color: var(--color-golden); 
-  font-size: 2rem; 
-  text-align: center; 
-  font-family: var(--font-base); 
+  margin: 2rem;
+  cursor: pointer;
+  color: var(--color-golden);
+  font-size: 2rem;
+  text-align: center;
+  font-family: var(--font-base);
   list-style: none;
 }
 
+/* ------------------------------------------- */
+/* REGRAS ATUALIZADAS PARA O DROPDOWN DO MENU HAMBÚRGUER */
+/* ------------------------------------------- */
+.app__navbar-smallscreen_dropdown-container {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem; /* Espaçamento entre o texto e o ícone */
+}
+
+.app__navbar-smallscreen_dropdown-link {
+    text-decoration: none;
+    color: var(--color-golden);
+    font-family: var(--font-base);
+    font-size: 2rem;
+}
+
+.app__navbar-smallscreen_dropdown-icon {
+    font-size: 2rem;
+    color: var(--color-golden);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.app__navbar-smallscreen_dropdown-icon.open {
+    transform: rotate(180deg);
+}
+
+/* Esta é a regra que foi alterada */
+.app__navbar-smallscreen_dropdown {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 1rem; /* Adiciona padding para espaço */
+    position: absolute;
+    top: 100%;
+    width: 100%;
+    background-color: var(--color-black); /* Cor de fundo igual ao menu principal */
+}
+
+/* Esta é a regra que foi alterada */
+.app__navbar-smallscreen_dropdown a {
+    color: var(--color-golden); /* Cor da letra igual ao menu principal */
+    font-family: var(--font-base);
+    font-size: 2rem; /* Tamanho da letra igual ao menu principal */
+    text-decoration: none;
+    padding: 0.5rem 0; /* Espaço entre os sub-links */
+}
+
+.app__navbar-smallscreen_dropdown a:hover {
+    color: var(--color-white); /* Cor de hover */
+}
+/* ------------------------------------------- */
+/* FIM DAS NOVAS REGRAS */
+/* ------------------------------------------- */
+
 .app__navbar-smallscreen_overlay {
-  position: fixed; 
-  
-  top: 0; 
-  left: 0; 
+  position: fixed;
+  top: 0;
+  left: 0;
   width: 100%;
-  height: 100vh; 
-
-  background-color: var(--color-black); 
-  transition: 0.5s ease; 
-
-  flex-direction: column; 
-  z-index: 5; 
+  height: 100vh;
+  background-color: var(--color-black);
+  transition: 0.5s ease;
+  flex-direction: column;
+  z-index: 5;
 }
 
 .app__navbar-smallscreen_overlay .overlay__close {
-  font-size: 27px; 
-  color: var(--color-golden); 
-  cursor: pointer; 
-
-  position: absolute; 
-  top: 20px; 
-  right: 20px; 
+  font-size: 2.7rem; /* 27px */
+  color: var(--color-golden);
+  cursor: pointer;
+  position: absolute;
+  top: 2rem; /* 20px */
+  right: 2rem; /* 20px */
 }
 
 .navbar-dropdown {
@@ -139,7 +203,7 @@
   top: 100%;
   left: 60%;
   transform: translateX(-40%);
-  min-width: 170px;
+  min-width: 17rem; /* 170px */
   z-index: 1;
   background-color: var(--color-black);
   border: none;
@@ -151,60 +215,151 @@
 
 .navbar-dropdown-content a {
   color: var(--color-white);
-  padding: 10px;
+  padding: 1rem; /* 10px */
   text-decoration: none;
   display: block;
 }
 
 
-@media screen and (max-width: 2000px) {
-  .app__navbar-logo img {
-    width: 210px; /*tamanho do logo*/
+@media screen and (min-width: 2001px) {
+  .app__navbar {
+    height: 30vh;
   }
-
-  .app__navbar-smallscreen {
-    display: none; /*mostra o menu do hamburguer menu*/
+  .navbar-link {
+    font-size: 2.8rem;
+  }
+  .app__navbar-section.left,
+  .app__navbar-section.right {
+    gap: 18rem;
+  }
+  .navbar-center-logo {
+    height: 10vh;
+    margin: 8rem 7rem 0 7rem; /* 80px 70px */
+  }
+  .left-line,
+  .right-line {
+    width: 90rem; /* 900px */
+  }
+  .left-line {
+    left: -5rem; /* -50px */
+    translate: 50rem 15rem; /* 500px 150px */
+  }
+  .right-line {
+    right: -5rem; /* -50px */
+    translate: -50rem 15rem; /* -500px 150px */
   }
 }
 
-@media screen and (max-width: 1150px) {
+@media screen and (max-width: 2000px) {
+  .app__navbar-logo img {
+    width: 21rem; /* 210px */
+  }
   .app__navbar-smallscreen {
-    display: none; /*mostra o menu do hamburguer menu*/
+    display: none;
   }
 
+  .navbar-link {
+    font-size: 1.6rem;
+  }
+  .app__navbar-section.left,
+  .app__navbar-section.right {
+    gap: 12rem;
+  }
+}
+
+@media screen and (max-width: 1150px) and (min-width: 901px) {
+  .app__navbar {
+    height: 20vh;
+  }
+  .navbar-link {
+    font-size: 1.4rem;
+  }
+  .app__navbar-section.left,
+  .app__navbar-section.right {
+    gap: 3.6rem;
+  }
+  .navbar-center-logo {
+    height: 9vh;
+    margin: 4rem 2rem 0 2rem; /* 40px 20px */
+  }
+  .left-line,
+  .right-line {
+    width: 35rem; /* 350px */
+  }
+  .left-line {
+    left: -3rem; /* -30px */
+    translate: 21.5rem 8rem; /* 215px 80px */
+  }
+  .right-line {
+    right: -3rem; /* -30px */
+    translate: -21.5rem 8rem; /* -215px 80px */
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .app__navbar {
+    height: 15vh;
+  }
+  .navbar-link {
+    font-size: 1.2rem;
+  }
+  .app__navbar-section.left,
+  .app__navbar-section.right {
+    gap: 2rem;
+  }
+  .navbar-center-logo {
+    height: 7vh;
+    margin: 3rem 1rem 0 1rem; /* 30px 10px */
+  }
+  .left-line,
+  .right-line {
+    width: 28rem; /* 280px */
+  }
+  .left-line {
+    left: -2rem; /* -20px */
+    translate: 18rem 6rem; /* 180px 60px */
+  }
+  .right-line {
+    right: -2rem; /* -20px */
+    translate: -18rem 6rem; /* -180px 60px */
+  }
 }
 
 @media screen and (max-width: 650px) {
   .app__navbar {
-    padding: 1rem; /*espaçamento interno*/
-    display: flex;
-    justify-content: flex-start;
-    align-items: flex-start;
+    height: 15vh;
+    padding: 1rem; /* 10px */
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto;
+    grid-area: "center" "left" "right";
+    gap: 1rem;
+    align-items: center;
   }
-
-  .navbar-link{
+  .navbar-link {
     display: none;
   }
-  
   .line {
     display: none;
   }
-  
-  .app__navbar-logo-center{
-    padding: 0;
-    margin-top: 0;
-  }
-  
   .navbar-center-logo {
-    height: 15vh; /*tamanho do logo*/
-   }
-
+    height: 7vh;
+    margin: 0;
+    padding: 0;
+  }
+  .app__navbar-section.left,
+  .app__navbar-section.right {
+    display: none;
+  }
+  .app__navbar-logo-center {
+    grid-area: left;
+    justify-self: start;
+    padding: 0 0 0 2em;
+  }
   .app__navbar-smallscreen {
     display: block;
-    position: absolute;
-    right: 2rem;
-    top: 40%;
+    grid-area: right;
+    justify-self: end;
+    align-self: center;
+    padding: 1em 2em 0 0;
   }
-
-  
 }
