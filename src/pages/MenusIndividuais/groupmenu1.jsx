@@ -1,7 +1,7 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { useTranslation } from 'react-i18next';
 import MenuItem from '../../components/Menuitem/MenuItem.jsx';
-import { dataMenuUm } from '../../constants';
+import data from '../../constants/dataMenuUm.js'; // <-- Importa os dados do Menu Um
 import SubHeading from '../../container/SubHeading/SubHeading.jsx'; 
 import './menusIndividuais.css';
 import images from '../../constants/images.js';
@@ -10,35 +10,35 @@ function GroupMenuUm() {
   // Hook para tradução do conteúdo
   const { t } = useTranslation();
 
-  return (    
+  return (
     <div className="app__groupMenu section__padding app__bg" id="menu">
-        <div className='app__wrapper_info'>
-          <SubHeading title="Menu that fits palatte" /> 
-        </div>
+      <div className='app__wrapper_info'>
+        <SubHeading title={t("specialitiesTitle")} />
+      </div>
       <div className="app__groupMenu-title">
-        <h1 className="headtext__cormorant">Group Menu 1</h1>
+        <h1 className="headtext__cormorant">{t("groupMenu1Title")}</h1>
       </div>
       <div className="app__groupMenu-menu">
         <div className="app__groupMenu-menu_entradas flex__center">
-          <p className="app__groupMenu-menu_heading">Entradas</p>
+          <p className="app__groupMenu-menu_heading">{t("entradas")}</p>
           <div className="app__groupMenu-menu_items">
-            {dataMenuUm.entradas.map((entradas, index) => (
+            {data.entradas.map((item, index) => (
               <MenuItem
-                key={entradas.title + index}
-                title={entradas.title}
-                price={entradas.price}
-                tags={entradas.tags}
+                key={item.key + index}
+                title={t(`${item.key}.title`)}
+                price={item.price}
+                tags={t(`${item.key}.tags`)}
               />
             ))}
           </div>
-          <p className="app__groupMenu-menu_heading">2º Prato</p>
+          <p className="app__groupMenu-menu_heading">{t("segundoPrato")}</p>
           <div className="app__groupMenu-menu_items">
-            {dataMenuUm.segundoPrato.map((segundoPrato, index) => (
+            {data.segundoPrato.map((item, index) => (
               <MenuItem
-                key={segundoPrato.title + index}
-                title={segundoPrato.title}
-                price={segundoPrato.price}
-                tags={segundoPrato.tags}
+                key={item.key + index}
+                title={t(`${item.key}.title`)}
+                price={item.price}
+                tags={t(`${item.key}.tags`)}
               />
             ))}
           </div>
@@ -49,37 +49,37 @@ function GroupMenuUm() {
         </div>
 
         <div className="app__groupMenu-menu_primeiroPrato flex__center">
-          <p className="app__groupMenu-menu_heading">1º Prato</p>
+          <p className="app__groupMenu-menu_heading">{t("primeiroPrato")}</p>
           <div className="app__groupMenu-menu_items">
-            {dataMenuUm.primeiroPrato.map((primeiroPrato, index) => (
+            {data.primeiroPrato.map((item, index) => (
               <MenuItem
-                key={primeiroPrato.title + index}
-                title={primeiroPrato.title}
-                price={primeiroPrato.price}
-                tags={primeiroPrato.tags}
+                key={item.key + index}
+                title={t(`${item.key}.title`)}
+                price={item.price}
+                tags={t(`${item.key}.tags`)}
               />
             ))}
           </div>
 
-          <p className="app__groupMenu-menu_heading">Bebidas</p>
+          <p className="app__groupMenu-menu_heading">{t("bebidas")}</p>
           <div className="app__groupMenu-menu_items">
-            {dataMenuUm.bebidas.map((bebidas, index) => (
+            {data.bebidas.map((item, index) => (
               <MenuItem
-                key={bebidas.title + index}
-                title={bebidas.title}
-                price={bebidas.price}
-                tags={bebidas.tags}
+                key={item.key + index}
+                title={t(`${item.key}.title`)}
+                price={item.price}
+                tags={t(`${item.key}.tags`)}
               />
             ))}
           </div>
         </div>
       </div>
       
-        <button type="button" className="custom__button custom__button-menuGroup">
-          <a href='../reservations.jsx'>Reservation</a>
-        </button>
+      <button type="button" className="custom__button custom__button-menuGroup">
+        <a href='../reservations.jsx'>{t("reservationButton")}</a>
+      </button>
     </div>
-);
+  );
 }
 
 export default GroupMenuUm;

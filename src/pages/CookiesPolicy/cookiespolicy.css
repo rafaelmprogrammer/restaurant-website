@@ -1,0 +1,67 @@
+/* Contêiner principal da página de Cookies */
+.app__cookiespolicy {
+ display: flex;
+ flex-direction: column;
+ justify-content: flex-start;
+ align-items: flex-start;
+ width: 100%;
+ min-height: 80vh;
+}
+
+/* Estilos para a secção do título (SubHeading) */
+.app__cookiespolicy .app__wrapper_info {
+ width: 100%;
+ text-align: left;
+ margin-bottom: 20px;
+}
+
+/* Estilos para o layout em grade */
+.policy-section-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+
+/* Estilos para cada bloco de política */
+.policy-section-block {
+    display: flex;
+    flex-direction: column; /* Organiza os filhos (ícone e texto) verticalmente */
+    align-items: flex-start;
+}
+
+/* Ícone */
+.icon-placeholder {
+ font-size: 24px;
+ color: var(--color-golden);
+ margin-bottom: 20px;
+}
+
+
+/* Novo contêiner para o título e o texto */
+.policy-section-content {
+  flex: 1; /* Faz com que o conteúdo preencha o espaço restante */
+}
+
+.policy-section-title {
+    font-family: var(--font-base);
+    color: var(--color-white);
+    margin-bottom: 15px;
+    font-size: 28px;
+    line-height: 1.2;
+}
+
+.policy-section-text {
+    font-family: var(--font-alt);
+    color: var(--color-grey);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 28px;
+    margin-bottom: 10px;
+}
+
+@media screen and (max-width: 900px) {
+  .policy-section-grid {
+    grid-template-columns: 1fr; /* Volta para 1 coluna em telas pequenas */
+  }
+}

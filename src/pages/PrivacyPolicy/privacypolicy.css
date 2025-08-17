@@ -1,0 +1,89 @@
+/* Contêiner principal da página*/
+.app__privacypolicy {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 100%;
+  min-height: 80vh;
+}
+
+
+/* Estilos para a secção do título (SubHeading) */
+.app__privacypolicy .app__wrapper_info {
+  width: 100%;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+
+/* Container principal da página */
+.privacy-policy-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 4rem auto;
+    padding: 2rem;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.policy-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: #000;
+}
+
+/* Grelha dos blocos de conteúdo */
+.policy-section-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Centraliza os blocos na horizontal */
+    gap: 3rem; /* Espaçamento entre os blocos */
+}
+
+/* Estilo de cada bloco */
+.policy-section-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+    /* Ocupa metade da largura do contentor, com um pequeno ajuste para o espaçamento */
+    flex-basis: calc(50% - 1.5rem); 
+    box-sizing: border-box;
+}
+
+/* Estilo do placeholder do ícone */
+.icon-placeholder {
+    width: 60px;
+    height: 60px;
+    border: 2px solid #bbb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    color: #888;
+    font-size: 2rem;
+}
+
+/* Título e texto */
+.policy-section-title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #000;
+}
+
+.policy-section-text {
+    width: 100%;
+    height: auto; /* Para se ajustar ao texto real */
+    line-height: 1.6;
+    margin-bottom: 0.5rem;
+    text-align: left;
+}

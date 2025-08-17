@@ -88,8 +88,6 @@
 
 /* Estilos para os cards do menu */
 .card_menu{
-  background-color: var(--color-white); /* Usa uma das tuas variáveis globais */
-  border: 1px solid var(--color-white); /* Adiciona uma borda para destacar */
   width: 100%; /* Garante que o card ocupa toda a largura disponível */
   min-height: 300px; /* Usa um valor fixo em pixels como base, para ter mais controlo */
   max-height: 500px;

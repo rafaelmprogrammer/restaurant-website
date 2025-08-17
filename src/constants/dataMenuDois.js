@@ -1,114 +1,97 @@
-
-const entradas = [
+export const entradas = [
   {
-    title: 'Chapel Hill Shiraz',
+    key: 'menu_items.entradas.chapel_hill_shiraz',
     price: '$56',
-    tags: 'AU | Bottle',
+    // Não precisa mais de uma chave separada para tags, pois a `key` principal já te dá acesso a tudo
   },
   {
-    title: 'Catena Malbee',
+    key: 'menu_items.entradas.catena_malbee',
     price: '$59',
-    tags: 'AU | Bottle',
   },
   {
-    title: 'La Vieillw Rose',
+    key: 'menu_items.entradas.la_vieillw_rose',
     price: '$44',
-    tags: 'FR | 750 ml',
   },
   {
-    title: 'Rhino Pale Ale',
+    key: 'menu_items.entradas.rhino_pale_ale',
     price: '$31',
-    tags: 'CA | 750 ml',
   },
   {
-    title: 'Irish Guinness',
+    key: 'menu_items.entradas.irish_guinness',
     price: '$26',
-    tags: 'IE | 750 ml',
   },
 ];
 
-
-const segundoPrato = [
+export const segundoPrato = [
   {
-    title: 'Chapel Hill Shiraz',
+    key: 'menu_items.segundo_prato.chapel_hill_shiraz',
     price: '$56',
-    tags: 'AU | Bottle',
   },
   {
-    title: 'Catena Malbee',
+    key: 'menu_items.segundo_prato.catena_malbee',
     price: '$59',
-    tags: 'AU | Bottle',
   },
   {
-    title: 'La Vieillw Rose',
+    key: 'menu_items.segundo_prato.la_vieillw_rose',
     price: '$44',
-    tags: 'FR | 750 ml',
   },
   {
-    title: 'Rhino Pale Ale',
+    key: 'menu_items.segundo_prato.rhino_pale_ale',
     price: '$31',
-    tags: 'CA | 750 ml',
   },
   {
-    title: 'Irish Guinness',
+    key: 'menu_items.segundo_prato.irish_guinness',
     price: '$26',
-    tags: 'IE | 750 ml',
   },
 ];
 
-const primeiroPrato = [
+export const primeiroPrato = [
   {
-    title: 'Aperol Sprtiz',
+    key: 'menu_items.primeiro_prato.aperol_sprtiz',
     price: '$20',
-    tags: 'Aperol | Villa Marchesi prosecco | soda | 30 ml',
   },
   {
-    title: "Dark 'N' Stormy",
+    key: 'menu_items.primeiro_prato.dark_n_stormy',
     price: '$16',
-    tags: 'Dark rum | Ginger beer | Slice of lime',
   },
   {
-    title: 'Daiquiri',
+    key: 'menu_items.primeiro_prato.daiquiri',
     price: '$10',
-    tags: 'Rum | Citrus juice | Sugar',
   },
   {
-    title: 'Old Fashioned',
+    key: 'menu_items.primeiro_prato.old_fashioned',
     price: '$31',
-    tags: 'Bourbon | Brown sugar | Angostura Bitters',
   },
   {
-    title: 'Negroni',
+    key: 'menu_items.primeiro_prato.negroni',
     price: '$26',
-    tags: 'Gin | Sweet Vermouth | Campari | Orange garnish',
   },
 ];
 
-const bebidas = [
+export const bebidas = [
   {
-    title: 'Aperol Sprtiz',
+    key: 'menu_items.bebidas.aperol_sprtiz',
     price: '$20',
-    tags: 'Aperol | Villa Marchesi prosecco | soda | 30 ml',
   },
   {
-    title: "Dark 'N' Stormy",
+    key: 'menu_items.bebidas.dark_n_stormy',
     price: '$16',
-    tags: 'Dark rum | Ginger beer | Slice of lime',
   },
   {
-    title: 'Daiquiri',
+    key: 'menu_items.bebidas.daiquiri',
     price: '$10',
-    tags: 'Rum | Citrus juice | Sugar',
   },
   {
-    title: 'Old Fashioned',
+    key: 'menu_items.bebidas.daiquiri',
+    price: '$10',
+  },
+  {
+    key: 'menu_items.bebidas.old_fashioned',
     price: '$31',
-    tags: 'Bourbon | Brown sugar | Angostura Bitters',
   },
   {
-    title: 'Negroni',
+    key: 'menu_items.bebidas.negroni',
     price: '$26',
-    tags: 'Gin | Sweet Vermouth | Campari | Orange garnish',
   },
 ];
 

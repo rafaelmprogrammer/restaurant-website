@@ -4,17 +4,18 @@ import Home from './pages/home';
 import Specialities from './pages/Specialities/specialities';
 import MenuAndTakeaway from './pages/MenuAndTakeaway/menutakeaway';
 import GroupMenu from './pages/GroupMenu/groupmenu';
-import Reservations from './pages/reservations';
-import PrivacyPolicy from './pages/privacypolicy';
+import Reservations from './pages/Reservas/reservations';
+import PrivacyPolicy from './pages/PrivacyPolicy/privacypolicy';
 
 import './App.css';
 import Navbar from './components/Navbar/Navbar';
-import Footer from './container/Footer/Footer';
+import Footer from './components/Footer/Footer';
 import GroupMenuUm from './pages/MenusIndividuais/groupmenu1';
 import GroupMenuDois from './pages/MenusIndividuais/groupmenu2';
-import Events from './pages/events';
-import LegalWarn from './pages/legalwarn';
-import CookiesPolicy from './pages/cookiespolicy';
+import Events from './pages/Eventos/events';
+import EventsDetails from './pages/Eventos/eventDetails';
+import LegalWarn from './pages/LegalWarning/legalwarn';
+import CookiesPolicy from './pages/CookiesPolicy/cookiespolicy';
 
 const App = () => (
   <div className="page-container">
@@ -29,6 +30,7 @@ const App = () => (
           <Route path="/src/pages/groupmenu2.jsx" element={<GroupMenuDois />} />
           <Route path="/src/pages/specialities.jsx" element={<Specialities />} />
           <Route path="/src/pages/events.jsx" element={<Events />} />
+          <Route path="/events/:id" element={<EventsDetails />} />
           <Route path="/src/pages/reservations.jsx" element={<Reservations />} />
           <Route path="/src/pages/privacypolicy.jsx" element={<PrivacyPolicy />} />
           <Route path="/src/pages/legalwarn.jsx" element={<LegalWarn />} />

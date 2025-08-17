@@ -1,0 +1,37 @@
+/* Contêiner principal da página*/
+.app__legalwarn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 80vh;
+}
+
+
+/* Estilos para a secção do título (SubHeading) */
+.app__legalwarn .app__wrapper_info {
+  width: 100%;
+  text-align: left;
+  align-self: flex-start;
+  margin-bottom: 20px;
+}
+
+/* Estilos para o novo título */
+.additional-title {
+    font-family: var(--font-base);
+    color: var(--color-golden); /* Cor para o título */
+    font-size: 32px;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+/* Estilos para o novo parágrafo de texto */
+.additional-text {
+    font-family: var(--font-alt);
+    color: var(--color-grey);
+    font-size: 16px;
+    line-height: 28px;
+    max-width: 800px; /* Limita a largura para melhor leitura */
+    margin-bottom: 40px;
+}

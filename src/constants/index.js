@@ -1,6 +1,8 @@
 import images from './images';
-import meal from '../assets/meal.mp4';
+import pratos from './pratos';
 import dataMenuUm from './dataMenuUm';
 import dataMenuDois from './dataMenuDois';
+import dataEvents from './dataEvents';
+import policySections from './dataPrivacyPolicy';
 
-export { images, meal, dataMenuDois, dataMenuUm };
+export { images, pratos, dataMenuDois, dataMenuUm, dataEvents, policySections };

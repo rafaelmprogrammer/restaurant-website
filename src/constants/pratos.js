@@ -64,3 +64,5 @@ export const pratos = [
   },
   
 ];
+
+export default pratos;

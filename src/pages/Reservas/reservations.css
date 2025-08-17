@@ -1,0 +1,417 @@
+/* Contêiner principal da página*/
+.app__reservations {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 80vh;
+}
+
+/* Estilos para a secção do título (SubHeading) */
+.app__reservations .app__wrapper_info {
+    width: 100%;
+    text-align: left;
+    margin-bottom: 20px;
+    align-self: flex-start;
+}
+
+/* Novo contêiner flex para o layout de duas colunas */
+.app__reservations-flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 3rem;
+    width: 100%;
+    max-width: 1200px; /* Limite a largura para melhor leitura */
+}
+
+/* Contêiner do Formulário de Reserva */
+.app__reservation-content {
+    background-color: #121212;
+    color: #f0f0f0;
+    padding: 2rem;
+    font-family: Arial, sans-serif;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    flex: 2; /* Ocupa 2/3 do espaço */
+    min-width: 0; /* Permite que o conteúdo diminua */
+}
+
+/* Contêiner das Informações de Contacto */
+.app__find-us-content {
+    background-color: #121212;
+    color: #f0f0f0;
+    padding: 2rem;
+    font-family: Arial, sans-serif;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    flex: 1; /* Ocupa 1/3 do espaço */
+    min-width: 0;
+}
+
+/* Estilos específicos para a secção "Find Us" */
+.app__find-us-content h2 {
+    font-size: 2rem;
+    color: #DCCA87;
+    margin-bottom: 1rem;
+    font-family: 'Cormorant Upright', serif;
+}
+
+.app__find-us-content p {
+    font-family: 'Open Sans', sans-serif;
+    color: #AAAAAA;
+    line-height: 1.5;
+    margin-bottom: 0.5rem;
+}
+
+/* Estilos para os títulos dentro da secção "Find Us" */
+.p__cormorant {
+    font-family: 'Cormorant Upright', serif;
+    font-weight: bold;
+    color: #DCCA87;
+}
+
+.p__opensans {
+    font-family: 'Open Sans', sans-serif;
+    color: #AAAAAA;
+}
+
+/*
+    ------------------------------------------------------
+    NOVOS ESTILOS PARA A SECÇÃO DO MAPA
+    ------------------------------------------------------
+*/
+.app__map {
+    width: 100%;
+    max-width: 1200px;
+    margin-top: 3rem;
+    text-align: center;
+}
+
+.app__map h2 {
+    font-size: 2rem;
+    color: #DCCA87;
+    margin-bottom: 1rem;
+    font-family: 'Cormorant Upright', serif;
+}
+
+.map-container {
+    width: 100%;
+    height: 400px; /* Altura fixa para o mapa */
+    background-color: #333; /* Cor de fundo enquanto o mapa carrega */
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Media query para ecrãs mais pequenos (telemóveis e tablets) */
+@media (max-width: 900px) {
+    .app__reservations-flex-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .app__reservation-content,
+    .app__find-us-content {
+        width: 100%;
+        max-width: 600px;
+        margin-bottom: 2rem;
+    }
+}
+
+/*
+    ------------------------------------------------------
+    ESTILOS DOS ELEMENTOS ANTERIORES (SEM ALTERAÇÕES SIGNIFICATIVAS)
+    ------------------------------------------------------
+*/
+
+/* Cabeçalho com ícones */
+.booking-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #444;
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap; /* Permite quebrar linha em ecrãs pequenos */
+    gap: 1rem;
+}
+
+.header-item {
+    background: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 8px;
+    color: #f0f0f0;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    flex: 1;
+}
+
+.header-item:hover {
+    background-color: #2a2a2a;
+    transform: translateY(-2px);
+}
+
+.header-item .icon {
+    font-size: 1.2rem;
+}
+
+/* Aviso de mesa específica */
+.booking-alert {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    background-color: #382d1c;
+    border: 1px solid #5a4b2c;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+}
+
+.booking-alert .icon {
+    color: #f1c40f;
+}
+
+/* Formulário e suas linhas */
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-row {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+/* Campos de entrada e rótulos */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.form-group label {
+    font-size: 0.9rem;
+    color: #aaa;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.form-group input {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    color: #f0f0f0;
+    padding: 0.8rem;
+    border-radius: 4px;
+    font-size: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Layout específico para o campo de telefone */
+.phone-input-container {
+    display: flex;
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.phone-prefix {
+    background-color: #2a2a2a;
+    padding: 0 0.8rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-right: 1px solid #333;
+}
+
+.phone-input-container input {
+    border: none;
+    flex: 1;
+}
+
+/* Linha dos prefixos (radio buttons) */
+.form-prefixes {
+    gap: 2rem;
+}
+
+/* Legenda de campos obrigatórios */
+.form-legend {
+    font-size: 0.8rem;
+    color: #aaa;
+    margin-top: -0.5rem;
+}
+
+.required-star {
+    color: #e74c3c;
+    font-size: 1.2rem;
+    line-height: 0;
+}
+
+/* Botão de reserva */
+.custom__button {
+    background-color: #5a4b2c;
+    color: #f0f0f0;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+    width: 100%;
+    margin-top: 1rem;
+}
+
+/* Estilos para a mensagem de feedback */
+.message-box {
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    font-weight: bold;
+    text-align: center;
+    animation: fadeInOut 5s forwards;
+    opacity: 0;
+}
+
+.message-box.success {
+    background-color: #274b29;
+    color: #a3e635;
+    border: 1px solid #4ade80;
+}
+
+.message-box.error {
+    background-color: #562727;
+    color: #ef4444;
+    border: 1px solid #f87171;
+}
+
+/* Animação para a mensagem */
+@keyframes fadeInOut {
+    0% { opacity: 0; transform: translateY(-10px); }
+    10% { opacity: 1; transform: translateY(0); }
+    90% { opacity: 1; transform: translateY(0); }
+    100% { opacity: 0; transform: translateY(-10px); }
+}
+
+/* Estilos para os modais (sem alterações) */
+.modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    position: relative;
+    max-width: 90%;
+    width: auto;
+}
+
+@media (min-width: 768px) {
+    .modal-content {
+        width: 400px;
+    }
+}
+
+.modal-close-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: none;
+    border: none;
+    color: #aaa;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.guests-picker-container,
+.date-picker-container,
+.time-picker-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.guests-picker-container button {
+    background-color: #333;
+    color: #f0f0f0;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.time-picker-container select {
+    background-color: #1e1e1e;
+    color: #f0f0f0;
+    border: 1px solid #444;
+    padding: 0.5rem;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.react-calendar {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    color: #f0f0f0;
+    width: 100%;
+}
+
+.react-calendar__navigation {
+    background: #121212;
+    border-bottom: 1px solid #333;
+}
+
+.react-calendar__navigation button {
+    color: #f0f0f0;
+    font-weight: bold;
+    background-color: transparent;
+    border-radius: 4px;
+}
+
+.react-calendar__tile {
+    color: #f0f0f0;
+    background-color: transparent;
+    border-radius: 4px;
+}
+
+.react-calendar__tile--now {
+    background: #3c3c3c;
+}
+
+.react-calendar__tile--active {
+    background: #5a4b2c;
+    color: #fff;
+    border-radius: 4px;
+}

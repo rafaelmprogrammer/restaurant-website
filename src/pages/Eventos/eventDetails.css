@@ -1,0 +1,31 @@
+/* Contêiner principal da página*/
+.app__events-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 80vh;
+}
+
+
+/* Estilos para a secção do título (SubHeading) */
+.app__events-details .app__wrapper_info {
+  width: 100%;
+  text-align: left;
+  margin-bottom: 20px;
+  align-self: flex-start;
+}
+
+
+.app__event-details-content h1{
+  text-align: center;
+  width: 100%;
+}
+
+.app__event-image{
+    height: 100%;
+    min-width: 300px;
+    object-fit: cover;
+    margin-top: 50px;
+}
