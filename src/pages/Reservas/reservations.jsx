@@ -315,7 +315,7 @@ function Reservations() {
                             <span>{t('required_field')}</span>
                         </div>
 
-                        <button type="submit" className="custom__button">{t('make_reservation_button')}</button>
+                        <button type="submit" className="custom__button custom__button-reservation ">{t('make_reservation_button')}</button>
                     </form>
                 </div>
 
