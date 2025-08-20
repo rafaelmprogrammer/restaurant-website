@@ -118,14 +118,12 @@
 .carousel-control-prev,
 .carousel-control-next {
   width: 5%; 
-  background: transparent; 
 }
 
 /* Estiliza o ícone da seta */
 .carousel-control-prev-icon,
 .carousel-control-next-icon {
   background-image: none; 
-  color: var(--color-white); 
   font-size: 5rem; 
   display: flex;
   justify-content: center;

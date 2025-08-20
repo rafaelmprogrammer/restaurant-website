@@ -1,4 +1,5 @@
 import React from 'react';
+import CookieConsent from '../components/CookiesConsent/CookieConsent';
 
 import {
   Header,
@@ -8,6 +9,7 @@ function Home() {
   return (    
   <div>
         <Header />
+        <CookieConsent />
   </div>
 );
 }

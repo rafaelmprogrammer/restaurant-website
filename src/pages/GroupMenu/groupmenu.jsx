@@ -12,7 +12,7 @@ function GroupMenu() {
   return (    
   <div className="app__menuGroup section__padding app__bg" id="menu">
     <div className="app__wrapper_info">
-      <SubHeading title={t("menuGroupTitle")}/>
+      <SubHeading title={t("groupMenuTitle")}/>
     </div>
     {/* Novo contêiner para a imagem e o texto */}
     <div className="app__menuGroup-content">

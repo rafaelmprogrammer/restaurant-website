@@ -1,0 +1,14 @@
+.cookie-banner{
+    background-color: var(--color-black);
+    box-shadow: var(--color-gray) 0px 0px 2px;
+    color: var(--color-white);
+    font-family: var(--font-alt);
+    font-size: 1.2em;
+    border: none;
+}
+
+
+.cookie-buttons button:hover{
+   background-color: var(--color-white);
+   color: var(--color-black);
+}
