@@ -28,7 +28,6 @@
 
 /* Contêiner do Formulário de Reserva */
 .app__reservation-content {
-    background-color: #121212;
     color: #f0f0f0;
     padding: 2rem;
     font-family: Arial, sans-serif;
@@ -40,7 +39,6 @@
 
 /* Contêiner das Informações de Contacto */
 .app__find-us-content {
-    background-color: #121212;
     color: #f0f0f0;
     padding: 2rem;
     font-family: Arial, sans-serif;

@@ -84,6 +84,7 @@
   max-height: 200px;
   display: block;
   margin: 0 auto; 
+  cursor: pointer;
 }
 
 /* Estilos para os cards do menu */

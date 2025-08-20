@@ -4,7 +4,7 @@ import Carousel from 'react-bootstrap/Carousel';
 import Container from 'react-bootstrap/Container';
 import Row from 'react-bootstrap/Row';
 import Col from 'react-bootstrap/Col';
-import Card from 'react-bootstrap/Card';
+import {Modal, Button, Card} from 'react-bootstrap';
 
 // Componente para o título e as classes CSS
 import SubHeading from '../../container/SubHeading/SubHeading.jsx'; 
@@ -18,6 +18,18 @@ const MenuAndTakeaway = () => {
   const { t } = useTranslation();
   // Estado para controlar o filtro ativo
   const [filtroAtivo, setFiltroAtivo] = useState('todos');
+  
+  const [showModal, setShowModal] = useState(false);
+  const [selectedImage, setSelectedImage] = useState('');
+
+  const handleShowModal = (imageSrc) => {
+    setSelectedImage(imageSrc);
+    setShowModal(true);
+  }
+
+  const handleCloseModal = () => {
+    setShowModal(false);
+  }
 
   // Lista dos filtros disponíveis
   const filtros = ["todos", "carne", "peixe", "vegetariano", "entradas", "takeaway"];
@@ -106,7 +118,7 @@ const MenuAndTakeaway = () => {
                     <Col xs={12} md={3} key={prato.id}>
                       <Card className="text-center card_menu">
                         {/* Imagem do prato */}
-                        <Card.Img variant="top" className="carousel__image_menu" src={prato.imagem} />
+                        <Card.Img variant="top" className="carousel__image_menu" src={prato.imagem} onClick={() => handleShowModal(prato.imagem)}/>
                         <Card.Body>
                           {/* Título e descrição do prato */}
                           <Card.Title className="card_title_menu">{t(prato.nomeKey)}</Card.Title>
@@ -121,6 +133,14 @@ const MenuAndTakeaway = () => {
           ))}
         </Carousel>
       </div>
+      {/* NOVO CÓDIGO - A modal para exibir a imagem em grande */}
+      <Modal show={showModal} onHide={handleCloseModal} size="lg" centered className='d-flex justify-content-center align-items-center'>
+        <Modal.Header closeButton>
+           </Modal.Header>
+           <Modal.Body className="d-flex justify-content-center">
+            <img src={selectedImage} alt="Imagem do Prato" className="img-fluid" style={{ maxHeight: '80vh' }} />
+            </Modal.Body>
+        </Modal>
     </div>
   );
 };
