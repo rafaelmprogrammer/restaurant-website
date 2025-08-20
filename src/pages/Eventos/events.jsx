@@ -30,7 +30,7 @@ function Events() {
                 <Row className="justify-content-center mb-4 gx-5">
                   {slide.slice(0, 3).map(event => (
                     <Col key={event.id} xs={12} md={3} className="mb-3">
-                      <Card>
+                      <Card className='custom-event-card'>
                         <Card.Img 
                           variant="top" 
                           src={event.image} 
@@ -57,7 +57,7 @@ function Events() {
                 <Row className="justify-content-center gx-5">
                   {slide.slice(3, 6).map(event => (
                     <Col key={event.id} xs={12} md={3} className="mb-3">
-                      <Card>
+                      <Card className='custom-event-card'>
                         <Card.Img 
                           variant="top" 
                           src={event.image} 

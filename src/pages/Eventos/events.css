@@ -16,24 +16,30 @@
   margin-bottom: 20px;
 }
 
+.events-carousel-container .custom-event-card{
+  width: 100%; /* Garante que o card ocupa toda a largura disponível */
+  min-height: 300px; /* Usa um valor fixo em pixels como base, para ter mais controlo */
+  max-height: 500px;
+}
+
 .custom-event-card-title {
     font-family: var(--font-base);
     font-size: 1.6rem;
     font-weight: 700;
     color: var(--color-black);
-    margin-bottom: 10px;
+    margin-bottom: 20px;
 }
 
 .custom-event-card-text{
     font-family: var(--font-alt);
     font-size: 1.2rem;
     color: var(--color-black);
-    margin-bottom: 10px;
+    margin-bottom: 20px;
 }
 
 
 .custom__button-events{
-    margin: 10px 0;
+    margin: 40px 0;
     line-height: 20px;
 }
 

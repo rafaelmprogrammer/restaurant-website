@@ -11,7 +11,7 @@ function Specialities() {
   // Hook para tradução do conteúdo
   const { t } = useTranslation();
   return (    
-    <div className="app__specialMenu section__padding app__bg" id="menu">
+    <div className="app__specialMenu section__padding app__bg">
       <div className="app__wrapper_info">
         <SubHeading title={t("specialitiesTitle")}/>
       </div>
