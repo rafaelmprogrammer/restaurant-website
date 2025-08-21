@@ -1,7 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { Alert, Button } from 'react-bootstrap';
-import './CookieConsent.css'; // Opcional: para estilos adicionais
+import './CookieConsent.css'; 
 import { useTranslation } from 'react-i18next';
+
+
 const COOKIE_CONSENT_KEY = 'user_cookie_consent';
 
 const CookieConsent = () => {
@@ -9,46 +11,41 @@ const CookieConsent = () => {
     const [showBanner, setShowBanner] = useState(false);
 
   useEffect(() => {
-    // Verifica se a preferência do utilizador já foi definida
+    //Checks whether the user preference has already been set
     const consent = localStorage.getItem(COOKIE_CONSENT_KEY);
     if (consent === null) {
-      // Se não houver preferência, mostra o banner
+      //If there is no preference, display the banner
       setShowBanner(true);
     }
-  }, []); // O array vazio garante que este efeito corre apenas uma vez, na montagem do componente
+  }, []); 
 
   const handleAccept = () => {
-    // Define a preferência do utilizador como 'aceite'
+    //Set the user preference to "accept"
     localStorage.setItem(COOKIE_CONSENT_KEY, 'accepted');
     setShowBanner(false);
-    // Aqui pode adicionar lógica para ativar cookies de análise, etc.
-    console.log("Cookies aceites.");
   };
 
   const handleDecline = () => {
-    // Define a preferência do utilizador como 'rejeitado'
+    //Set the user preference to "reject"
     localStorage.setItem(COOKIE_CONSENT_KEY, 'declined');
     setShowBanner(false);
-    // Aqui pode adicionar lógica para desativar todos os cookies não essenciais
-    console.log("Cookies rejeitados.");
   };
 
+  //Don't render anything if the banner should not be displayed
   if (!showBanner) {
-    return null; // Não renderiza nada se o banner não deve ser mostrado
+    return null;
   }
 
   return (
     <Alert 
-      className="cookie-banner" 
-      style={{ position: 'fixed', bottom: 0, left: 0, width: '100%', margin: 0, padding: '20px', zIndex: 1000 }}
-    >
+      className="cookie-banner">
       <div className="d-flex justify-content-between align-items-center">
         <p className="mb-0">{t("textCookies")}<a href="/src/pages/CookiesPolicy/cookiespolicy.jsx" className="text-white"> {t("cookiesPolicy")}</a>.</p>
         <div className="cookie-buttons">
-          <Button onClick={handleAccept} variant="outline-light" size="md" className="me-3">
+          <Button onClick={handleAccept} variant="outline-light" size="md" className="me-3 button-accept">
             {t("aceptCookies")}
           </Button>
-          <Button onClick={handleDecline} variant="outline-light" size="md">
+          <Button onClick={handleDecline} variant="outline-light" size="md" className='me-3'>
             {t("rejectCookies")}
           </Button>
         </div>
