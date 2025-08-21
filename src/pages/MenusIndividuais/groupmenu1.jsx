@@ -1,13 +1,12 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import MenuItem from '../../components/Menuitem/MenuItem.jsx';
-import data from './dataMenuUm.js'; // <-- Importa os dados do Menu Um
+import data from './dataMenuUm.js'; 
 import SubHeading from '../../components/SubHeading/SubHeading.jsx'; 
 import './menusIndividuais.css';
 import images from '../../constants/images.js';
 
 function GroupMenuUm() {
-  // Hook para tradução do conteúdo
   const { t } = useTranslation();
 
   return (

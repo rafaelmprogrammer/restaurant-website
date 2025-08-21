@@ -1,39 +1,50 @@
-/* Contêiner principal da página*/
+/* Main container*/
 .app__menuGroup {
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
-  align-items: flex-start;
+  justify-content: center;
+  align-items: center;
   width: 100%;
   min-height: 80vh;
 }
 
 
-/* Estilos para a secção do título (SubHeading) */
+/* SubHeading */
 .app__menuGroup .app__wrapper_info {
   width: 100%;
   text-align: left;
   margin-bottom: 20px;
+  align-self: flex-start;
 }
 
 
-/* Contêiner que agora usa Grid */
+/* Content container */
 .app__menuGroup-content {
-  display: grid;
-  grid-template-columns: auto 1fr; 
-  column-gap: 50px; 
+  display: flex;
   justify-content: center;
-  align-items: center;    
+  align-items: center;
+  gap: 5rem; 
   width: 100%;
-  margin-top: 50px;
+  margin-top: 5rem;
 }
 
-/* Contêiner da Imagem - Alinhamento à esquerda na sua coluna */
+/* Image on the left*/
 .app__menuGroup-menu {
-  justify-self: start; 
+  flex-shrink: 0; 
+  max-width: 50%;
 }
 
-/* Contêiner do Texto e do Botão - Alinhamento ao centro na sua coluna */
+/* Image */
+.app__groupMenu-menu_img {
+  max-width: 400px; 
+  width: 100%;      
+  height: auto;
+  object-fit: cover;
+  margin-left: 50px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
+}
+
+/* Text and Button*/
 .app__menuGroup-text-button {
   display: flex;
   flex-direction: column;
@@ -44,12 +55,26 @@
   width: 50%;
 }
 
-/* A imagem em si */
-.app__groupMenu-menu_img {
-  max-width: 400px; 
-  width: 100%;      
-  height: auto;
-  object-fit: cover;
-  margin-left: 50px;
+
+/* --- Media Queries para Responsividade --- */
+@media screen and (max-width: 950px) {
+
+  .app__menuGroup-content {
+    flex-direction: column; 
+    text-align: center;
+  }
+
+  .app__menuGroup-menu,
+  .app__menuGroup-text-button {
+    max-width: 90%;
+    align-items: center;
+    text-align: center;
+  }
 }
 
+@media screen and (max-width: 650px) {
+  .app__menuGroup .app__wrapper_info {
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+}

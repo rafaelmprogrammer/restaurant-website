@@ -1,7 +1,5 @@
-import bifeImagem from '../../assets/gallery01.png';
-import bacalhauImagem from '../../assets/gallery02.png';
-import sopaImagem from '../../assets/gallery03.png';
-import kebabImagem from '../../assets/gallery04.png';
+//Importing images 
+import images from "../../constants/images";
 
 
 
@@ -10,7 +8,7 @@ export const pratos = [
     id: 1,
     nome: "Bife à Portuguesa",
     descricao: "Bife de vaca grelhado, com ovo e batatas fritas.",
-    imagem: bifeImagem,
+    imagem: images.gallery01,
     categorias: ["carne", "takeaway"],
     nomeKey: "bifePortuguesaNome",
     descricaoKey: "bifePortuguesaDescricao"
@@ -19,7 +17,7 @@ export const pratos = [
     id: 2,
     nome: "Bacalhau à Brás",
     descricao: "Um clássico português com bacalhau desfiado, batata palha e ovo.",
-    imagem: bacalhauImagem,
+    imagem: images.gallery02,
     categorias: ["peixe", "takeaway"],
     nomeKey: "bacalhauBrasNome",
     descricaoKey: "bacalhauBrasDescricao"
@@ -28,7 +26,7 @@ export const pratos = [
     id: 3,
     nome: "Sopa de Legumes",
     descricao: "Sopa do dia com legumes frescos da estação.",
-    imagem: sopaImagem,
+    imagem: images.gallery03,
     categorias: ["vegetariano", "entradas"],
     nomeKey: "sopaLegumesNome",
     descricaoKey: "sopaLegumesDescricao"
@@ -37,7 +35,7 @@ export const pratos = [
     id: 4,
     nome: "Kebab no prato",
     descricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-    imagem: kebabImagem,
+    imagem: images.gallery04,
     categorias: ["carne", "takeaway"],
     nomeKey: "kebabPratoNome",
     descricaoKey: "kebabPratoDescricao"
@@ -47,7 +45,7 @@ export const pratos = [
     id: 5,
     nome: "Bitoque",
     descricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-    imagem: sopaImagem,
+    imagem: images.gallery03,
     categorias: ["carne", "takeaway"],
     nomeKey: "bitoqueNome",
     descricaoKey: "bitoqueDescricao"
@@ -57,7 +55,7 @@ export const pratos = [
     id: 6,
     nome: "Bifana",
     descricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-    imagem: bifeImagem,
+    imagem: images.gallery01,
     categorias: ["carne", "takeaway"],
     nomeKey: "bifanaNome",
     descricaoKey: "bifanaDescricao"

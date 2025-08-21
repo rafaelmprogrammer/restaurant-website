@@ -1,26 +1,24 @@
 
-/* --- ESTILOS GERAIS DA PÁGINA MENU AND TAKEAWAY --- */
+/* --- GENERAL STYLES OF THE PAGE MENU AND TAKEAWAY --- */
 
-/* Contêiner principal da página*/
+/* Main container */
 .app__menu_takeaway {
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
-  align-items: flex-start;
+  justify-content: center;
+  align-items: center;
   width: 100%;
   min-height: 80vh;
 }
 
-
-/* Estilos para a secção do título (SubHeading) */
 .app__menu_takeaway .app__wrapper_info {
   width: 100%;
   text-align: left;
   margin-bottom: 20px;
+  align-self: flex-start;
 }
 
-
-/* Estilos para os filtros */
+/*Filters*/
 .app__menu-filtros {
   display: flex;
   width: 100%; 
@@ -31,7 +29,6 @@
   margin: 0 0 50px 0;
 }
 
-/* Estilos para os botões de filtro */
 .btn-filtro {
   background-color: transparent;
   border: none;
@@ -48,7 +45,6 @@
   color: var(--color-golden);
 }
 
-/* Adiciona a barra vertical a separar os filtros*/
 .btn-filtro:not(:last-child)::after {
   content: '';
   position: absolute;
@@ -65,7 +61,7 @@
   color: var(--color-golden); 
 }
 
-/* Estilos para o carousel */
+/*Carousel*/
 .app__menu-carousel {
   width: 100%;
   margin: auto auto 100px auto;
@@ -87,14 +83,14 @@
   cursor: pointer;
 }
 
-/* Estilos para os cards do menu */
+/*Card*/
 .card_menu{
-  width: 100%; /* Garante que o card ocupa toda a largura disponível */
-  min-height: 300px; /* Usa um valor fixo em pixels como base, para ter mais controlo */
+  width: 100%; 
+  min-height: 300px; 
   max-height: 500px;
 }
 
-/*Estilos para o título e texto dos cards*/
+
 .card_title_menu {
   font-family: var(--font-base);
   font-size: 1.6rem;
@@ -110,18 +106,17 @@
   margin-bottom: 0;
 }
 
-/* Separar os controlos do carousel dos cards */
+
 .app__menu-carousel .row {
   padding: 0 50px;
 }
 
-/* Estiliza os botões do carrossel (setas) */
 .carousel-control-prev,
 .carousel-control-next {
   width: 5%; 
 }
 
-/* Estiliza o ícone da seta */
+
 .carousel-control-prev-icon,
 .carousel-control-next-icon {
   background-image: none; 
@@ -131,7 +126,7 @@
   align-items: center;
 }
 
-/* Adiciona a tua própria seta, se necessário */
+
 .carousel-control-prev-icon::before {
   content: '‹';
 }
@@ -145,6 +140,13 @@
   color: var(--color-golden); 
 }
 
+/*Pop-up Image*/
+.img-modal{
+  max-height: 80vh;
+}
+
+
+/*Responsivity - Media Queries*/
 
 @media screen and (min-width: 2001px) {
 
@@ -154,7 +156,6 @@
     align-items: center;
   }
 
-  /* Aumenta o tamanho dos cards para ecrãs grandes */
   .card_menu {
     min-height: 500px;
     max-height: 800px;
@@ -162,7 +163,7 @@
   }
   .carousel__image_menu {
     width: 100%;
-    max-height: 350px; /* Aumenta a altura máxima */
+    max-height: 350px; 
   }
   .card_title_menu {
     font-size: 2.5rem;
@@ -184,7 +185,6 @@
     max-width: 90%;
   }
 
-  /* Mantém o tamanho original ou ajusta se necessário */
   .card_menu {
     width: 100%;
     min-height: 250px;
@@ -247,7 +247,6 @@
     gap: 5px; 
   }
 
-  /* Faz os cards terem uma altura mais adequada para mobile */
   .card_menu {
     width: 100%;
     min-height: 200px;
@@ -265,10 +264,10 @@
   }
 
   .card_title_menu {
-    font-size: 1.2rem; /* Reduz para um tamanho mais adequado para mobile */
+    font-size: 1.2rem; 
   }
   .card_text_menu {
-    font-size: 0.9rem; /* Torna a descrição mais pequena */
+    font-size: 0.9rem; 
   }
 
   .app__menu-carousel .carousel-item .row{

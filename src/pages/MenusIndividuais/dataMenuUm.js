@@ -2,7 +2,6 @@ export const entradas = [
   {
     key: 'menu_items.entradas.chapel_hill_shiraz',
     price: '$56',
-    // Não precisa mais de uma chave separada para tags, pois a `key` principal já te dá acesso a tudo
   },
   {
     key: 'menu_items.entradas.catena_malbee',
