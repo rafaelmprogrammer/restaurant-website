@@ -1,3 +1,10 @@
+/**
+ * MenuItem Component
+ * This component displays a single menu item with its title, price, and tags.
+ * It is styled using CSS defined in MenuItem.css.
+ */
+
+ /*Define the base layout of the component*/
 .app__menuitem {
   width: 100%;
   margin: 1rem 0;
@@ -5,21 +12,35 @@
   flex-direction: column;
 }
 
+/* Define the layout of the header section of the menu item */
 .app__menuitem-head {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
+/* Define the layout of the tags of the menu item */
 .app__menuitem-sub {
   width: 100%;
   margin-top: 0.2rem;
 }
 
+/* Style the text in the sub section of the menu item */
+.app__menuitem-sub p {
+  color: #AAA;
+}
+
+/* Style the name of the menu item */
 .app__menuitem-name {
   flex: 1;
 }
 
+/* Style the text in the name section of the menu item */
+.app__menuitem-name p{
+  color: #DCCA87;
+}
+
+/* Style the price section of the menu item */
 .app__menuitem-dash {
   width: 90px;
   height: 1px;
@@ -27,6 +48,7 @@
   margin: 0 1rem;
 }
 
+/* Style the price text in the menu item */
 .app__menuitem-price {
   display: flex;
   justify-content: flex-end;

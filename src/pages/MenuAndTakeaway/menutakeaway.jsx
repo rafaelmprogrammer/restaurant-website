@@ -7,11 +7,11 @@ import Col from 'react-bootstrap/Col';
 import {Modal, Button, Card} from 'react-bootstrap';
 
 // Componente para o título e as classes CSS
-import SubHeading from '../../container/SubHeading/SubHeading.jsx'; 
+import SubHeading from '../../components/SubHeading/SubHeading.jsx'; 
 // Estilos específicos da página de MenuAndTakeaway
 import './MenuAndTakeaway.css';
 // Ficheiro de dados com a lista de pratos
-import { pratos } from '../../constants/pratos.js';
+import { pratos } from './pratos.js';
 
 const MenuAndTakeaway = () => {
   // Hook para tradução do conteúdo

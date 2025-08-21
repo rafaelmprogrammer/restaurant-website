@@ -1,10 +1,12 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import './Header.css';
+import './Home.css';
 import { SubHeading } from '../../components';
-import Gallery from '../Gallery/Gallery';
+import Gallery from './Gallery/Gallery';
+import CookieConsent from '../../components/CookiesConsent/CookieConsent';
 
-const Header = () => {
+
+const Home = () => {
 
   const {t} = useTranslation();
 
@@ -22,8 +24,9 @@ const Header = () => {
     </div>
     <div className="app__wrapper_gallery">
       <Gallery />
-    </div>
+    </div> 
+    <CookieConsent />
   </div>
 )};
 
-export default Header;
+export default Home;

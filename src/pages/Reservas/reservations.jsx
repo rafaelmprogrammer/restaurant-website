@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import SubHeading from '../../container/SubHeading/SubHeading.jsx';
+import SubHeading from '../../components/SubHeading/SubHeading.jsx';
 import Calendar from 'react-calendar';
 import 'react-calendar/dist/Calendar.css';
 

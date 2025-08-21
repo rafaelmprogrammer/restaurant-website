@@ -1,6 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import SubHeading from '../../container/SubHeading/SubHeading.jsx'; 
+import SubHeading from '../../components/SubHeading/SubHeading.jsx'; 
 import './cookiespolicy.css';
 
 function CookiesPolicy() {

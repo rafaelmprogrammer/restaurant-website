@@ -1,11 +1,11 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom'; // Importa a componente Link
-import SubHeading from '../../container/SubHeading/SubHeading.jsx'; 
+import SubHeading from '../../components/SubHeading/SubHeading.jsx'; 
 import './events.css';
 import Carousel from 'react-bootstrap/Carousel';
 import { Container, Row, Col, Card, Button } from 'react-bootstrap';
-import { events } from '../../constants/dataEvents.js';
+import { events } from './dataEvents.js';
 import { FaBullseye } from 'react-icons/fa6';
 
 function Events() {

@@ -40,7 +40,7 @@ const CookieConsent = () => {
   return (
     <Alert 
       className="cookie-banner" 
-      style={{ position: 'fixed', bottom: 0, width: '100%', margin: 0, padding: '20px', zIndex: 1000 }}
+      style={{ position: 'fixed', bottom: 0, left: 0, width: '100%', margin: 0, padding: '20px', zIndex: 1000 }}
     >
       <div className="d-flex justify-content-between align-items-center">
         <p className="mb-0">{t("textCookies")}<a href="/src/pages/CookiesPolicy/cookiespolicy.jsx" className="text-white"> {t("cookiesPolicy")}</a>.</p>

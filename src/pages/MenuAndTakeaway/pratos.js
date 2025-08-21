@@ -1,7 +1,7 @@
-import bifeImagem from '../assets/gallery01.png';
-import bacalhauImagem from '../assets/gallery02.png';
-import sopaImagem from '../assets/gallery03.png';
-import kebabImagem from '../assets/gallery04.png';
+import bifeImagem from '../../assets/gallery01.png';
+import bacalhauImagem from '../../assets/gallery02.png';
+import sopaImagem from '../../assets/gallery03.png';
+import kebabImagem from '../../assets/gallery04.png';
 
 
 

@@ -1,8 +1,8 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import MenuItem from '../../components/Menuitem/MenuItem.jsx';
-import data from '../../constants/dataMenuDois.js'; // <-- CORRIGIDO AQUI
-import SubHeading from '../../container/SubHeading/SubHeading.jsx'; 
+import data from './dataMenuDois.js'; // <-- CORRIGIDO AQUI
+import SubHeading from '../../components/SubHeading/SubHeading.jsx'; 
 import './menusIndividuais.css';
 import images from '../../constants/images.js';
 

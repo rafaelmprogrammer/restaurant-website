@@ -1,6 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import SubHeading from '../../container/SubHeading/SubHeading.jsx'; 
+import SubHeading from '../../components/SubHeading/SubHeading.jsx'; 
 import './specialities.css';
 import images from '../../constants/images.js';
 

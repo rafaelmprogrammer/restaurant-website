@@ -1,6 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
-import SubHeading from '../../container/SubHeading/SubHeading.jsx'; 
+import SubHeading from '../../components/SubHeading/SubHeading.jsx'; 
 import images from '../../constants/images.js';
 import './legalwarn.css'; // Import the CSS file for styling
 
