@@ -27,7 +27,7 @@
 
 /* Style the text in the sub section of the menu item */
 .app__menuitem-sub p {
-  color: #AAA;
+  color: var(--color-grey);
 }
 
 /* Style the name of the menu item */
@@ -37,7 +37,7 @@
 
 /* Style the text in the name section of the menu item */
 .app__menuitem-name p{
-  color: #DCCA87;
+  color: var(--color-golden);
 }
 
 /* Style the price section of the menu item */

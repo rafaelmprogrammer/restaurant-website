@@ -7,7 +7,7 @@ import GroupMenu from './pages/GroupMenu/groupmenu';
 import Reservations from './pages/Reservas/reservations';
 import PrivacyPolicy from './pages/PrivacyPolicy/privacypolicy';
 
-import './App.css';
+import '../src/styles/index.css';
 import Navbar from './components/Navbar/Navbar';
 import Footer from './components/Footer/Footer';
 import GroupMenuUm from './pages/MenusIndividuais/groupmenu1';

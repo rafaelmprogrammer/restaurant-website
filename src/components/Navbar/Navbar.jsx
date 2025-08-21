@@ -1,10 +1,19 @@
+
 import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { GiHamburgerMenu } from 'react-icons/gi';
 import { MdOutlineRestaurantMenu } from 'react-icons/md';
-import { IoIosArrowDown } from 'react-icons/io'; // Importa o ícone de seta
+import { IoIosArrowDown } from 'react-icons/io';
 import images from '../../constants/images';
+
+// Importing the CSS file for Navbar styles
 import './Navbar.css';
+
+/**
+ * Main navigation component of the application.
+ * Includes desktop navigation and a responsive hamburger menu.
+ * Navigation is managed with state to control open/closed menus.
+ */
 
 const Navbar = () => {
     const [toggleMenu, setToggleMenu] = useState(false);
