@@ -64,13 +64,13 @@
 }
 
 /* Estilos para os títulos dentro da secção "Find Us" */
-.p__cormorant {
+.app__find-us-content .p__cormorant {
     font-family: 'Cormorant Upright', serif;
     font-weight: bold;
     color: #DCCA87;
 }
 
-.p__opensans {
+.app__find-us-content .p__opensans {
     font-family: 'Open Sans', sans-serif;
     color: #AAAAAA;
 }

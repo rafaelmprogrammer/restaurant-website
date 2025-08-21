@@ -1,3 +1,9 @@
+/* Navbar.css
+ * Styles for the Navbar component
+ * This file contains styles for the main navigation bar, including layout, responsiveness, and hover effects.
+ */
+
+ /* Navbar container */
 .app__navbar {
   width: 100%;
   height: 25vh;
@@ -11,26 +17,26 @@
   position: relative;
 }
 
-.app__navbar-section.left {
-  justify-self: end;
-  display: flex;
-  gap: 8rem; /* 80px */
-  grid-area: left;
-}
-
-.app__navbar-section.right {
-  justify-self: start;
-  display: flex;
-  gap: 8rem; /* 80px */
-  grid-area: right;
-}
-
 .app__navbar-section {
   display: flex;
   align-items: center;
   position: relative;
+  gap: var(--spacing-xxl, 8rem); /*ACRESCENTADO*/
 }
 
+/* Left section of the navbar*/
+.app__navbar-section.left {
+  justify-self: end;
+  grid-area: left;
+}
+
+/* Right section of the navbar*/
+.app__navbar-section.right {
+  justify-self: start;
+  grid-area: right;
+}
+
+/*Logo and lines*/
 .logo-with-lines {
   position: relative;
   display: flex;
@@ -41,20 +47,20 @@
 .line {
   position: absolute;
   top: 0;
-  height: 0.1rem; /* 1px */
+  height: 0.1rem; 
   background-color: var(--color-white);
 }
 
 .left-line {
-  width: 57rem; /* 570px */
-  left: -9rem; /* -90px */
-  translate: 35rem 10rem; /* 350px 100px */
+  width: 57rem; 
+  left: -9rem; 
+  translate: 35rem 10rem; 
 }
 
 .right-line {
-  width: 57rem; /* 570px */
-  right: -9rem; /* -90px */
-  translate: -35rem 10rem; /* -350px 100px */
+  width: 57rem;
+  right: -9rem; 
+  translate: -35rem 10rem; 
 }
 
 .navbar-center-logo {
@@ -62,18 +68,17 @@
   object-fit: contain;
   display: block;
   z-index: 1;
-  margin: 7rem 5rem 0 5rem; /* 70px 50px */
+  margin: 7rem 5rem 0 5rem;
 }
 
 .app__navbar-logo-center {
-  padding: 0 5rem 0 5rem; /* 50px */
+  padding: 0 5rem 0 5rem; 
   justify-self: center;
   grid-area: center;
 }
 
 .navbar-link {
   text-decoration: none;
-  color: var(--color-white);
   font-weight: 500;
   font-size: 0.95rem;
 }
@@ -89,87 +94,62 @@
 }
 
 .navbar-languages button {
-    /* Remove a aparência padrão do botão */
-    background: none;
-    border: none;
-    padding: 0;
-    cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: var(--color-white);
 }
 
 .app__navbar-smallscreen {
   display: none;
 }
 
-.app__navbar-smallscreen_links li:hover {
-  color: var(--color-white);
-}
-
+/*Style for the smallscreen menu*/
 .app__navbar-smallscreen_links li {
   margin: 2rem;
   cursor: pointer;
   color: var(--color-golden);
-  font-size: 2rem;
-  text-align: center;
-  font-family: var(--font-base);
   list-style: none;
+  text-transform: none;
 }
 
-/* ------------------------------------------- */
-/* REGRAS ATUALIZADAS PARA O DROPDOWN DO MENU HAMBÚRGUER */
-/* ------------------------------------------- */
+/*Style for the smallscreen dropdown*/
 .app__navbar-smallscreen_dropdown-container {
-    position: relative;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 1rem; /* Espaçamento entre o texto e o ícone */
-}
-
-.app__navbar-smallscreen_dropdown-link {
-    text-decoration: none;
-    color: var(--color-golden);
-    font-family: var(--font-base);
-    font-size: 2rem;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem; 
 }
 
 .app__navbar-smallscreen_dropdown-icon {
-    font-size: 2rem;
-    color: var(--color-golden);
-    cursor: pointer;
-    transition: transform 0.3s ease;
+  font-size: 2rem;
+  color: var(--color-golden);
+  cursor: pointer;
+  transition: transform 0.3s ease;
 }
 
 .app__navbar-smallscreen_dropdown-icon.open {
-    transform: rotate(180deg);
+  transform: rotate(180deg);
 }
 
-/* Esta é a regra que foi alterada */
+
 .app__navbar-smallscreen_dropdown {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 1rem; /* Adiciona padding para espaço */
-    position: absolute;
-    top: 100%;
-    width: 100%;
-    background-color: var(--color-black); /* Cor de fundo igual ao menu principal */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: absolute;
+  top: 100%;
+  width: 100%;
+  background-color: var(--color-black); 
 }
 
-/* Esta é a regra que foi alterada */
 .app__navbar-smallscreen_dropdown a {
-    color: var(--color-golden); /* Cor da letra igual ao menu principal */
-    font-family: var(--font-base);
-    font-size: 2rem; /* Tamanho da letra igual ao menu principal */
-    text-decoration: none;
-    padding: 0.5rem 0; /* Espaço entre os sub-links */
+  text-decoration: none;
+  color: var(--color-golden); 
+  padding: 0.5rem 0; 
 }
-
-.app__navbar-smallscreen_dropdown a:hover {
-    color: var(--color-white); /* Cor de hover */
-}
-/* ------------------------------------------- */
-/* FIM DAS NOVAS REGRAS */
-/* ------------------------------------------- */
 
 .app__navbar-smallscreen_overlay {
   position: fixed;
@@ -184,14 +164,15 @@
 }
 
 .app__navbar-smallscreen_overlay .overlay__close {
-  font-size: 2.7rem; /* 27px */
+  font-size: 2.7rem;
   color: var(--color-golden);
   cursor: pointer;
   position: absolute;
-  top: 2rem; /* 20px */
-  right: 2rem; /* 20px */
+  top: 2rem; 
+  right: 2rem; 
 }
 
+/*Style for the desktop dropdown*/
 .navbar-dropdown {
   position: relative;
   display: inline-block;
@@ -203,7 +184,7 @@
   top: 100%;
   left: 60%;
   transform: translateX(-40%);
-  min-width: 17rem; /* 170px */
+  min-width: 17rem; 
   z-index: 1;
   background-color: var(--color-black);
   border: none;
@@ -215,44 +196,48 @@
 
 .navbar-dropdown-content a {
   color: var(--color-white);
-  padding: 1rem; /* 10px */
+  padding: 1rem; 
   text-decoration: none;
   display: block;
 }
 
 
+/*Respondive Style - Media Queries*/
+
 @media screen and (min-width: 2001px) {
   .app__navbar {
     height: 30vh;
   }
-  .navbar-link {
-    font-size: 2.8rem;
+
+  .app__navbar-section {
+    gap: 18rem; /*ACRESCENTADO*/
   }
+
   .app__navbar-section.left,
   .app__navbar-section.right {
     gap: 18rem;
   }
   .navbar-center-logo {
     height: 10vh;
-    margin: 8rem 7rem 0 7rem; /* 80px 70px */
+    margin: 8rem 7rem 0 7rem;
   }
   .left-line,
   .right-line {
-    width: 90rem; /* 900px */
+    width: 90rem; 
   }
   .left-line {
-    left: -5rem; /* -50px */
-    translate: 50rem 15rem; /* 500px 150px */
+    left: -5rem; 
+    translate: 50rem 15rem;
   }
   .right-line {
-    right: -5rem; /* -50px */
-    translate: -50rem 15rem; /* -500px 150px */
+    right: -5rem;
+    translate: -50rem 15rem;
   }
 }
 
 @media screen and (max-width: 2000px) {
   .app__navbar-logo img {
-    width: 21rem; /* 210px */
+    width: 21rem; 
   }
   .app__navbar-smallscreen {
     display: none;
@@ -280,19 +265,19 @@
   }
   .navbar-center-logo {
     height: 9vh;
-    margin: 4rem 2rem 0 2rem; /* 40px 20px */
+    margin: 4rem 2rem 0 2rem; 
   }
   .left-line,
   .right-line {
-    width: 35rem; /* 350px */
+    width: 35rem; 
   }
   .left-line {
-    left: -3rem; /* -30px */
-    translate: 21.5rem 8rem; /* 215px 80px */
+    left: -3rem; 
+    translate: 21.5rem 8rem; 
   }
   .right-line {
-    right: -3rem; /* -30px */
-    translate: -21.5rem 8rem; /* -215px 80px */
+    right: -3rem; 
+    translate: -21.5rem 8rem; 
   }
 }
 
@@ -309,29 +294,29 @@
   }
   .navbar-center-logo {
     height: 7vh;
-    margin: 3rem 1rem 0 1rem; /* 30px 10px */
+    margin: 3rem 1rem 0 1rem; 
   }
   .left-line,
   .right-line {
-    width: 28rem; /* 280px */
+    width: 28rem; 
   }
   .left-line {
-    left: -2rem; /* -20px */
-    translate: 18rem 6rem; /* 180px 60px */
+    left: -2rem; 
+    translate: 18rem 6rem; 
   }
   .right-line {
-    right: -2rem; /* -20px */
-    translate: -18rem 6rem; /* -180px 60px */
+    right: -2rem; 
+    translate: -18rem 6rem; 
   }
 }
 
 @media screen and (max-width: 650px) {
   .app__navbar {
     height: 15vh;
-    padding: 1rem; /* 10px */
+    padding: 1rem; 
     grid-template-columns: 1fr;
     grid-template-rows: auto auto auto;
-    grid-area: "center" "left" "right";
+    grid-area: "center left right";
     gap: 1rem;
     align-items: center;
   }
@@ -362,4 +347,5 @@
     align-self: center;
     padding: 1em 2em 0 0;
   }
+  
 }

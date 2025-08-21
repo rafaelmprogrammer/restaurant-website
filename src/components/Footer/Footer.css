@@ -1,23 +1,26 @@
+/*Styles for the footer*/
+
 .app__footer{
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    background: var(--color-black);
-    padding: 2rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-black);
+  padding: 2rem;
 }
 
+/*Footer top styles*/
 .app__footer-top {
   display: flex;
   justify-content: space-between; 
   align-items: flex-start; 
-  gap: 2rem;
+  gap: var(--spacing-xxl, 2rem);
   height: 20vh;
 }
 
 .app__footer-left {
   display: flex;
   flex-direction: column;
-  gap: 1rem;
+  gap: var(--spacing-sm, 1rem);
 }
 
 
@@ -26,23 +29,11 @@
 }
 
 /* Navbar horizontal */
-footer .app__navbar {
+.app__footer-nav{
   display: flex;
-  gap: 2rem;
-  width: 100%;
+  gap: var(--spacing-xxl, 2rem);
   height: 10vh;
   margin-top: 10vh;
-}
-
-footer .navbar-link {
-  color: var(--color-white);
-  text-decoration: none;
-  font-weight: 500;
-  cursor: pointer;
-}
-
-footer .navbar-link:hover {
-  color: var(--color-golden);
 }
 
 .footer-dropup {
@@ -67,25 +58,24 @@ footer .navbar-link:hover {
 }
 
 .footer-dropup-content a {
-  color: var(--color-white);
   padding: 1rem;
   text-decoration: none;
   display: block;
 }
 
-
+/*Icons Section*/
 .app__footer-right {
   display: flex;
   flex-direction: column;
   align-items: center;
   align-self: flex-end;
-  gap: 1rem;
+  gap: var(--spacing-sm, 1rem);
   margin-bottom: 2rem;
 }
 
 .footer__social-icons {
   display: flex;
-  gap: 2rem;
+  gap: var(--spacing-xxl, 2rem);
   margin-top: 1rem;
 }
 
@@ -100,6 +90,7 @@ footer .navbar-link:hover {
   color: var(--color-golden);
 }
 
+/*Divider style*/
 .footer-divider {
   border: none;
   height: 0.1rem;
@@ -108,22 +99,21 @@ footer .navbar-link:hover {
   margin-bottom: 1rem;
 }
 
+/*Footer Bottom Styles*/
 .footer__bottom {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  
   flex-wrap: wrap;
-  gap: 1rem;
+  gap: var(--spacing-sm, 1rem);
 }
 
 .footer__bottom p {
-  margin: 0;
   font-size: 0.9rem;
+  margin: 0;
 }
 
 .policies a {
-  color: var(--color-white);
   text-decoration: none;
   font-size: 1rem;
 }
@@ -133,9 +123,11 @@ footer .navbar-link:hover {
 }
 
 
+/*Respondive Style - Media Queries*/
+
 @media screen and (min-width: 2000px) and (max-width: 2560px) {
   .app__footer {
-    padding: 4rem 6rem; /* mais espaço nas laterais */
+    padding: 4rem 6rem;
   }
 
   .app__footer-top {
@@ -143,7 +135,7 @@ footer .navbar-link:hover {
   }
 
   .footer-logo {
-    height: 8vh; /* aumenta proporcionalmente */
+    height: 8vh; 
     width: auto;
     margin-bottom: 1rem;
   }
@@ -153,23 +145,15 @@ footer .navbar-link:hover {
   }
 
   .app__footer-right svg {
-    font-size: 5rem; /* ícones maiores */
+    font-size: 5rem; 
   }
 
   footer .navbar-link {
-    font-size: 2.8rem; /* links maiores */
+    font-size: 2.8rem; 
   }
 
   .footer-dropup-content {
-    display: none;
-    position: absolute;
-    bottom: 100%;
-    left: 60%;
-    transform: translateX(-45%);
-    background-color: var(--color-black);
     min-width: 30rem;
-    z-index: 1;
-    border: none;
   }
 
   .footer-dropup-content a {
@@ -178,7 +162,7 @@ footer .navbar-link:hover {
   }
 
   .footer-divider {
-    height: 0.2rem; /* mais espessa */
+    height: 0.2rem; 
     margin-bottom: 2rem;
   }
 
@@ -186,20 +170,11 @@ footer .navbar-link:hover {
     gap: 2rem;
   }
 
-    /* Linha 4: copyright (aparece primeiro) */
-  .footer__bottom .copyright {
+  .footer__bottom .copyright, .footer__bottom .policies, .footer__bottom .policies a{
     order: 1;
     margin: 0;
     font-size: 2rem;
     text-align: center;
-  }
-
-  /* Linha 5: policies (aparece abaixo do copyright) */
-  .footer__bottom .policies, .footer__bottom .policies a{
-    order: 2;
-    margin: 0;
-    text-align: center;
-    font-size: 2rem;
   }
 }
 
@@ -208,19 +183,11 @@ footer .navbar-link:hover {
 
 @media screen and (max-width: 2000px) {
   /* Linha 4: copyright (aparece primeiro) */
-  .footer__bottom .copyright {
+  .footer__bottom .copyright, .footer__bottom .policies, .footer__bottom .policies a{
     order: 1;
     margin: 0;
     font-size: 1.3rem;
     text-align: center;
-  }
-
-  /* Linha 5: policies (aparece abaixo do copyright) */
-  .footer__bottom .policies, .footer__bottom .policies a{
-    order: 2;
-    margin: 0;
-    text-align: center;
-    font-size: 1.3rem;
   }
 
   .footer-logo {
@@ -236,29 +203,22 @@ footer .navbar-link:hover {
   .app__footer-top {
     gap: 1.5rem;
   }
-  footer .app__navbar {
+
+  .app__footer-nav {
     gap: 1rem;
-    font-size: 0.95rem;
   }
+
   .footer-logo {
     height: 6vh;
   }
 
-    /* Linha 4: copyright (aparece primeiro) */
-  .footer__bottom .copyright {
+  .footer__bottom .copyright, .footer__bottom .policies, .footer__bottom .policies a{
     order: 1;
     margin: 0;
     font-size: 1.2rem;
     text-align: center;
   }
 
-  /* Linha 5: policies (aparece abaixo do copyright) */
-  .footer__bottom .policies, .footer__bottom .policies a{
-    order: 2;
-    margin: 0;
-    text-align: center;
-    font-size: 1.2rem;
-  }
 }
 
 @media (max-width: 900px) {
@@ -267,66 +227,55 @@ footer .navbar-link:hover {
     padding: 1rem 3rem;
   }
 
-   /* Linha 4: copyright (aparece primeiro) */
-  .footer__bottom .copyright {
+  .footer__bottom .copyright, .footer__bottom .policies, .footer__bottom .policies a {
     order: 1;
     margin: 0;
     font-size: 1.2rem;
     text-align: center;
-  }
-
-  /* Linha 5: policies (aparece abaixo do copyright) */
-  .footer__bottom .policies, .footer__bottom .policies a{
-    order: 2;
-    margin: 0;
-    text-align: center;
-    font-size: 1.2rem;
   }
   
 }
 
 @media screen and (max-width: 650px) {
- /* Estrutura geral do footer */
+
   .app__footer {
     padding: 1.25rem 1rem;
   }
 
-  /* Força topo do footer a ser coluna e auto-height (para evitar overlap) */
   .app__footer-top {
-    display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: flex-start;
     gap: 0.5rem;
-    height: auto; /* evita que elementos ampliem e "invadam" a hr */
+    height: auto; 
     padding: 0;
   }
 
-  /* Esconder o bloco esquerdo (navbar) no mobile, caso ainda não esteja escondido */
+  
   .app__footer-left {
     display: none;
   }
 
-  /* Forçar o alinhamento do bloco direito ao centro */
+  
   .app__footer-right {
-    display: flex;           /* já é column no desktop, mas asseguramos */
+    display: flex;          
     flex-direction: column;
     align-items: center;
-    align-self: center;     /* garante que todo o bloco esteja ao centro */
+    align-self: center;     
     gap: 0.25rem;
-    margin-bottom: 0;       /* evitar margens que empurrem a hr para cima */
+    margin-bottom: 0;       
   }
 
-  /* Linha 1: LOGO (primeira "row") */
+
   .footer-logo {
     order: 1;
-    width: 13rem;     /* usa width + height:auto para manter proporção */
+    width: 13rem;    
     height: auto;
-    max-height: 9rem; /* evita ser demasiado grande em devices altos */
+    max-height: 9rem; 
     margin: 0.25rem 0;
   }
 
-  /* Linha 2: Ícones sociais (segunda "row") */
+  
   .footer__social-icons {
     order: 2;
     display: flex;
@@ -339,7 +288,7 @@ footer .navbar-link:hover {
     font-size: 2.2rem; 
   }
 
-  /* Linha 3: separador (terceira "row") */
+ 
   .footer-divider {
     order: 3;
     width: 100%;
@@ -349,7 +298,7 @@ footer .navbar-link:hover {
     background-color: var(--color-white);
   }
 
-  /* Linha 4 + 5: conteúdo de baixo em coluna (copyright e links) */
+  
   .footer__bottom {
     order: 4;
     display: flex;
@@ -362,30 +311,22 @@ footer .navbar-link:hover {
     margin-bottom: 0.5rem;
   }
 
-  /* Linha 4: copyright (aparece primeiro) */
-  .footer__bottom .copyright {
+  
+  .footer__bottom .copyright, .footer__bottom .policies, .footer__bottom .policies a {
     order: 1;
     margin: 0;
     font-size: 1.2rem;
     text-align: center;
   }
 
-  /* Linha 5: policies (aparece abaixo do copyright) */
-  .footer__bottom .policies, .footer__bottom .policies a{ 
-    order: 2;
-    margin: 0;
-    text-align: center;
-    font-size: 1.2rem;
-  }
-
-  /* Cada link fica inline-block e com espaços para não colar */
+  
   .footer__bottom .policies a {
     display: inline-block;
     margin: 0 ;
-    white-space: nowrap; /* previne quebra indesejada dentro de cada link */
+    white-space: nowrap; 
   }
 
-  /* Garante que nada flutue por cima (caso algum z-index estranho exista) */
+  
   .footer-logo,
   .footer__social-icons,
   .footer-divider,
