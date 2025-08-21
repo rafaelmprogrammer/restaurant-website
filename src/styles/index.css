@@ -36,6 +36,10 @@
   scroll-behavior: smooth;
 }
 
+html {
+  font-size: 62.5%; /* Isso faz com que 1rem seja igual a 10px */
+}
+
 /* Default style for links */
 a {
   color: unset;

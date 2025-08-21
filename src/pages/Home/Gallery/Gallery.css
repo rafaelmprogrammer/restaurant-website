@@ -1,7 +1,6 @@
 .app__gallery{
     display: flex;
     flex-direction: row;
-
     background: transparent;
     padding: 4rem 0 4rem 0;
 }
@@ -12,6 +11,8 @@
     flex-direction: row;
     max-width: 80%;
     position: relative;
+    align-items: center;
+    justify-content: center;
 }
 
 .app__gallery-images_container{
@@ -19,32 +20,24 @@
     flex-direction: row;
     width: max-content;
     overflow-x: scroll;
-
     -ms-overflow-style: none;
-    scrollbar-width: none;
+    scrollbar-width: none; /*For the Firefox*/
 }
 
+/*For the Chrome and Safari*/
 .app__gallery-images_container::-webkit-scrollbar{
     display: none; 
 }
 
+/*Card*/
 .app__gallery-images_card{
     position: relative;
     min-width: 301px;
     height: 447px;
-
     margin-right: 2rem;
 }
 
-.gallery__image-icon {
-    position: absolute;
-    color: #fff;
-    font-size: 2rem;
-    opacity: 0;
-    transition: 0.5s ease;
-    cursor: pointer;
-}
-
+/*Images of the Card*/
 .app__gallery-images_card img{
     width: 100%;
     height: 100%;
@@ -57,21 +50,36 @@
     opacity: 0.35;
 }
 
+/*Instagram Icon in the images*/
+.gallery__image-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--color-white);
+    font-size: 2rem;
+    opacity: 0;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+
+
 .app__gallery-images_card:hover .gallery__image-icon{
     opacity: 1;
 }
 
+/*Arrows container*/
 .app__gallery-images_arrows{
     width: 100%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    
     padding: 0 1rem;
     position: absolute;
     bottom: 5%;
 }
 
+/*Arrows Icon*/
 .gallery__arrow-icon {
     color: var(--color-golden); 
     font-size: 3rem;
@@ -84,6 +92,7 @@
     color: var(--color-white);
 }
 
+/*Responsivity - Media Queries*/
 
 @media screen and (min-width: 2001px){
 

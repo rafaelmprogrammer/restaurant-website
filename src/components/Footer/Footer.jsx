@@ -2,7 +2,6 @@ import React from 'react';
 import { FiFacebook, FiTwitter, FiInstagram } from 'react-icons/fi';
 import { useTranslation } from 'react-i18next';
 
-
 import { images } from '../../constants';
 // Importing the CSS file for Footer styles
 import './Footer.css';

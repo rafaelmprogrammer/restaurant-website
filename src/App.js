@@ -16,6 +16,7 @@ import Events from './pages/Eventos/events';
 import EventsDetails from './pages/Eventos/eventDetails';
 import LegalWarn from './pages/LegalWarning/legalwarn';
 import CookiesPolicy from './pages/CookiesPolicy/cookiespolicy';
+import CookieConsent from './components/CookiesConsent/CookieConsent';
 
 const App = () => (
   <div className="page-container">
@@ -39,6 +40,7 @@ const App = () => (
         </Routes>
       </main>
       <Footer />
+      <CookieConsent />
     </Router>
     
     

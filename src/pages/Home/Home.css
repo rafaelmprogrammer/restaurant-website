@@ -1,9 +1,6 @@
-html {
-    font-size: 62.5%; /* Isso faz com que 1rem seja igual a 10px */
-}
-
+/*Styles for the home page*/
 .app__header {
-  background-color: var(--color-black); /*cor de fundo*/
+  background-color: var(--color-black); 
   display: flex;
   flex-direction: row;
   justify-content: space-between;
@@ -11,17 +8,18 @@ html {
 }
 
 .app__header-h1 {
-  font-family: var(--font-base); /* fonte do título */
-  color: var(--color-golden); /* cor do título */
-  letter-spacing: 0.04em; /* espaçamento entre letras */
-  text-transform: uppercase; /* transforma o texto em maiúsculo */
-  font-size: 9rem; /* 90px */
-  line-height: 11.7rem; /* 117px */
+  font-family: var(--font-base); 
+  color: var(--color-golden);
+  letter-spacing: 0.04em; 
+  text-transform: uppercase; 
+  font-size: 9rem; 
+  line-height: 11.7rem;
 }
 
-.p__opensans {
-    font-size: 1.6rem; /* 16px */
-    line-height: 2.8rem; /* 28px */
+.home__description{
+  margin: 2em 0;
+  font-size: 1.6rem; 
+  line-height: 2.8rem; 
 }
 
 .app__wrapper_info,
@@ -30,54 +28,38 @@ html {
   max-width: 60%;
 }
 
-.custom__button{
-  margin-top: 50px;
-}
-
+/*Responsivity - Media Queries*/
 
 @media screen and (min-width: 2001px) {
-
-  .app__wrapper {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    /* min-height: 100vh; */
-  }
   .app__header-h1 {
-    font-size: 12rem; /* Aumenta o tamanho para ecrãs grandes */
+    font-size: 12rem;
     line-height: 15rem;
   }
-  .p__opensans {
+
+  .home__description {
     font-size: 2rem;
   }
 
-  .custom__button{
-    margin-top: 50px;
-  }
-
-
 }
-
-@media screen and (max-width: 2000px) {}
 
 @media screen and (max-width: 1150px) and (min-width: 901px) {
   .app__wrapper_info,
   .app__wrapper_gallery {
-    flex: 1;
     max-width: 90%;
   }
-  .custom__button{
-    align-self: center; /* centraliza o botão */
-    margin-top: 30px;
-  }
-
+  
   .app__header-h1 {
-    font-size: 6.5rem; /* 65px */
-    line-height: 8rem; /* 80px */
+    font-size: 6.5rem; 
+    line-height: 8rem; 
+  }
+  
+  .home__description {
+    font-size: 1.8rem; 
   }
 
-  .p__opensans {
-    font-size: 1.8rem; /* 18px */
+  .home__button{
+    align-self: center; 
+    margin-top: 3rem;
   }
 }
 
@@ -92,18 +74,18 @@ html {
   }
 
   .app__header-h1 {
-    font-size: 4.5rem; /* 45px */
-    line-height: 6rem; /* 60px */
+    font-size: 4.5rem; 
+    line-height: 6rem; 
   }
 
-  .p__opensans {
-    font-size: 1.6rem; /* 16px */
-    line-height: 2.4rem; /* 24px */
+  .home__description {
+    font-size: 1.6rem; 
+    line-height: 2.4rem; 
   }
 
-  .custom__button{
-    align-self: center; /* centraliza o botão */
-    margin-top: 30px;
+  .home__button{
+    align-self: center; 
+    margin-top: 3rem;
   }
 }
 
@@ -119,17 +101,17 @@ html {
   }
 
   .app__header-h1 {
-    font-size: 4rem; /* 40px */
-    line-height: 5rem; /* 50px */
+    font-size: 4rem; 
+    line-height: 5rem; 
   }
 
-  .p__opensans {
-    font-size: 1.4rem; /* 14px */
-    line-height: 2rem; /* 20px */
+  .home__description {
+    font-size: 1.4rem; 
+    line-height: 2rem; 
   }
 
-  .custom__button{
-    align-self: center; /* centraliza o botão */
-    margin-top: 30px;
+  .home__button{
+    align-self: center; 
+    margin-top: 3rem;
   }
 }

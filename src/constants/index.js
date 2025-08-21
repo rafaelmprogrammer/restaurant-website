@@ -1,3 +1,5 @@
+/*Centralise the export of data files*/
+
 import images from './images';
 import pratos from '../pages/MenuAndTakeaway/pratos';
 import dataMenuUm from '../pages/MenusIndividuais/dataMenuUm';

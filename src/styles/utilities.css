@@ -4,33 +4,34 @@
 */
 
 .flex__center {
-  display: flex;
-  justify-content: center;
-  align-items: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .section__padding {
-  padding: 4rem 6rem;
+    padding: 4rem 6rem;
 }
 
 /* Custom button styles */
 .custom__button {
-  background-color: var(--color-crimson);
-  color: var(--color-black);
-  font-family: var(--font-base);
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  line-height: 28px;
-  font-size: 1.7rem;
-  padding: 0.5rem 1.5rem;
-  border-radius: 1px;
-  border: none;
-  outline: none;
-  cursor: pointer;
+    background-color: var(--color-crimson);
+    color: var(--color-black);
+    font-family: var(--font-base);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 28px;
+    font-size: 1.7rem;
+    padding: 0.5rem 1.5rem;
+    border-radius: 1px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    margin-top: 5rem;
 }
 
 .spoon__img {
-  width: 45px;
+    width: 45px;
 }
 
 @media screen and (min-width: 2000px) {

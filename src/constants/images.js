@@ -1,3 +1,5 @@
+/*Centralise the import of all images*/
+
 import bg from '../assets/bg.png';
 import gallery01 from '../assets/gallery01.png';
 import gallery02 from '../assets/gallery02.png';
