@@ -1,7 +1,7 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import MenuItem from '../../components/Menuitem/MenuItem.jsx';
-import data from './dataMenuDois.js'; // <-- CORRIGIDO AQUI
+import data from './dataMenuDois.js'; 
 import SubHeading from '../../components/SubHeading/SubHeading.jsx'; 
 import './menusIndividuais.css';
 import images from '../../constants/images.js';
@@ -12,7 +12,7 @@ function GroupMenuDois() {
   return (
     <div className="app__groupMenu section__padding app__bg" id="menu">
       <div className='app__wrapper_info'>
-        <SubHeading title={t("specialitiesTitle")} /> {/* A Tradução já é aplicada no SubHeading */}
+        <SubHeading title={t("specialitiesTitle")} /> 
       </div>
       <div className="app__groupMenu-title">
         <h1 className="headtext__cormorant">{t("groupMenu2Title")}</h1>
@@ -24,9 +24,9 @@ function GroupMenuDois() {
             {data.entradas.map((item, index) => (
               <MenuItem
                 key={item.key + index}
-                title={t(`${item.key}.title`)} // <-- AQUI É ONDE A TRADUÇÃO ACONTECE!
+                title={t(`${item.key}.title`)} 
                 price={item.price}
-                tags={t(`${item.key}.tags`)} // <-- AQUI TAMBÉM!
+                tags={t(`${item.key}.tags`)} 
               />
             ))}
           </div>

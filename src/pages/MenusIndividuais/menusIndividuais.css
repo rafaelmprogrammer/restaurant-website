@@ -83,6 +83,7 @@
   .app__groupMenu-menu_img {
     margin: 3rem 0;
   }
+  
 }
 
 @media screen and (max-width: 650px) {
@@ -94,4 +95,8 @@
     font-size: 35px;
     line-height: 48.5px;
   }
+
+  .custom__button-menuGroup{
+    width: 50%;
+  }   
 }
