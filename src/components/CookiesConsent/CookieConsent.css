@@ -19,24 +19,44 @@
    color: var(--color-black);
 }
 
-/* Media Query for mobile */
-@media screen and (max-width: 768px) {
+
+
+
+@media screen and (min-width: 427px) {
     .cookie-banner {
         flex-direction: column;
         align-items: center;
         text-align: center;
         gap: 1rem;
-        font-size: 1em;
+        font-size: 1rem;
     }
 
     .cookie-buttons {
-        flex-direction: column;
-        width: 100%;
-        margin-left: 0;
-        font-size: 1em; 
+        display: flex;
+        margin-left: 0.5rem;
+        font-size: 1rem; 
     }
 
-    .button-accept{
-        margin-bottom: 10px;
-    }
 }
+
+
+@media screen and (max-width: 426px) {
+    .cookie-banner {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1rem;
+        font-size: 1rem;
+    }
+
+    .cookie-buttons {
+        display: flex;
+        flex-direction: column;
+        margin-left: 0.5rem;
+        font-size: 1rem; 
+        gap: 1rem;
+    }
+
+}
+
+

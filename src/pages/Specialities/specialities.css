@@ -1,4 +1,4 @@
-/* Contêiner principal da página*/
+/* Main Container*/
 .app__specialMenu {
   display: flex;
   flex-direction: column;
@@ -9,7 +9,7 @@
 }
 
 
-/* Estilos para a secção do título (SubHeading) */
+/* SubHeading*/
 .app__specialMenu .app__wrapper_info {
   width: 100%;
   text-align: left;
@@ -17,15 +17,61 @@
   align-self: flex-start;
 }
 
-
+/*Title*/
 .app__specialMenu-title {
   text-align: center;
   width: 100%;
 }
 
+/*Image*/
 .app__specialMenu-menu_img{
+  height: 100%;
+  min-width: 300px;
+  object-fit: cover;
+  margin-top: 50px;
+}
+
+
+@media screen and (min-width: 2001px) {
+  .app__specialMenu-menu_img{
+    min-width: 900px;
+    margin: 100px 0;
+  }
+}
+
+
+@media screen and (max-width: 2000px) {
+  .app__specialMenu-menu_img{
+    min-width: 900px;
+    margin: 100px 0;
+  }
+}
+
+
+@media screen and (max-width: 1150px) {
+  .app__specialMenu-menu_img{
+    min-width: 600px;
+    margin: 100px 0;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .app__specialMenu .app__wrapper_info {
+    text-align: center;
+    align-self: center;
+  }
+
+  /*Title*/
+  .app__specialMenu-title .headtext__cormorant{
+    font-size: 1em;
+  }
+
+  /*Image*/
+  .app__specialMenu-menu_img{
     height: 100%;
     min-width: 300px;
     object-fit: cover;
     margin-top: 50px;
+  }
+
 }

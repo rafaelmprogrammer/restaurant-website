@@ -5,6 +5,7 @@
   flex-direction: row;
   justify-content: space-between;
   align-items: center;
+  min-height: 100vh;
 }
 
 .app__header-h1 {
@@ -31,6 +32,10 @@
 /*Responsivity - Media Queries*/
 
 @media screen and (min-width: 2001px) {
+  .app__header {
+    min-height: 100vh; 
+  }
+  
   .app__header-h1 {
     font-size: 12rem;
     line-height: 15rem;
