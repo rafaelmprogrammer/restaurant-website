@@ -9,11 +9,7 @@ function Specialities() {
   return (    
     <div className="app__specialMenu section__padding app__bg">
       <div className="app__wrapper_info">
-        <SubHeading title={t("specialitiesTitle")}/>
-      </div>
-      {/*Title*/}
-      <div className="app__specialMenu-title">
-        <h1 className="headtext__cormorant">{t("specialitiesSubTitle")}</h1>
+        <SubHeading title={t("specialitiesSubTitle")}/>
       </div>
       {/*Image*/}
       <div className="app__specialMenu-menu justify-content-center align-items-center">

@@ -56,7 +56,8 @@
 }
 
 
-/* --- Media Queries para Responsividade --- */
+/* RESPONSIVITY - MEDIA QUERIES*/
+
 @media screen and (max-width: 950px) {
 
   .app__menuGroup-content {

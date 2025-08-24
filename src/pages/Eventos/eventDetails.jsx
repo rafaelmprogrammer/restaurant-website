@@ -9,13 +9,12 @@ import './eventDetails.css';
 
 function EventDetails() {
   const { t } = useTranslation();
-  const { id } = useParams(); // Obtém o ID do evento da URL
+  const { id } = useParams(); //Gets the ID of the URL 's Event
 
-  // Procura o evento no array 'events' usando o ID.
-  // O 'id' da URL é uma string, por isso convertemos para número com parseInt().
+  //Search for the event in the events array 
   const event = events.find(e => e.id === parseInt(id));
 
-  // Se o evento não for encontrado, mostra uma mensagem de erro.
+  //If the event isn't found will appear a error message
   if (!event) {
     return (
       <div className="app__events-details section__padding app__bg">
@@ -27,7 +26,7 @@ function EventDetails() {
     );
   }
 
-  // Se o evento for encontrado, mostra os detalhes.
+  //If the event is found will show the details of the event
   return (
     <div className="app__events-details section__padding app__bg">
       <div className="app__wrapper_info">
@@ -44,7 +43,6 @@ function EventDetails() {
           className="event-image" 
           style={{ maxWidth: '100%', height: 'auto', borderRadius: '15px' }} 
         />
-        {/* Podes adicionar mais imagens aqui se tiveres no teu ficheiro de dados */}
       </div>
     </div>
   );

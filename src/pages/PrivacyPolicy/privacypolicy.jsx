@@ -2,51 +2,44 @@ import React from 'react';
 import { useTranslation } from 'react-i18next';
 import SubHeading from '../../components/SubHeading/SubHeading.jsx'; 
 import images from '../../constants/images.js';
-import './privacypolicy.css'; // Import the CSS file for styling
+
+//Import data
+import policySections from '../../pages/PrivacyPolicy/dataPrivacyPolicy.js'; 
+
+//Import CSS for the privacy policy page
+import './privacypolicy.css';
 
 
 function PrivacyPolicy() {
-  // Hook para tradução do conteúdo
   const { t } = useTranslation();
 
-  // Lista de chaves para mapear as seções da política de privacidade
-  const sectionKeys = [
-    'section1',
-    'section2',
-    'section3',
-    'section4',
-    'section5',
-    'section6',
-    'section7'
-  ];
-
-  return ( 
+  return (  
     <div className="app__privacypolicy section__padding app__bg" id="menu">
       <div className="app__wrapper_info">
         <SubHeading title={t("privacy_policy.title")}/>
       </div>
 
-    <div className="policy-section-grid">
-      {/* Mapeia as chaves para renderizar cada seção */}
-      {sectionKeys.map((key, index) => (
-        <div key={index} className="policy-section-block">
-            {/* Ícone ou placeholder do "X" */}
+      <div className="policy-section-grid">
+        {/* Maps the imported data directly from the data file */}
+        {policySections.map((section, index) => (
+          <div key={index} className="policy-section-block">
+            {/* X's Icone */}
             <div className="icon-placeholder">
               <span className="icon-x">✕</span>
             </div>
 
-          {/* Título da secção, agora obtido do i18n */}
-          <h2 className="policy-section-title">{t(`privacy_policy.sections.${key}.title`)}</h2>
+            {/* The title is obtained directly from the data object */}
+            <h2 className="policy-section-title text-center">{section.title}</h2>
 
-            {/* Texto da secção, agora obtido do i18n como um array */}
-            {t(`privacy_policy.sections.${key}.description`, { returnObjects: true }).map((line, lineIndex) => (
+            {/* The section text is obtained directly from the data object */}
+            {section.description.map((line, lineIndex) => (
               <p key={lineIndex} className="policy-section-text">{line}</p>
-         ))}
-        </div>
-   ))}
+            ))}
+          </div>
+        ))}
+      </div>
     </div>
-  </div>
-);
+  );
 }
 
 export default PrivacyPolicy;

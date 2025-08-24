@@ -8,6 +8,7 @@
   min-height: 100vh;
 }
 
+/*Title*/
 .app__header-h1 {
   font-family: var(--font-base); 
   color: var(--color-golden);
@@ -17,12 +18,14 @@
   line-height: 11.7rem;
 }
 
+/*Description*/
 .home__description{
   margin: 2em 0;
   font-size: 1.6rem; 
   line-height: 2.8rem; 
 }
 
+/*Gallery*/
 .app__wrapper_info,
 .app__wrapper_gallery {
   flex: 1;

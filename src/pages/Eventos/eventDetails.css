@@ -1,4 +1,4 @@
-/* Contêiner principal da página*/
+/*Main Container*/
 .app__events-details {
   display: flex;
   flex-direction: column;
@@ -9,7 +9,7 @@
 }
 
 
-/* Estilos para a secção do título (SubHeading) */
+/*SubHeading*/
 .app__events-details .app__wrapper_info {
   width: 100%;
   text-align: left;
@@ -18,14 +18,13 @@
 }
 
 
+/*Title*/
 .app__event-details-content h1{
   text-align: center;
   width: 100%;
 }
 
-.app__event-image{
-    height: 100%;
-    min-width: 300px;
-    object-fit: cover;
-    margin-top: 50px;
+/*Image*/
+.event-image{
+  max-height: 60vh;
 }

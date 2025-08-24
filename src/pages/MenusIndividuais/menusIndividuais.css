@@ -1,3 +1,4 @@
+/*Main layout and container*/
 .app__groupMenu {
   display: flex;
   flex-direction: column;
@@ -7,6 +8,7 @@
   min-height: 80vh;
 }
 
+/*Titles and headings*/
 .app__groupMenu .app__wrapper_info {
   width: 100%;
   text-align: left;
@@ -19,17 +21,6 @@
   margin-bottom: 50px;
 }
 
-
-.app__groupMenu-menu {
-  width: 100%;
-
-  margin: 2rem 0;
-  display: flex;
-  justify-content: center;
-  align-items: flex-start;
-  flex-direction: row;
-}
-
 .app__groupMenu-menu_heading {
   font-family: var(--font-base);
   font-weight: 600;
@@ -39,13 +30,26 @@
   color: var(--color-white);
 }
 
+/*Main menu content container*/
+.app__groupMenu-menu {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  margin: 2rem 0;
+}
+
+/*Menu sections (starters, main dishes)*/
 .app__groupMenu-menu_entradas,
 .app__groupMenu-menu_primeiroPrato {
   flex: 1;
   width: 100%;
+  display: flex;
   flex-direction: column;
 }
 
+/*List of items within each menu section*/
 .app__groupMenu-menu_items {
   display: flex;
   flex-direction: column;
@@ -53,15 +57,19 @@
   margin: 2rem 0;
 }
 
-.app__grupMenu_knife{
-    margin: 20px 16rem;
+/*Knife image*/
+.app__grupMenu_knife {
+  margin: 20px 16rem;
 }
 
-.custom__button-menuGroup{
-    justify-self: center;
-    align-self: center;
-    width: 15%;
+/*Reservation button (centered and responsive) */
+.custom__button-menuGroup {
+  justify-self: center;
+  align-self: center;
+  width: 15%;
 }
+
+/*Responsitivy - Media Queries*/
 
 @media screen and (max-width: 2000px) {
   .app__groupMenu-menu_img {
@@ -77,13 +85,11 @@
   .app__groupMenu-menu {
     flex-direction: column;
     align-items: center;
-    width: 100%;
   }
 
   .app__groupMenu-menu_img {
     margin: 3rem 0;
   }
-  
 }
 
 @media screen and (max-width: 650px) {
@@ -96,7 +102,7 @@
     line-height: 48.5px;
   }
 
-  .custom__button-menuGroup{
+  .custom__button-menuGroup {
     width: 50%;
-  }   
+  }
 }

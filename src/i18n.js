@@ -42,9 +42,9 @@ const resources = {
       bifanaNome: "Bifana",
       bifanaDescricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
       specialitiesTitle: "Menu that fits palatte",
-      specialitiesSubTitle: "Today's Special",
+      specialitiesSubTitle: "House's Special",
       groupMenuTitle: "Group Menu",
-      groupMenuDescription: "Discover our group menu, perfect for events and celebrations. A selection of delicious dishes that cater to all tastes.",
+      groupMenuDescription: "Discover our group menu, perfect for events and celebrations. A selection of delicious dishes that cater to all tastes. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
       reservationButton: "Reservation",
       groupMenu1Title: "Group Menu 1",
       groupMenu2Title: "Group Menu 2",
@@ -158,51 +158,51 @@ const resources = {
         list: {
           "1": {
             title: 'Event 1',
-            text: 'A short description of Event 1.',
+            text: 'A short description of Event 1. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "2": {
             title: 'Event 2',
-            text: 'A short description of Event 2.',
+            text: 'A short description of Event 2. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "3": {
             title: 'Event 3',
-            text: 'A short description of Event 3.',
+            text: 'A short description of Event 3. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "4": {
             title: 'Event 4',
-            text: 'A short description of Event 4.',
+            text: 'A short description of Event 4. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "5": {
             title: 'Event 5',
-            text: 'A short description of Event 5.',
+            text: 'A short description of Event 5. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "6": {
             title: 'Event 6',
-            text: 'A short description of Event 6.',
+            text: 'A short description of Event 6. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "7": {
             title: 'Event 7',
-            text: 'A short description of Event 7.',
+            text: 'A short description of Event 7. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "8": {
             title: 'Event 8',
-            text: 'A short description of Event 8.',
+            text: 'A short description of Event 8. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "9": {
             title: 'Event 9',
-            text: 'A short description of Event 9.',
+            text: 'A short description of Event 9. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "10": {
             title: 'Event 10',
-            text: 'A short description of Event 10.',
+            text: 'A short description of Event 10. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "11": {
             title: 'Event 11',
-            text: 'A short description of Event 11.',
+            text: 'A short description of Event 11. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "12": {
             title: 'Event 12',
-            text: 'A short description of Event 12.',
+            text: 'A short description of Event 12. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
         }
       },
@@ -417,9 +417,9 @@ const resources = {
       bifanaNome: "Bifana",
       bifanaDescricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
       specialitiesTitle: "Menu que se adapta ao seu paladar",
-      specialitiesSubTitle: "Especialidades do Dia",
+      specialitiesSubTitle: "Especialidades da Casa",
       groupMenuTitle: "Menu de Grupo",
-      groupMenuDescription: "Descubra o nosso menu de grupo, ideal para eventos e celebrações. Uma seleção de pratos deliciosos que agradam a todos os gostos.",
+      groupMenuDescription: "Descubra o nosso menu de grupo, ideal para eventos e celebrações. Uma seleção de pratos deliciosos que agradam a todos os gostos. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
       reservationButton: "Reservar",
       groupMenu1Title: "Menu de Grupo 1",
       groupMenu2Title: "Menu de Grupo 2",
@@ -533,51 +533,51 @@ const resources = {
         list: {
           "1": {
             title: 'Evento 1',
-            text: 'Uma breve descrição do Evento 1.',
+            text: 'Uma breve descrição do Evento 1. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "2": {
             title: 'Evento 2',
-            text: 'Uma breve descrição do Evento 2.',
+            text: 'Uma breve descrição do Evento 2. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "3": {
             title: 'Evento 3',
-            text: 'Uma breve descrição do Evento 3.',
+            text: 'Uma breve descrição do Evento 3.Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "4": {
             title: 'Evento 4',
-            text: 'Uma breve descrição do Evento 4.',
+            text: 'Uma breve descrição do Evento 4. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "5": {
             title: 'Evento 5',
-            text: 'Uma breve descrição do Evento 5.',
+            text: 'Uma breve descrição do Evento 5. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "6": {
             title: 'Evento 6',
-            text: 'Uma breve descrição do Evento 6.',
+            text: 'Uma breve descrição do Evento 6. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "7": {
             title: 'Evento 7',
-            text: 'Uma breve descrição do Evento 7.',
+            text: 'Uma breve descrição do Evento 7. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "8": {
             title: 'Evento 8',
-            text: 'Uma breve descrição do Evento 8.',
+            text: 'Uma breve descrição do Evento 8. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "9": {
             title: 'Evento 9',
-            text: 'Uma breve descrição do Evento 9.',
+            text: 'Uma breve descrição do Evento 9. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "10": {
             title: 'Evento 10',
-            text: 'Uma breve descrição do Evento 10.',
+            text: 'Uma breve descrição do Evento 10. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "11": {
             title: 'Evento 11',
-            text: 'Uma breve descrição do Evento 11.',
+            text: 'Uma breve descrição do Evento 11. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
           "12": {
             title: 'Evento 12',
-            text: 'Uma breve descrição do Evento 12.',
+            text: 'Uma breve descrição do Evento 12.Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industrys standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.',
           },
         }
       },

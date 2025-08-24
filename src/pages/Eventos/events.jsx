@@ -10,14 +10,16 @@ import { FaBullseye } from 'react-icons/fa6';
 
 function Events() {
   const { t } = useTranslation();
-  
+  //Creates a two-dimensional array of slides, with 6 events per slide
   const slides = [];
   for (let i = 0; i < events.length; i += 6) {
     slides.push(events.slice(i, i + 6));
   }
 
   return ( 
+    //Main container
     <div className="app__events section__padding app__bg" id="menu">
+      {/*SubHeading*/}
       <div className="app__wrapper_info">
         <SubHeading title={t("events")}/>
       </div>
@@ -26,7 +28,7 @@ function Events() {
           {slides.map((slide, index) => (
             <Carousel.Item key={index}>
               <Container>
-                {/* Primeira linha de 3 cards */}
+                {/*1st line with 3 cards*/}
                 <Row className="justify-content-center mb-4 gx-5">
                   {slide.slice(0, 3).map(event => (
                     <Col key={event.id} xs={12} md={3} className="mb-3">
@@ -53,7 +55,7 @@ function Events() {
                   ))}
                 </Row>
                 
-                {/* Segunda linha de 3 cards */}
+                {/*2nd line with 3 cards*/}
                 <Row className="justify-content-center gx-5">
                   {slide.slice(3, 6).map(event => (
                     <Col key={event.id} xs={12} md={3} className="mb-3">
@@ -70,7 +72,7 @@ function Events() {
                           <Card.Text className='custom-event-card-text'>
                             {t(event.textKey)}
                           </Card.Text>
-                          {/* Botão "Saber Mais" agora é um link dinâmico */}
+                          {/*Know more button*/}
                           <Link to={`/events/${event.id}`} className='custom__button custom__button-events'>
                             Saber Mais
                           </Link>
@@ -85,6 +87,7 @@ function Events() {
         </Carousel>
       </Container>
       
+      {/*Call to action button to reservation*/}
       <div className="app__event-button d-flex justify-content-center align-items-center mt-5 w-100">
         <a href="../reservations" className="custom__button d-flex justify-content-center">
           {t("reservationButton")}

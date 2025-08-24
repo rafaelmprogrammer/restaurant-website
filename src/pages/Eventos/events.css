@@ -1,4 +1,4 @@
-/* Contêiner principal da página*/
+/*Main container*/
 .app__events {
   display: flex;
   flex-direction: column;
@@ -9,17 +9,23 @@
 }
 
 
-/* Estilos para a secção do título (SubHeading) */
+/*SubHeading*/
 .app__events .app__wrapper_info {
   width: 100%;
   text-align: left;
   margin-bottom: 20px;
 }
 
+/*Cards*/
 .events-carousel-container .custom-event-card{
-  width: 100%; /* Garante que o card ocupa toda a largura disponível */
-  min-height: 300px; /* Usa um valor fixo em pixels como base, para ter mais controlo */
+  width: 100%; 
+  min-height: 300px; 
   max-height: 500px;
+}
+
+.card-img-top{
+  height: 30vh;
+  width: 100%;
 }
 
 .custom-event-card-title {
@@ -38,6 +44,7 @@
 }
 
 
+/*Know More button*/
 .custom__button-events{
     margin: 40px 0;
     line-height: 20px;
