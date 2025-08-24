@@ -1,4 +1,4 @@
-// ficheiro responsável pela tradução do site
+//File responsible for website translation
 
 import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
@@ -64,6 +64,7 @@ const resources = {
         "• Third-Party Content: This website may contain links to third-party websites. These links are provided for convenience only and do not imply any endorsement or responsibility for the content of those websites. We have no control over the content or privacy practices of third-party websites.",
         "• Changes to Legal Notice: We reserve the right to change this legal notice at any time without prior notice. We recommend that you review this page periodically to stay informed about our policies."
       ],
+      //Menu Item
       menu_items: {
         entradas: {
           chapel_hill_shiraz: {
@@ -154,6 +155,7 @@ const resources = {
           },
         },
       },
+      //Events
       events_section: {
         list: {
           "1": {
@@ -207,7 +209,7 @@ const resources = {
         }
       },
       
-      // Chaves de tradução para a página de Reservas
+      //Reservation
       guests_count: "{{count}} Guests",
       specific_table_warning: "If you want a specific table in one of our rooms/terraces, you should contact the restaurant.",
       required_field: "Required",
@@ -234,7 +236,7 @@ const resources = {
       weekday_hours: "Mon - Fri: 10:00 Am - 02:00 Am",
       weekend_hours: "Sat - Sun: 10:00 Am - 03:00 Am",
       
-      // Chaves de tradução para a Política de Privacidade
+      //Privacy Policy
       privacy_policy: {
         title: "Privacy Policy",
         sections: {
@@ -330,7 +332,7 @@ const resources = {
         }
       },
       
-      // Chaves de tradução para a Política de Cookies
+      //Cookies Policy
       cookies_policy: {
         title: "Cookies Policy",
         sections: {
@@ -439,6 +441,7 @@ const resources = {
         "• Conteúdo de Terceiros: Este website pode conter links para sites de terceiros. Estes links são fornecidos apenas para conveniência e não implicam qualquer endosso ou responsabilidade pelo conteúdo desses sites. Não temos controlo sobre o conteúdo ou as práticas de privacidade de sites de terceiros.",
         "• Alterações ao Aviso Legal: Reservamo-nos o direito de alterar este aviso legal a qualquer momento, sem aviso prévio. Recomendamos que reveja esta página periodicamente para se manter informado sobre as nossas políticas."
       ],
+      //Menu Item
       menu_items: {
         entradas: {
           chapel_hill_shiraz: {
@@ -529,6 +532,7 @@ const resources = {
           },
         },
       },
+      //Events
       events_section: {
         list: {
           "1": {
@@ -582,7 +586,7 @@ const resources = {
         }
       },
 
-      // Chaves de tradução para a página de Reservas
+      //Reservations
       guests_count: "{{count}} Pess.",
       specific_table_warning: "Caso pretenda uma mesa específica em alguma das nossas salas/esplanada deve contactar o restaurante.",
       required_field: "Obrigatório",
@@ -609,7 +613,7 @@ const resources = {
       weekday_hours: "Seg - Sex: 10:00 - 02:00",
       weekend_hours: "Sáb - Dom: 10:00 - 03:00",
 
-      // Chaves de tradução para a Política de Privacidade
+      //Privacy Policy
       privacy_policy: {
         title: "Política de Privacidade",
         sections: {
@@ -705,7 +709,7 @@ const resources = {
         }
       },
 
-      // Chaves de tradução para a Política de Cookies
+      //Cookies Policy
       cookies_policy: {
         sections: {
           section1: {

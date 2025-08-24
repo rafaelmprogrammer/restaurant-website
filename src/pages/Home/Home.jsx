@@ -1,5 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
+import { Link } from 'react-router-dom';
 //Import SubHeading and Gallery components
 import { SubHeading } from '../../components';
 import Gallery from './Gallery/Gallery';
@@ -24,7 +25,7 @@ const Home = () => {
       </p>
       {/*Call to action button*/}
       <button type="button" className="custom__button home__button">
-        <a href="/src/pages/menutakeaway.jsx">{t("exploreMenu")}</a>
+        <Link to="/menu-and-takeaway">{t("exploreMenu")}</Link>
       </button>
     </div>
     {/*Container with the gallery component*/}

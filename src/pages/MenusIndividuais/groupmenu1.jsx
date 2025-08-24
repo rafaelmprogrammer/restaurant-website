@@ -1,5 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
+import { Link } from 'react-router-dom';
 
 //Import the MenuItem and subHeading Components
 import MenuItem from '../../components/Menuitem/MenuItem.jsx';
@@ -96,7 +97,7 @@ function GroupMenuUm() {
       
       {/*Call to action button*/}
       <button type="button" className="custom__button custom__button-menuGroup">
-        <a href='../reservations.jsx'>{t("reservationButton")}</a>
+        <Link to='/reservations'>{t("reservationButton")}</Link>
       </button>
     </div>
   );

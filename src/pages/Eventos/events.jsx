@@ -89,9 +89,9 @@ function Events() {
       
       {/*Call to action button to reservation*/}
       <div className="app__event-button d-flex justify-content-center align-items-center mt-5 w-100">
-        <a href="../reservations" className="custom__button d-flex justify-content-center">
+        <Link to="/reservations" className="custom__button d-flex justify-content-center">
           {t("reservationButton")}
-        </a>
+        </Link>
       </div>
     </div>
   );

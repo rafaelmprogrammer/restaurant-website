@@ -4,6 +4,8 @@ import { useTranslation } from 'react-i18next';
 import { GiHamburgerMenu } from 'react-icons/gi';
 import { MdOutlineRestaurantMenu } from 'react-icons/md';
 import { IoIosArrowDown } from 'react-icons/io';
+//Importing the Link's component for navegation (using this component for efficient client-side navigation)
+import { Link } from 'react-router-dom';
 import images from '../../constants/images';
 
 // Importing the CSS file for Navbar styles
@@ -43,28 +45,28 @@ const Navbar = () => {
         <nav className="app__navbar">
             {/* Left section of the navbar with links to menu and specialities */}
             <div className="app__navbar-section left">
-                <a href="/src/pages/menutakeaway.jsx" className="p__opensans navbar-link">{t('menu')}</a>
+                <Link to="/menu-and-takeaway" className="p__opensans navbar-link">{t('menu')}</Link>
                 <div className="navbar-dropdown">
-                    <a href="/src/pages/groupmenu.jsx" className='p__opensans navbar-link'>{t('groupMenu')}</a>
+                    <Link to="/group-menu" className='p__opensans navbar-link'>{t('groupMenu')}</Link>
                     <div className="navbar-dropdown-content">
-                        <a href="/src/pages/groupmenu1.jsx" className='p__opensans navbar-link'>{t('groupMenu1')}</a>
-                        <a href="/src/pages/groupmenu2.jsx"className='p__opensans navbar-link'>{t('groupMenu2')}</a>
+                        <Link to="/group-menu-one" className='p__opensans navbar-link'>{t('groupMenu1')}</Link>
+                        <Link to="/group-menu-two"className='p__opensans navbar-link'>{t('groupMenu2')}</Link>
                     </div>
                 </div>
-                <a href="/src/pages/specialities.jsx" className="p__opensans navbar-link">{t('specialities')}</a>
+                <Link to="/specialities" className="p__opensans navbar-link">{t('specialities')}</Link>
             </div>
             {/* Center section of the navbar with the logo */}
             <div className="app__navbar-logo-center">
                 <div className="logo-with-lines">
                     <span className="line left-line"></span>
-                    <a href="/"><img src={images.logo} alt="logo" className="navbar-center-logo" /></a>
+                    <Link to="/"><img src={images.logo} alt="logo" className="navbar-center-logo" /></Link>
                     <span className="line right-line"></span>
                 </div>
             </div>
             {/* Right section of the navbar with links to events, reservations, and language selection */}
             <div className="app__navbar-section right">
-                <a href="/src/pages/events.jsx" className='p__opensans navbar-link'>{t('events')}</a>
-                <a href="/src/pages/reservations.jsx" className='p__opensans navbar-link'>{t('reservations')}</a>
+                <Link to="/events" className='p__opensans navbar-link'>{t('events')}</Link>
+                <Link to="/reservations" className='p__opensans navbar-link'>{t('reservations')}</Link>
                 <div className='navbar-languages'>
                     <button type="button" className='p__opensans navbar-link' onClick={() => changeLanguage('en')}>EN</button>
                     <button type="button" className='p__opensans navbar-link' onClick={() => changeLanguage('pt')}>PT</button>
@@ -90,26 +92,26 @@ const Navbar = () => {
                         />
                         <ul className="app__navbar-smallscreen_links text-center">
                             <li className="p__cormorant">
-                                <a href="/src/pages/menutakeaway.jsx">{t('menuTakeaway')}</a>
+                                <Link to="/menu-and-takeaway">{t('menuTakeaway')}</Link>
                             </li>
                             <li className="p__cormorant">
-                                <a href="/src/pages/specialities.jsx">{t('specialities')}</a>
+                                <Link to="/specialities">{t('specialities')}</Link>
                             </li>
                             <li className="p__cormorant app__navbar-smallscreen_dropdown-container">
-                                <a href="/src/pages/groupmenu.jsx" className="app__navbar-smallscreen_dropdown-link">{t('groupMenu')}</a>
+                                <Link to="/group-menu" className="app__navbar-smallscreen_dropdown-link">{t('groupMenu')}</Link>
                                 <IoIosArrowDown
                                     onClick={() => setToggleDropdown(!toggleDropdown)}
                                     className={`app__navbar-smallscreen_dropdown-icon ${toggleDropdown ? 'open' : ''}`}
                                 />
                                 {toggleDropdown && (
                                     <div className="app__navbar-smallscreen_dropdown">
-                                        <a href="/src/pages/groupmenu1.jsx" className="p__cormorant">{t('groupMenu1')}</a>
-                                        <a href="/src/pages/groupmenu2.jsx" className="p__cormorant">{t('groupMenu2')}</a>
+                                        <Link to="/group-menu-one" className="p__cormorant">{t('groupMenu1')}</Link>
+                                        <Link to="/group-menu-two" className="p__cormorant">{t('groupMenu2')}</Link>
                                     </div>
                                 )}
                             </li>
                             <li className="p__cormorant">
-                                <a href="/src/pages/reservations.jsx">{t('reservations')}</a>
+                                <Link to="/reservations">{t('reservations')}</Link>
                             </li>
                         </ul>
                     </div>

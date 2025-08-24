@@ -1,8 +1,10 @@
 import React from 'react';
 import { FiFacebook, FiTwitter, FiInstagram } from 'react-icons/fi';
 import { useTranslation } from 'react-i18next';
-
+//Importing the Link's component for navegation (using this component for efficient client-side navigation)
+import { Link } from 'react-router-dom';
 import { images } from '../../constants';
+
 // Importing the CSS file for Footer styles
 import './Footer.css';
 
@@ -21,24 +23,24 @@ const Footer = () => {
       {/*Left section with navegation of the footer*/}
       <div className="app__footer-left">
           <nav className="app__footer-nav">
-              <a href="/src/pages/menutakeaway.jsx" className="p__opensans navbar-link">{t('menu')}</a>
+              <Link to="/menu-and-takeaway" className="p__opensans navbar-link">{t('menu')}</Link>
 
               <div className="footer-dropup">
-                <a href="/src/pages/groupmenu.jsx" className='p__opensans footer-dropup-btn navbar-link'>{t('groupMenu')}</a>
+                <Link to="/group-menu" className='p__opensans footer-dropup-btn navbar-link'>{t('groupMenu')}</Link>
                 <div className="footer-dropup-content">
-                  <a href="/src/pages/groupmenu1.jsx" className='p__opensans navbar-link'>{t('groupMenu1')}</a>
-                  <a href="/src/pages/groupmenu2.jsx" className='p__opensans navbar-link'>{t('groupMenu2')}</a>
+                  <Link to="/group-menu-one" className='p__opensans navbar-link'>{t('groupMenu1')}</Link>
+                  <Link to="/group-menu-two" className='p__opensans navbar-link'>{t('groupMenu2')}</Link>
                 </div>
               </div>
-              <a href="/src/pages/specialities.jsx" className="p__opensans navbar-link">{t('specialities')}</a>
-              <a href="/src/pages/events.jsx" className="p__opensans navbar-link">{t('events')}</a>
-              <a href="/src/pages/reservations.jsx" className='p__opensans navbar-link'>{t('reservations')}</a>
+              <Link to="/specialities" className="p__opensans navbar-link">{t('specialities')}</Link>
+              <Link to="/events" className="p__opensans navbar-link">{t('events')}</Link>
+              <Link to="/reservations" className='p__opensans navbar-link'>{t('reservations')}</Link>
           </nav>
       </div>
 
       {/*Right section with logo and social media icons*/}
       <div className="app__footer-right">
-        <a href="/"><img src={images.logo} alt="footer__logo" className="footer-logo"/></a>
+        <Link href="/"><img src={images.logo} alt="footer__logo" className="footer-logo"/></Link>
         <div className="footer__social-icons">
           <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label='Facebook'>
             <FiFacebook />
@@ -59,9 +61,9 @@ const Footer = () => {
     <div className="footer__bottom">
       <p className="p__opensans copyright">{new Date().getFullYear()} {t('footerText')}</p>
       <p className="p__opensans policies">
-        <a href="/src/pages/privacypolicy.jsx" className="p__opensans">{t('privacyPolicy')}</a>,&nbsp;
-        <a href="/src/pages/legalwarn.jsx" className="p__opensans">{t('legalWarn')}</a>,&nbsp;
-        <a href="/src/pages/cookiespolicy.jsx" className="p__opensans">{t('cookiesPolicy')}</a>
+        <Link to="/privacy-policy" className="p__opensans">{t('privacyPolicy')}</Link>,&nbsp;
+        <Link to="/legal-warning" className="p__opensans">{t('legalWarn')}</Link>,&nbsp;
+        <Link to="/cookies-policy" className="p__opensans">{t('cookiesPolicy')}</Link>
       </p>
     </div>
   </footer>

@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import SubHeading from '../../components/SubHeading/SubHeading.jsx'; 
-import './groupmenu.css';
 import images from '../../constants/images.js';
+import './groupmenu.css';
 
 function GroupMenu() {
   const { t } = useTranslation();
@@ -22,7 +23,7 @@ function GroupMenu() {
       {/* Text and Button*/}
       <div className="app__menuGroup-text-button">
         <p className="p__opensans">{t("groupMenuDescription")}</p>
-        <button type="button" className="custom__button"><a href="../reservations.jsx">{t("reservationButton")}</a></button>
+        <button type="button" className="custom__button"><Link to="/reservations">{t("reservationButton")}</Link></button>
       </div>
     </div>
 
