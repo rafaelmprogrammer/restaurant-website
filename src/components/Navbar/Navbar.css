@@ -254,7 +254,7 @@
   }
   .app__navbar-section.left,
   .app__navbar-section.right {
-    gap: 10rem;
+    gap: 8rem;
   }
 
 }
