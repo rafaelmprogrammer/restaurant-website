@@ -1,34 +1,20 @@
-/* This file acts as the main entry point for global styles.
- * It imports all style sheets that define the application's foundations.
+/*
+ * This file acts as the main entry point for global styles.
+ * It imports all style sheets that define the foundations of the application.
  */
 
-/* Importing Google Fonts */
+/* Imports all design variables */
+@import './variables.css';
+
+/* Import Google fonts */
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500;600;700&display=swap');
 
-/* Importing typography, utilities, and layout styles */
+/* Import typography, utilities and layout styles */
 @import './typography.css';
 @import './utilities.css';
 @import './layout.css';
 
-
-/* CSS Variables
- * These variables define the color palette and font families used throughout the application.*/
-:root {
-  /* Cores */
-  --color-golden: #DCCA87;
-  --color-black: #0C0C0C;
-  --color-dark-gray: #545454;
-  --color-crimson: #F5EFDB;
-  --color-grey: #AAAAAA;
-  --color-white: #FFFFFF;
-  --color-yellow: #FDBD4B;
-
-  /* Tipografia */
-  --font-base: 'Cormorant Upright', serif;
-  --font-alt: 'Open Sans', sans-serif;
-}
-
-/* Reset basic CSS to ensure consistency across browsers */
+/* Basic CSS reset to ensure consistency across browsers */
 * {
   box-sizing: border-box;
   padding: 0;
@@ -36,20 +22,22 @@
   scroll-behavior: smooth;
 }
 
+/* This makes 1rem equal to 10px */
 html {
-  font-size: 62.5%; /* Isso faz com que 1rem seja igual a 10px */
+  font-size: 62.5%; 
 }
 
 /* Default style for links */
 a {
   color: unset;
   text-decoration: none;
+  cursor: pointer;
 }
 
-/* Animation for sliding elements from the bottom */
+/* Animation for elements sliding from below */
 .slide-bottom {
   -webkit-animation: slide-bottom 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
-	animation: slide-bottom 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+  animation: slide-bottom 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
 }
 
 @-webkit-keyframes slide-bottom {

@@ -21,7 +21,7 @@
   display: flex;
   align-items: center;
   position: relative;
-  gap: var(--spacing-xxl, 8rem); /*ACRESCENTADO*/
+  gap: var(--spacing-xxl); 
 }
 
 /* Left section of the navbar*/
@@ -52,15 +52,15 @@
 }
 
 .left-line {
-  width: 57rem; 
-  left: -9rem; 
-  translate: 35rem 10rem; 
+  width: 50rem; 
+  left: 0; 
+  translate: 28rem 11rem; 
 }
 
 .right-line {
-  width: 57rem;
-  right: -9rem; 
-  translate: -35rem 10rem; 
+  width: 50rem;
+  right: 0; 
+  translate: -28rem 11rem; 
 }
 
 .navbar-center-logo {
@@ -68,19 +68,18 @@
   object-fit: contain;
   display: block;
   z-index: 1;
-  margin: 7rem 5rem 0 5rem;
+  margin: var(--spacing-xxl) var(--spacing-l) 0 var(--spacing-l);
 }
 
 .app__navbar-logo-center {
-  padding: 0 5rem 0 5rem; 
+  padding: 0 var(--spacing-l) 0 var(--spacing-l); 
   justify-self: center;
   grid-area: center;
 }
 
 .navbar-link {
-  text-decoration: none;
   font-weight: 500;
-  font-size: 0.95rem;
+  font-size: var(--font-size-s);
 }
 
 .navbar-link:hover {
@@ -90,15 +89,13 @@
 .navbar-languages {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: var(--gap-s);
 }
 
 .navbar-languages button {
   background: none;
   border: none;
   padding: 0;
-  cursor: pointer;
-  color: var(--color-white);
 }
 
 .app__navbar-smallscreen {
@@ -107,8 +104,7 @@
 
 /*Style for the smallscreen menu*/
 .app__navbar-smallscreen_links li {
-  margin: 2rem;
-  cursor: pointer;
+  margin: var(--spacing-m);
   color: var(--color-golden);
   list-style: none;
   text-transform: none;
@@ -120,13 +116,12 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 1rem; 
+  gap: var(--gap-s); 
 }
 
 .app__navbar-smallscreen_dropdown-icon {
-  font-size: 2rem;
+  font-size: var(--font-size-m);
   color: var(--color-golden);
-  cursor: pointer;
   transition: transform 0.3s ease;
 }
 
@@ -148,7 +143,7 @@
 .app__navbar-smallscreen_dropdown a {
   text-decoration: none;
   color: var(--color-golden); 
-  padding: 0.5rem 0; 
+  padding: var(--spacing-xs) 0; 
 }
 
 .app__navbar-smallscreen_overlay {
@@ -164,7 +159,7 @@
 }
 
 .app__navbar-smallscreen_overlay .overlay__close {
-  font-size: 2.7rem;
+  font-size: var(--font-size-l);
   color: var(--color-golden);
   cursor: pointer;
   position: absolute;
@@ -195,8 +190,7 @@
 }
 
 .navbar-dropdown-content a {
-  color: var(--color-white);
-  padding: 1rem; 
+  padding: var(--spacing-s); 
   text-decoration: none;
   display: block;
 }
@@ -210,16 +204,16 @@
   }
 
   .app__navbar-section {
-    gap: 18rem; /*ACRESCENTADO*/
+    gap: 18rem; 
   }
 
   .app__navbar-section.left,
   .app__navbar-section.right {
-    gap: 18rem;
+    gap: 20rem;
   }
   .navbar-center-logo {
     height: 10vh;
-    margin: 8rem 7rem 0 7rem;
+    margin: var(--spacing-xxxl) var(--spacing-xxl) 0 var(--spacing-xxl);
   }
   .left-line,
   .right-line {
@@ -227,11 +221,23 @@
   }
   .left-line {
     left: -5rem; 
-    translate: 50rem 15rem;
+    translate: 55rem 15rem;
   }
   .right-line {
     right: -5rem;
-    translate: -50rem 15rem;
+    translate: -55rem 15rem;
+  }
+
+  .navbar-link, .navbar-dropdown {
+    font-size: var(--font-size-xl); 
+    margin-bottom: var(--spacing-l);
+  }
+
+  .navbar-dropdown-content{
+    min-width: 25rem;
+    position: absolute;
+    top: 120%;
+    left: 50%;
   }
 }
 
@@ -244,12 +250,13 @@
   }
 
   .navbar-link {
-    font-size: 1.6rem;
+    font-size:  var(--font-size-s);
   }
   .app__navbar-section.left,
   .app__navbar-section.right {
-    gap: 12rem;
+    gap: 10rem;
   }
+
 }
 
 @media screen and (max-width: 1150px) and (min-width: 901px) {
@@ -257,7 +264,7 @@
     height: 20vh;
   }
   .navbar-link {
-    font-size: 1.4rem;
+    font-size: var(--font-size-xs);
   }
   .app__navbar-section.left,
   .app__navbar-section.right {
@@ -265,18 +272,18 @@
   }
   .navbar-center-logo {
     height: 9vh;
-    margin: 4rem 2rem 0 2rem; 
+    margin: 4rem var(--spacing-m) 0 var(--spacing-m); 
   }
   .left-line,
   .right-line {
     width: 35rem; 
   }
   .left-line {
-    left: -3rem; 
+    left: 0; 
     translate: 21.5rem 8rem; 
   }
   .right-line {
-    right: -3rem; 
+    right: 0; 
     translate: -21.5rem 8rem; 
   }
 }
@@ -286,19 +293,19 @@
     height: 15vh;
   }
   .navbar-link {
-    font-size: 1.2rem;
+    font-size: var(--font-size-xs);
   }
   .app__navbar-section.left,
   .app__navbar-section.right {
-    gap: 2rem;
+    gap: var(--gap-m);
   }
   .navbar-center-logo {
     height: 7vh;
-    margin: 3rem 1rem 0 1rem; 
+    margin: 3rem var(--spacing-s) 0 var(--spacing-s); 
   }
   .left-line,
   .right-line {
-    width: 28rem; 
+    width: 25rem; 
   }
   .left-line {
     left: -2rem; 
@@ -313,11 +320,11 @@
 @media screen and (max-width: 650px) {
   .app__navbar {
     height: 15vh;
-    padding: 1rem; 
+    padding: var(--spacing-s); 
     grid-template-columns: 1fr;
     grid-template-rows: auto auto auto;
     grid-area: "center left right";
-    gap: 1rem;
+    gap: var(--gap-s);
     align-items: center;
   }
   .navbar-link {
@@ -338,14 +345,14 @@
   .app__navbar-logo-center {
     grid-area: left;
     justify-self: start;
-    padding: 0 0 0 2em;
+    padding: 0 0 0 var(--spacing-m);
   }
   .app__navbar-smallscreen {
     display: block;
     grid-area: right;
     justify-self: end;
     align-self: center;
-    padding: 1em 2em 0 0;
+    padding: var(--spacing-s) var(--spacing-m) 0 0;
   }
   
 }

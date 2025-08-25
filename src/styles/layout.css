@@ -3,7 +3,7 @@
   of the application, such as the body, #root, and main containers.
 */
 
-/* Reset basic CSS to ensure consistency across browsers */
+/* Basic CSS reset to ensure consistency across browsers */
 html,
 body,
 #root {
@@ -25,7 +25,7 @@ body,
   min-height: 100vh;
 }
 
-/*App background*/
+/* Application background */
 .app__bg {
   background: url('../assets/bg.png');
   background-position: center;
@@ -34,16 +34,15 @@ body,
   background-attachment: fixed;
 }
 
-/* Main wrapper for the application */
+/* Main application container */
 .app__wrapper {
   display: flex;
   justify-content: space-between;
   align-items: center;
-
   min-height: 100vh;
 }
 
-/* Wrapper for the main content and image */
+/* Container for main content and image */
 .app__wrapper_info {
   flex: 1;
   width: 100%;
@@ -59,19 +58,17 @@ body,
   display: flex;
   justify-content: center;
   align-items: center;
-
-  margin-left: 2rem;
+  margin-left: var(--spacing-m);
 }
 
 .app__wrapper_img-reverse {
   justify-content: flex-start;
-  margin-right: 2rem;
+  margin-right: var(--spacing-m);
 }
 
 .app__wrapper_img img {
   width: 80%;
 }
-
 
 @media screen and (max-width: 1150px) {
   .app__wrapper {
@@ -79,11 +76,13 @@ body,
   }
 
   .app__wrapper_img {
-    margin: 5rem 0 0 0;
+    margin-top: var(--spacing-l);
+    margin-left: 0;
   }
 
   .app__wrapper_img-reverse {
-    margin: 0 0 5rem 0;
+    margin-bottom: var(--spacing-l);
+    margin-right: 0;
   }
 
   .app__wrapper_img img {

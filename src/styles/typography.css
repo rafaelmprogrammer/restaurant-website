@@ -1,5 +1,6 @@
 /* This file contains typography styles for the application.
- * It defines font families, sizes, weights, and other text-related styles.*/
+ * It defines font families, sizes, weights, and other text-related styles.
+ */
 
 .p__cormorant {
   font-family: var(--font-base);
@@ -8,8 +9,8 @@
   letter-spacing: 0.04em;
   text-transform: capitalize;
   font-feature-settings: 'tnum' on, 'lnum' on;
-  line-height: 29.9px;
-  font-size: 23px;
+  line-height: var(--line-height-l);
+  font-size: var(--font-size-l);
 }
 
 .p__opensans {
@@ -17,65 +18,77 @@
   color: var(--color-white);
   font-weight: 400;
   letter-spacing: 0.04em;
-  text-transform: capitalize;
-  line-height: 28px;
-  font-size: 16px;
+  line-height: var(--line-height-m);
+  font-size: var(--font-size-s);
 }
 
 .headtext__cormorant {
   font-family: var(--font-base);
   color: var(--color-golden);
-  font-size: 64px;
-  line-height: 83.2px;
+  font-size: var(--font-size-4xl);
+  line-height: var(--line-height-2xl);
   letter-spacing: 0.04em;
   text-transform: capitalize;
 }
 
+/* --- Responsivity - Media Queries --- */
+
 @media screen and (min-width: 2000px) {
   .p__cormorant {
-    font-size: 37px;
-    line-height: 67px;
+    font-size: var(--font-size-2xl);
+    line-height: var(--line-height-xl);
   }
 
   .p__opensans {
-    font-size: 30px;
-    line-height: 50px;
+    font-size: var(--font-size-xl);
+    line-height: var(--line-height-xl);
   }
 
   .headtext__cormorant {
-    font-size: 150px;
-    line-height: 210px;
+    font-size: var(--font-size-5xl);
+    line-height: var(--line-height-3xl);
+  }
+}
+
+@media screen and (min-width: 1150px) and (max-width: 901px){
+  /*Nestas medidas ele não está a vir buscar este*/
+  .p__cormorant {
+    font-size: var(--font-size-s);
   }
 
-   .navbar-link {
-    font-size: 2.8rem; 
+  .headtext__cormorant {
+    font-size: var(--font-size-3xl);
+    line-height: var(--line-height-4xl);
   }
 }
 
 
+@media screen and (max-width: 900px){
+  .p__opensans {
+    font-size: var(--font-size-xs);
+  }
+
+  .p__cormorant {
+    font-size: var(--font-size-s);
+  }
+
+  .headtext__cormorant {
+    font-size: var(--font-size-3xl);
+    line-height: var(--line-height-4xl);
+  }
+}
 
 @media screen and (max-width: 650px) {
-  .p__cormorant {
-    font-size: 21px;
-  }
-
   .p__opensans {
-    font-size: 14px;
-  }
-}
-
-
-@media screen and (max-width: 450px) {
-  .p__opensans {
-    font-size: 12px;
+    font-size: var(--font-size-xs);
   }
 
   .p__cormorant {
-    font-size: 19px;
+    font-size: var(--font-size-s);
   }
 
   .headtext__cormorant {
-    font-size: 45px;
-    line-height: 70px;
+    font-size: var(--font-size-3xl);
+    line-height: var(--line-height-4xl);
   }
 }

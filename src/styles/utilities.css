@@ -1,43 +1,43 @@
 /*
  * This file contains utility styles for the application.
- * It includes flexbox utilities, section padding, button styles, and more.
-*/
+ * Includes flexbox utilities, section padding, button styles, and more.
+ */
 
 .flex__center {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 .section__padding {
-    padding: 4rem 6rem;
+  padding: var(--spacing-m) var(--spacing-xl);
 }
 
 /* Custom button styles */
 .custom__button {
-    background-color: var(--color-crimson);
-    color: var(--color-black);
-    font-family: var(--font-base);
-    font-weight: 700;
-    letter-spacing: 0.04em;
-    line-height: 28px;
-    font-size: 1.7rem;
-    padding: 0.5rem 1.5rem;
-    border-radius: 1px;
-    border: none;
-    outline: none;
-    cursor: pointer;
-    margin-top: 5rem;
+  background-color: var(--color-crimson);
+  color: var(--color-black);
+  font-family: var(--font-base);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: var(--line-height-m);
+  font-size: 1.7rem; /* Mantido como está por enquanto, mas pode ser otimizado */
+  padding: 0.5rem 1.5rem;
+  border-radius: 1px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: var(--spacing-l);
 }
 
 .spoon__img {
-    width: 45px;
+  width: 45px;
 }
 
 @media screen and (min-width: 2000px) {
   .custom__button {
-    font-size: 37px;
-    line-height: 67px;
+    font-size: var(--font-size-2xl);
+    line-height: var(--line-height-xl);
   }
 
   .spoon__img {
@@ -45,16 +45,14 @@
   }
 }
 
-
 @media screen and (max-width: 850px) {
   .section__padding {
-    padding: 4rem;
+    padding: var(--spacing-m);
   }
 }
 
-
 @media screen and (max-width: 650px) {
   .section__padding {
-    padding: 4rem 2rem;
+    padding: var(--spacing-m) var(--spacing-s);
   }
 }

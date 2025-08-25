@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { Alert, Button } from 'react-bootstrap';
 import './CookieConsent.css'; 
 import { useTranslation } from 'react-i18next';
@@ -40,14 +41,14 @@ const CookieConsent = () => {
     <Alert 
       className="cookie-banner">
       <div className="d-flex justify-content-between align-items-center">
-        <p className="mb-0">{t("textCookies")}<a href="/src/pages/CookiesPolicy/cookiespolicy.jsx" className="text-white"> {t("cookiesPolicy")}</a>.</p>
+        <p className="mb-0 p__opensans">{t("textCookies")}<Link to="/cookies-policy"> {t("cookiesPolicy")}</Link>.</p>
         <div className="cookie-buttons">
-          <Button onClick={handleAccept} variant="outline-light" size="md" className="me-3 button-accept">
+          <button onClick={handleAccept} className="me-3">
             {t("aceptCookies")}
-          </Button>
-          <Button onClick={handleDecline} variant="outline-light" size="md" className='me-3'>
+          </button>
+          <button onClick={handleDecline} className='me-3'>
             {t("rejectCookies")}
-          </Button>
+          </button>
         </div>
       </div>
     </Alert>
