@@ -89,7 +89,7 @@ const MenuAndTakeaway = () => {
       </div>
 
       {/* Filters Section */}
-      <div className="app__menu-filtros p__opensans">
+      <div className="p__opensans app__menu-filtros">
         {filtros.map(filtro => (
           <button
             key={filtro}
