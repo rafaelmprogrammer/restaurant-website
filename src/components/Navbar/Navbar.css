@@ -200,7 +200,7 @@
 
 @media screen and (min-width: 2001px) {
   .app__navbar {
-    height: 30vh;
+    height: 25vh;
   }
 
   .app__navbar-section {
@@ -234,9 +234,9 @@
   }
 
   .navbar-dropdown-content{
-    min-width: 25rem;
+    min-width: 30rem;
     position: absolute;
-    top: 120%;
+    top: 110%;
     left: 50%;
   }
 }

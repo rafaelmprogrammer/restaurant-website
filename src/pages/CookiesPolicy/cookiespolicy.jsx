@@ -26,10 +26,10 @@ function CookiesPolicy() {
       </div>
 
       {/*Container for the policy sections*/}
-      <div className="policy-section-grid">
+      <div className="policy-cookies-section-grid">
         {/*Maps over the keys to render each section block*/}
         {cookiesSectionsKeys.map((key, index) => (
-          <div key={index} className="policy-section">
+          <div key={index} className="policy-cookies-section">
             {/*Icon*/}
             <div className="icon-placeholder">
               <span className="icon-x">✕</span>
@@ -38,10 +38,10 @@ function CookiesPolicy() {
             {/*Container for the section's title and text content*/}
             <div className="policy-section-content">
               {/*Fetches the title from the translation file using the section key*/}
-              <h2 className="policy-section-title">{t(`cookies_policy.sections.${key}.title`)}</h2>
+              <h2 className="p__cormorant policy-section-title">{t(`cookies_policy.sections.${key}.title`)}</h2>
               {/*Fetches the description, ensuring it's an array of objects*/}
               {t(`cookies_policy.sections.${key}.description`, { returnObjects: true }).map((line, lineIndex) => (
-                <p key={lineIndex} className="policy-section-text">{line}</p>
+                <p key={lineIndex} className="p__opensans policy-section-text">{line}</p>
               ))}
             </div>
           </div>

@@ -22,7 +22,7 @@
 /* Define the layout of the tags of the menu item */
 .app__menuitem-sub {
   width: 100%;
-  margin-top: 0.2rem;
+  margin-top: var(--spacing-xs);
 }
 
 /* Style the text in the sub section of the menu item */
@@ -45,7 +45,7 @@
   width: 90px;
   height: 1px;
   background: var(--color-golden);
-  margin: 0 1rem;
+  margin: 0 var(--spacing-s);
 }
 
 /* Style the price text in the menu item */
@@ -54,4 +54,9 @@
   justify-content: flex-end;
   align-items: flex-end;
 }
+
+
+
+
+
 

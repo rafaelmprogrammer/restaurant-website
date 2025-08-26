@@ -12,7 +12,7 @@ import "./SubHeading.css";
  */
 
 const SubHeading = ({ title, centralizarImg }) => (
-  <div className="app__sunheading">
+  <div className="app__subHeading">
     <p className="p__cormorant flex__center">{title}</p>
     <img
       src={images.spoon}

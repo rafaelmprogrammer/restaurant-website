@@ -1,4 +1,15 @@
-.app__sunheading{
-    margin-bottom: 1rem;
+.app__subHeading{
+    margin-bottom: var(--spacing-s);
     flex-direction: column;
+}
+
+
+.spoon__img {
+  width: 45px;
+}
+
+@media screen and (min-width: 2000px) {
+  .spoon__img {
+    width: 90px;
+  }
 }

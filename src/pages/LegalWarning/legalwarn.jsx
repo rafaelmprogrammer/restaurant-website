@@ -17,9 +17,9 @@ function LegalWarn() {
     </div>
 
       {/* Titles and paragraphs */}
-      <h1 className="additional-title">{t('titleWarning')}</h1>
+      <h1 className="p__cormorant additional-title">{t('titleWarning')}</h1>
       {t("descriptionWarning", { returnObjects: true }).map((line, index) => (
-  <p key={index} className='additional-text'>{line}</p>
+  <p key={index} className='p__opensans additional-text'>{line}</p>
 ))}
  </div>
 );

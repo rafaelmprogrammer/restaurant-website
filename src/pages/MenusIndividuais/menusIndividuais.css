@@ -2,8 +2,8 @@
 .app__groupMenu {
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
-  align-items: flex-start;
+  justify-content: center;
+  align-items: center;
   width: 100%;
   min-height: 80vh;
 }
@@ -13,6 +13,7 @@
   width: 100%;
   text-align: left;
   margin-bottom: 20px;
+  align-self: flex-start;
 }
 
 .app__groupMenu-title {
@@ -67,6 +68,7 @@
   justify-self: center;
   align-self: center;
   width: 15%;
+  margin-bottom: var(--spacing-m);
 }
 
 /*Responsitivy - Media Queries*/
@@ -97,9 +99,17 @@
     width: 100%;
   }
 
+  .app__groupMenu-title .headtext__cormorant {
+    font-size: var(--font-size-xl);
+  }
+
   .app__groupMenu-menu_heading {
     font-size: 35px;
     line-height: 48.5px;
+  }
+
+  .app__groupMenu-title {
+    margin-bottom: var(--spacing-m);
   }
 
   .custom__button-menuGroup {
