@@ -14,7 +14,7 @@
 .app__menu_takeaway .app__wrapper_info {
   width: 100%;
   text-align: left;
-  margin-bottom: 20px;
+  margin-bottom: var(--spacing-m);
   align-self: flex-start;
 }
 
@@ -25,17 +25,17 @@
   justify-content: center;
   align-items: center;
   flex-wrap: wrap;
-  gap: 10px;
-  margin: 0 0 50px 0;
+  gap: var(--gap-s);
+  margin: 0 0 var(--spacing-l) 0;
 }
 
 .btn-filtro {
   background-color: transparent;
   border: none;
-  font-size: 1.6rem; 
-  line-height: 2.8rem; 
+  font-size: var(--font-size-m); 
+  line-height: var(--line-height-s); 
   cursor: pointer;
-  padding: 5px 15px;
+  padding: 15px;
   transition: all 0.3s ease;
   position: relative;
   color: var(--color-white);
@@ -52,7 +52,7 @@
   top: 50%;
   transform: translateY(-50%);
   width: 1px;
-  height: 80%;
+  height: 50%;
   background-color: var(--color-white);
 }
 
@@ -70,7 +70,7 @@
 
 .app__menu-carousel .carousel-item {
   height: auto;
-  padding-bottom: 20px;
+  padding-bottom: var(--spacing-m);
 }
 
 .carousel__image_menu{
@@ -92,23 +92,21 @@
 
 
 .card_title_menu {
-  font-family: var(--font-base);
-  font-size: 1.6rem;
+  font-size: var(--font-size-s);
   font-weight: 700;
   color: var(--color-black);
-  margin-bottom: 10px;
+  margin-bottom: var(--spacing-s);
 }
 
 .card_text_menu {
-  font-family: var(--font-alt);
-  font-size: 1.2rem;
+  font-size: var(--font-size-s);
   color: var(--color-black);
   margin-bottom: 0;
 }
 
 
 .app__menu-carousel .row {
-  padding: 0 50px;
+  padding: 0 var(--spacing-m);
 }
 
 .carousel-control-prev,
@@ -120,7 +118,7 @@
 .carousel-control-prev-icon,
 .carousel-control-next-icon {
   background-image: none; 
-  font-size: 5rem; 
+  font-size: var(--font-size-3xl); 
   display: flex;
   justify-content: center;
   align-items: center;
@@ -166,14 +164,14 @@
     max-height: 350px; 
   }
   .card_title_menu {
-    font-size: 2.5rem;
+    font-size: var(--font-size-l);
   }
   .card_text_menu {
-    font-size: 1.8rem;
+    font-size: var(--font-size-s);
   }
 
     .app__menu-filtros .btn-filtro{
-    font-size: 2.5rem;
+    font-size: var(--font-size-xl);
   }
 
 }
@@ -184,7 +182,6 @@
     flex: 1;
     max-width: 90%;
   }
-
   .card_menu {
     width: 100%;
     min-height: 250px;
@@ -209,7 +206,9 @@
   .app__wrapper_info{
     max-width: 100%;
   }
-
+  .app__menu-filtros .btn-filtro{
+    font-size: var(--font-size-xs);
+  }
   .card_menu {
     width: 100%;
     min-height: 270px;
@@ -264,14 +263,14 @@
   }
 
   .card_title_menu {
-    font-size: 1.2rem; 
+    font-size: var(--font-size-xs); 
   }
   .card_text_menu {
     font-size: 0.9rem; 
   }
 
   .app__menu-carousel .carousel-item .row{
-    row-gap: 20px;
+    row-gap: var(--gap-m);
   }
 
 

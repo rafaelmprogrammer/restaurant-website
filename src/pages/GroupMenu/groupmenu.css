@@ -13,7 +13,7 @@
 .app__menuGroup .app__wrapper_info {
   width: 100%;
   text-align: left;
-  margin-bottom: 20px;
+  margin-bottom: var(--spacing-m);
   align-self: flex-start;
 }
 
@@ -23,9 +23,9 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 5rem; 
+  gap: var(--gap-l); 
   width: 100%;
-  margin-top: 5rem;
+  margin-top: var(--spacing-l);
 }
 
 /* Image on the left*/
@@ -40,7 +40,7 @@
   width: 100%;      
   height: auto;
   object-fit: cover;
-  margin-left: 50px;
+  margin-left: var(--spacing-l);
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
 }
 
@@ -76,6 +76,6 @@
 @media screen and (max-width: 650px) {
   .app__menuGroup .app__wrapper_info {
     text-align: center;
-    margin-bottom: 1rem;
+    margin-bottom: var(--spacing-s);
   }
 }

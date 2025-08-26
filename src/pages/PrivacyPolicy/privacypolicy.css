@@ -2,8 +2,8 @@
 .app__privacypolicy {
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
+  justify-content: flex-start;
+  align-items: flex-start;
   width: 100%;
   min-height: 80vh;
 }
@@ -12,8 +12,7 @@
 .app__privacypolicy .app__wrapper_info {
   width: 100%;
   text-align: left;
-  margin-bottom: 20px;
-  align-self: flex-start;
+  margin-bottom: var(--spacing-m);
 }
 
 /*Content*/
@@ -22,9 +21,9 @@
   flex-wrap: wrap;
   justify-content: center;
   gap: 3rem;
-  width: 90%; /* Adjusts the grid width */
-  max-width: 1100px;
-  margin: 4rem auto;
+  width: 90%;
+  max-width: 100%;
+  margin: 0 4rem auto;
 }
 
 /*Each Block*/
@@ -33,7 +32,7 @@
   flex-direction: column;
   align-items: center;
   text-align: center;
-  padding: 2rem;
+  padding: 0;
   border-radius: 8px;
   box-shadow: 0 4px 8px rgba(0,0,0,0.1);
   flex-basis: calc(50% - 1.5rem);
@@ -48,31 +47,48 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  margin-bottom: 1.5rem;
-  color: #888;
-  font-size: 2rem;
+  font-size: var(--font-size-l);
+  color: var(--color-golden);
+  margin-bottom: var(--spacing-m);
 }
 
 /*Title for each section*/
 .policy-section-title {
-  font-size: 1.5rem;
-  margin-bottom: 1rem;
-  color: var(--color-golden) !important;
+  font-size: var(--font-size-xl);
+  margin-bottom: 1.5rem;
+  line-height: var(--line-height-m);
+  color: var(--color-golden);
   text-align: center;
 }
 
 /*Text for each paragraph*/
 .policy-section-text {
   width: 100%;
-  line-height: 1.6;
-  margin-bottom: 0.5rem;
+  line-height: var(--line-height-m);
+  margin-bottom: var(--spacing-s);
   text-align: left;
-  color: var(--color-white) !important;
 }
 
 /* Responsivity - Media Queries*/
 
-@media (max-width: 768px) {
+@media screen and (min-width: 2001px){
+  /*Title*/
+  .policy-section-title {  
+    margin-bottom: 1.5rem;
+    font-size: var(--font-size-2xl);
+    line-height: var(--line-height-xl);
+  }
+
+  /*Text*/
+  .policy-section-text {
+    line-height: var(--line-height-xl);
+    margin-bottom: var(--spacing-l);
+  }
+
+}
+
+
+@media screen and (max-width: 768px) {
   .policy-section-grid {
     flex-direction: column;
     align-items: center;

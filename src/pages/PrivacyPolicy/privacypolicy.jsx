@@ -29,11 +29,11 @@ function PrivacyPolicy() {
             </div>
 
             {/* The title is obtained directly from the data object */}
-            <h2 className="policy-section-title text-center">{section.title}</h2>
+            <h2 className="p__cormorant policy-section-title text-center">{section.title}</h2>
 
             {/* The section text is obtained directly from the data object */}
             {section.description.map((line, lineIndex) => (
-              <p key={lineIndex} className="policy-section-text">{line}</p>
+              <p key={lineIndex} className="p__opensans policy-section-text">{line}</p>
             ))}
           </div>
         ))}

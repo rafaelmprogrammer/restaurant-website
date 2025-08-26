@@ -113,8 +113,8 @@ const MenuAndTakeaway = () => {
                       <Card className="text-center card_menu">
                         <Card.Img variant="top" className="carousel__image_menu" src={prato.imagem} onClick={() => handleShowModal(prato.imagem)}/>
                         <Card.Body>
-                          <Card.Title className="card_title_menu">{t(prato.nomeKey)}</Card.Title>
-                          <Card.Text className="card_text_menu">{t(prato.descricaoKey)}</Card.Text>
+                          <Card.Title className="p__cormorant card_title_menu">{t(prato.nomeKey)}</Card.Title>
+                          <Card.Text className="p__opensans card_text_menu">{t(prato.descricaoKey)}</Card.Text>
                         </Card.Body>
                       </Card>
                     </Col>
