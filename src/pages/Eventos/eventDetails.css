@@ -13,7 +13,7 @@
 .app__events-details .app__wrapper_info {
   width: 100%;
   text-align: left;
-  margin-bottom: 20px;
+  margin-bottom: var(--spacing-m);
   align-self: flex-start;
 }
 
@@ -24,7 +24,21 @@
   width: 100%;
 }
 
+.app__event-details-content p{
+  margin-top: var(--spacing-m);
+  font-size: var(--font-size-s);
+}
+
 /*Image*/
 .event-image{
   max-height: 60vh;
+  margin-top: var(--spacing-l);
+}
+
+@media screen and (min-width: 2001px){
+  .app__event-details-content p{
+    margin-top: var(--spacing-m);
+    font-size: var(--font-size-l);
+  }
+
 }

@@ -23,9 +23,9 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: var(--gap-l); 
+  gap: var(--gap-xl); 
   width: 100%;
-  margin-top: var(--spacing-l);
+  margin: 10rem 0 20rem 0;
 }
 
 /* Image on the left*/
@@ -36,11 +36,11 @@
 
 /* Image */
 .app__groupMenu-menu_img {
-  max-width: 400px; 
+  max-width: 600px; 
   width: 100%;      
   height: auto;
   object-fit: cover;
-  margin-left: var(--spacing-l);
+  margin: auto var(--spacing-xl);
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
 }
 
@@ -57,25 +57,71 @@
 
 
 /* RESPONSIVITY - MEDIA QUERIES*/
-
-@media screen and (max-width: 950px) {
-
+@media screen and (min-width: 2001px) {
   .app__menuGroup-content {
-    flex-direction: column; 
-    text-align: center;
+    gap: 30rem;
+    align-items: flex-start;
+    margin: 20rem 0 30rem 0;
   }
 
-  .app__menuGroup-menu,
+  .app__groupMenu-menu_img {
+    max-width: 1000px; 
+    margin: auto var(--spacing-xxxl);
+  }
+}
+
+@media screen and (max-width: 2000px) {
+
+}
+
+@media screen and (max-width: 1150px) and (min-width: 901px){
+  .app__groupMenu-menu_img {
+    margin: 0;
+  }
+
+  .app__menuGroup-content {
+    align-items: flex-start;
+    margin: 7rem 0;
+  } 
+
   .app__menuGroup-text-button {
-    max-width: 90%;
-    align-items: center;
-    text-align: center;
+    margin-bottom: 50px;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .app__groupMenu-menu_img {
+    margin: 0;
+  }
+
+  .app__menuGroup-content {
+    align-items: flex-start;
+    margin: 0;
+  } 
+
+  .app__menuGroup-text-button {
+    margin-bottom: 50px;
   }
 }
 
 @media screen and (max-width: 650px) {
-  .app__menuGroup .app__wrapper_info {
+  .app__menuGroup-content {
+    flex-direction: column; 
     text-align: center;
-    margin-bottom: var(--spacing-s);
+    align-items: center;
+  }
+
+  .app__menuGroup-text-button {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+  }
+
+  .app__menuGroup-menu {
+    flex-shrink: 0;
+    max-width: 150%;
+  }
+  .app__groupMenu-menu_img {
+    width: 300px; 
   }
 }

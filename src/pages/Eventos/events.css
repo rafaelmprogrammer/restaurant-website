@@ -13,43 +13,221 @@
 .app__events .app__wrapper_info {
   width: 100%;
   text-align: left;
-  margin-bottom: 20px;
+  margin-bottom: var(--spacing-m);
   align-self: flex-start;
 
 }
 
 /*Cards*/
 .events-carousel-container .custom-event-card{
-  width: 100%; 
-  min-height: 300px; 
-  max-height: 500px;
+  width: 70%; 
+  max-width: 100%;
+  margin-bottom: var(--spacing-m);
+  justify-self: center;
+  padding-bottom: 3rem;
 }
 
 .card-img-top{
-  height: 30vh;
+  height: 400px;
   width: 100%;
+  object-fit: cover;
 }
 
 .custom-event-card-title {
-    font-family: var(--font-base);
-    font-size: 1.6rem;
-    font-weight: 700;
-    color: var(--color-black);
-    margin-bottom: 20px;
+  font-size: var(--font-size-l);
+  color: var(--color-black);
+  margin-bottom: var(--spacing-s);
 }
 
 .custom-event-card-text{
-    font-family: var(--font-alt);
-    font-size: 1.2rem;
-    color: var(--color-black);
-    margin-bottom: 20px;
+  font-size: var(--font-size-s);
+  color: var(--color-black);
+  padding-bottom: var(--spacing-m);
+  line-height: var(--line-height-m);
 }
 
+
+.custom__button-events{
+  font-size: var(--font-size-m);
+}
+
+.app__event-button{
+  margin-bottom: var(--spacing-l);
+}
+
+/*Carousel's Controls*/
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-image: none; 
+  font-size: var(--font-size-3xl); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.carousel-control-prev-icon:hover,
+.carousel-control-next-icon:hover {
+  color: var(--color-golden); 
+}
 
 /*Know More button*/
 .custom__button-events{
-    margin: 40px 0;
-    line-height: 20px;
+  margin: var(--spacing-m) 0;
+  line-height: var(--line-height-s);
 }
 
+
+
+/*RESPONSIVITY - MEDIA QUERIES*/
+
+@media screen and (min-width: 2001px){
+  .events-carousel-container .custom-event-card{
+    width: 80%; 
+    max-width: 100%;
+    margin-bottom: var(--spacing-l);
+    justify-self: center;
+    padding-bottom: 4rem;
+  }
+
+  .card-img-top{
+    height: 500px;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .custom-event-card-title {
+    font-size: var(--font-size-xl);
+    color: var(--color-black);
+    margin-bottom: var(--spacing-s);
+  }
+
+  .custom-event-card-text{
+    font-size: var(--font-size-m);
+    color: var(--color-black);
+    padding-bottom: var(--spacing-l);
+    line-height: var(--line-height-l);
+  }
+
+
+  .custom__button-events{
+    font-size: var(--font-size-xl);
+  }
+
+  .app__event-button{
+    margin-bottom: var(--spacing-l);
+  }
+
+
+  /*Know More button*/
+  .custom__button-events{
+    margin: var(--spacing-m) 0;
+    line-height: var(--line-height-s);
+  }
+
+  .carousel-control-prev,
+  .carousel-control-next {
+    width: 0%; 
+  }
+}
+
+
+@media screen and (max-width: 1150px) and (min-width: 901px){
+  .card-img-top{
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .events-carousel-container .custom-event-card{
+    width: 80%;
+    max-width: 100%;
+    margin-bottom: var(--spacing-m);
+    justify-self: center;
+    padding-bottom: 3rem;
+  }
+
+  
+  .custom-event-card-title {
+    font-size: var(--font-size-m);
+  }
+
+  .custom-event-card-text{
+    font-size: var(--font-size-s);
+    line-height: var(--line-height-m);
+    padding-bottom: var(--spacing-s);
+  }
+
+  .custom__button-events{
+    font-size: var(--font-size-m);
+  }
+
+  .app__event-button{
+    margin-bottom: var(--spacing-l);
+  }
+}
+
+@media screen and (max-width: 900px){
+  .card-img-top{
+    height: 250px;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .events-carousel-container .custom-event-card{
+    width: 80%;
+    max-width: 100%;
+    margin-bottom: var(--spacing-m);
+    justify-self: center;
+    padding-bottom: var(--spacing-m);
+  }
+
+   .custom-event-card-title {
+    font-size: var(--font-size-s);
+  }
+
+  .custom-event-card-text{
+    font-size: var(--font-size-xs);
+    line-height: var(--line-height-m);
+    padding-bottom: var(--spacing-s);
+  }
+
+
+  .custom__button-events{
+    margin-bottom: var(--spacing-l);
+    font-size: var(--font-size-s);
+  }
+
+  .app__event-button{
+    margin-bottom: var(--spacing-l);
+  }
+}
+
+@media screen and (max-width: 650px){
+  .card-img-top{
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .events-carousel-container .custom-event-card{
+    width: 80%;
+    max-width: 100%;
+    margin-bottom: var(--spacing-m);
+    justify-self: center;
+  }
+
+  .custom__button-events{
+    margin-bottom: var(--spacing-l);
+    font-size: var(--font-size-xs);
+  }
+
+  .app__event-button{
+    margin-bottom: var(--spacing-l);
+  }
+
+  .carousel-control-prev-icon,
+  .carousel-control-next-icon{
+    display: none;
+  }
+}
 

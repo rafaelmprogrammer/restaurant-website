@@ -13,7 +13,7 @@
 .app__specialMenu .app__wrapper_info {
   width: 100%;
   text-align: left;
-  margin-bottom: 20px;
+  margin-bottom: var(--spacing-m);
   align-self: flex-start;
 }
 
@@ -26,9 +26,9 @@
 /*Image*/
 .app__specialMenu-menu_img{
   height: 100%;
-  min-width: 300px;
+  min-width: 700px;
   object-fit: cover;
-  margin-top: 50px;
+  margin: 100px 0;
 }
 
 
@@ -37,42 +37,36 @@
 
 @media screen and (min-width: 2001px) {
   .app__specialMenu-menu_img{
-    min-width: 900px;
-    margin: 100px 0;
+    height: 100%;
+    min-width: 1200px;
+    object-fit: cover;
+    margin: 200px 0;
   }
 }
 
 
-@media screen and (max-width: 2000px) {
-  .app__specialMenu-menu_img{
-    min-width: 900px;
-    margin: 100px 0;
-  }
-}
-
-
-@media screen and (max-width: 1150px) {
-  .app__specialMenu-menu_img{
-    min-width: 600px;
-    margin: 100px 0;
-  }
-}
-
-@media screen and (max-width: 650px) {
-  .app__specialMenu .app__wrapper_info {
-    text-align: center;
-    align-self: center;
-  }
-
-  .app__specialMenu-title .headtext__cormorant{
-    font-size: 1em;
-  }
-
+@media screen and (max-width: 1150px) and (min-width: 901px){
   .app__specialMenu-menu_img{
     height: 100%;
     min-width: 300px;
     object-fit: cover;
-    margin-top: 50px;
+    margin: 50px 0;
   }
+}
 
+@media screen and (max-width: 900px){
+  .app__specialMenu-menu_img{
+    height: 100%;
+    min-width: 300px;
+    object-fit: cover;
+    margin: 50px 0;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .app__specialMenu-menu_img{
+    height: auto;
+    width: 150px;
+    margin-bottom: 70px;
+  }
 }

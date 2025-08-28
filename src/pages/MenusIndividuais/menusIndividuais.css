@@ -12,20 +12,20 @@
 .app__groupMenu .app__wrapper_info {
   width: 100%;
   text-align: left;
-  margin-bottom: 20px;
+  margin-bottom: var(--spacing-m);
   align-self: flex-start;
 }
 
 .app__groupMenu-title {
   text-align: center;
   width: 100%;
-  margin-bottom: 50px;
+  margin-bottom: var(--spacing-l);
 }
 
 .app__groupMenu-menu_heading {
   font-family: var(--font-base);
   font-weight: 600;
-  font-size: 45px;
+  font-size: var(--font-size-3xl);
   line-height: 58.5px;
   letter-spacing: 0.04rem;
   color: var(--color-white);
@@ -38,7 +38,7 @@
   justify-content: center;
   align-items: flex-start;
   width: 100%;
-  margin: 2rem 0;
+  margin: var(--spacing-m) 0;
 }
 
 /*Menu sections (starters, main dishes)*/
@@ -55,12 +55,12 @@
   display: flex;
   flex-direction: column;
   width: 100%;
-  margin: 2rem 0;
+  margin: var(--spacing-m) 0;
 }
 
 /*Knife image*/
-.app__grupMenu_knife {
-  margin: 20px 16rem;
+.app__groupMenu_knife {
+  margin: var(--spacing-m) 16rem;
 }
 
 /*Reservation button (centered and responsive) */
@@ -72,6 +72,12 @@
 }
 
 /*Responsitivy - Media Queries*/
+
+@media screen and (min-width: 2001px){
+  .app__groupMenu_knife {
+    margin: 36rem 16rem;
+  }
+}
 
 @media screen and (max-width: 2000px) {
   .app__groupMenu-menu_img {
@@ -91,6 +97,16 @@
 
   .app__groupMenu-menu_img {
     margin: 3rem 0;
+  }
+
+  .app__groupMenu_knife{
+    display: none;
+  }
+}
+
+@media screen and (max-width: 900px){
+  .app__groupMenu_knife{
+    display: none;
   }
 }
 
@@ -114,5 +130,9 @@
 
   .custom__button-menuGroup {
     width: 50%;
+  }
+
+  .app__groupMenu_knife{
+    display: none;
   }
 }

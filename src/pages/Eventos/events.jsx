@@ -28,10 +28,10 @@ function Events() {
           {slides.map((slide, index) => (
             <Carousel.Item key={index}>
               <Container>
-                {/*1st line with 3 cards*/}
+                {/*1st line with 2 cards*/}
                 <Row className="justify-content-center mb-4 gx-5">
-                  {slide.slice(0, 3).map(event => (
-                    <Col key={event.id} xs={12} md={3} className="mb-3">
+                  {slide.slice(0, 2).map(event => (
+                    <Col key={event.id} xs={12} md={6} className="mb-3">
                       <Card className='custom-event-card'>
                         <Card.Img 
                           variant="top" 
@@ -39,10 +39,10 @@ function Events() {
                           alt={t(event.titleKey)} 
                         />
                         <Card.Body className='text-center'>
-                          <Card.Title className='custom-event-card-title'>
+                          <Card.Title className='p__cormorant custom-event-card-title'>
                             {t(event.titleKey)}
                           </Card.Title>
-                          <Card.Text className='custom-event-card-text'>
+                          <Card.Text className='p__opensans custom-event-card-text'>
                             {t(event.textKey)}
                           </Card.Text>
                           {/* Botão "Saber Mais" agora é um link dinâmico */}
@@ -55,10 +55,10 @@ function Events() {
                   ))}
                 </Row>
                 
-                {/*2nd line with 3 cards*/}
+                {/*2nd line with 2 cards*/}
                 <Row className="justify-content-center gx-5">
-                  {slide.slice(3, 6).map(event => (
-                    <Col key={event.id} xs={12} md={3} className="mb-3">
+                  {slide.slice(0, 2).map(event => (
+                    <Col key={event.id} xs={12} md={6} className="mb-3">
                       <Card className='custom-event-card'>
                         <Card.Img 
                           variant="top" 
@@ -66,10 +66,10 @@ function Events() {
                           alt={t(event.titleKey)} 
                         />
                         <Card.Body className='text-center'>
-                          <Card.Title className='custom-event-card-title'>
+                          <Card.Title className='p__cormorant custom-event-card-title'>
                             {t(event.titleKey)}
                           </Card.Title>
-                          <Card.Text className='custom-event-card-text'>
+                          <Card.Text className='p__opensans custom-event-card-text'>
                             {t(event.textKey)}
                           </Card.Text>
                           {/*Know more button*/}

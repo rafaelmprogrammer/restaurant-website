@@ -130,7 +130,7 @@ const MenuAndTakeaway = () => {
            <Modal.Body className="d-flex justify-content-center">
             <img src={selectedImage} alt="Dish Image-Imagem do Prato" className="img-fluid img-modal" />
             </Modal.Body>
-        </Modal>
+      </Modal>
     </div>
   );
 };

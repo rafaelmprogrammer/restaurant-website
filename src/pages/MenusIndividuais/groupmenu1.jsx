@@ -60,7 +60,7 @@ function GroupMenuUm() {
         </div>
 
         {/*Image*/}
-        <div className="app__grupMenu_knife flex__center">
+        <div className="app__groupMenu_knife flex__center">
           <img src={images.knife} alt="about_knife" />
         </div>
 
