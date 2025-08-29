@@ -7,8 +7,10 @@ import gallery03 from '../assets/gallery03.png';
 import gallery04 from '../assets/gallery04.png';
 import knife from '../assets/knife.png';
 import logo from '../assets/logo.png';
-import menu from '../assets/menu.png';
+import groupMenu from '../assets/menu.png';
 import spoon from '../assets/spoon.svg';
+import specialitiesPT from '../assets/specialitiesPT.png';
+import specialitiesEN from '../assets/specialitiesEN.png'
 
 
 export default {
@@ -19,6 +21,8 @@ export default {
   gallery04,
   knife,
   logo,
-  menu,
+  groupMenu,
   spoon,
+  specialitiesPT,
+  specialitiesEN
 };

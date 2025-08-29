@@ -25,10 +25,10 @@
 
 /*Image*/
 .app__specialMenu-menu_img{
-  height: 100%;
-  min-width: 700px;
+  height: auto;
+  width: 700px;
   object-fit: cover;
-  margin: 100px 0;
+  margin: 40px 0;
 }
 
 
@@ -37,8 +37,8 @@
 
 @media screen and (min-width: 2001px) {
   .app__specialMenu-menu_img{
-    height: 100%;
-    min-width: 1200px;
+    height: auto;
+    width: 800px;
     object-fit: cover;
     margin: 200px 0;
   }
@@ -47,8 +47,8 @@
 
 @media screen and (max-width: 1150px) and (min-width: 901px){
   .app__specialMenu-menu_img{
-    height: 100%;
-    min-width: 300px;
+    height: auto;
+    width: 300px;
     object-fit: cover;
     margin: 50px 0;
   }
@@ -56,8 +56,8 @@
 
 @media screen and (max-width: 900px){
   .app__specialMenu-menu_img{
-    height: 100%;
-    min-width: 300px;
+    height: auto;
+    width: 200px;
     object-fit: cover;
     margin: 50px 0;
   }

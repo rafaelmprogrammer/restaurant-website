@@ -57,6 +57,7 @@ const resources = {
       textCookies: "This website uses cookies to ensure the best browsing experience. By continuing to browse, you agree to our",
       aceptCookies: "Accept",
       rejectCookies: "Reject",
+      imageSpecialities: "specialitiesEN",
       descriptionWarning: [
         "This website is provided for informational purposes only. The information and content provided herein does not constitute professional advice of any kind.",
         "• Intellectual Property: All content on this website, including text, images, graphics, logos, icons and code, is the exclusive property of Casulo Lounge or its content providers, and is protected by copyright and other intellectual property laws.",
@@ -434,6 +435,7 @@ const resources = {
       textCookies: "Este site utiliza cookies para garantir a melhor experiência de navegação. Ao continuar a navegar, você concorda com a nossa",
       aceptCookies: "Aceitar",
       rejectCookies: "Rejeitar",
+      imageSpecialities: "specialitiesPT",
       descriptionWarning: [
         "Este website é fornecido apenas para fins informativos. As informações e os conteúdos aqui disponibilizados não constituem aconselhamento profissional de qualquer tipo.",
         "• Propriedade Intelectual: Todo o conteúdo presente neste website, incluindo textos, imagens, gráficos, logotipos, ícones e código, é propriedade exclusiva do Casulo Lounge ou dos seus fornecedores de conteúdo, e está protegido por leis de direitos de autor e outras leis de propriedade intelectual.",

@@ -6,6 +6,11 @@ import images from '../../constants/images.js';
 
 function Specialities() {
   const { t } = useTranslation();
+  // Get 'specialitiesPT' or 'specialitiesEN'
+  const imageKey = t('imageSpecialities'); 
+  // Use the key to access the image in the “images” object
+  const imageSource = images[imageKey]; 
+
   return (    
     <div className="app__specialMenu section__padding app__bg">
       <div className="app__wrapper_info">
@@ -13,7 +18,7 @@ function Specialities() {
       </div>
       {/*Image*/}
       <div className="app__specialMenu-menu justify-content-center align-items-center">
-        <img className="app__specialMenu-menu_img" src={images.menu} alt="Special Menu" />
+        <img className="app__specialMenu-menu_img" src={imageSource} alt="Special Menu" />
       </div>
     </div>      
 );

@@ -17,7 +17,7 @@ function GroupMenu() {
     {/*Image*/}
     <div className="app__menuGroup-content">
       <div className="app__menuGroup-menu">
-        <img className="app__groupMenu-menu_img" src={images.menu} alt="Menu" />
+        <img className="app__groupMenu-menu_img" src={images.groupMenu} alt="Menu" />
       </div>
 
       {/* Text and Button*/}
