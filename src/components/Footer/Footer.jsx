@@ -2,7 +2,7 @@ import React from 'react';
 import { FiFacebook, FiTwitter, FiInstagram } from 'react-icons/fi';
 import { useTranslation } from 'react-i18next';
 //Importing the Link's component for navegation (using this component for efficient client-side navigation)
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { images } from '../../constants';
 
 // Importing the CSS file for Footer styles
@@ -17,24 +17,26 @@ import './Footer.css';
 const Footer = () => {
   const {t} = useTranslation();
 
+  const location = useLocation(); 
+
   return (
   <footer  className="app__footer">
     <div className="app__footer-top">
       {/*Left section with navegation of the footer*/}
       <div className="app__footer-left">
           <nav className="app__footer-nav">
-              <Link to="/menu-and-takeaway" className="p__opensans navbar-link">{t('menu')}</Link>
+              <Link to="/menu-and-takeaway" className={`p__opensans navbar-link${location.pathname === '/menu-and-takeaway' ? ' active' : ''}`}>{t('menu')}</Link>
 
               <div className="footer-dropup">
-                <Link to="/group-menu" className='p__opensans footer-dropup-btn navbar-link'>{t('groupMenu')}</Link>
+                <Link to="/group-menu" className={`p__opensans navbar-link${location.pathname === '/group-menu' ? ' active' : ''}`}>{t('groupMenu')}</Link>
                 <div className="footer-dropup-content">
-                  <Link to="/group-menu-one" className='p__opensans navbar-link'>{t('groupMenu1')}</Link>
-                  <Link to="/group-menu-two" className='p__opensans navbar-link'>{t('groupMenu2')}</Link>
+                  <Link to="/group-menu-one" className={`p__opensans navbar-link${location.pathname === '/group-menu-one' ? ' active' : ''}`}>{t('groupMenu1')}</Link>
+                  <Link to="/group-menu-two" className={`p__opensans navbar-link${location.pathname === '/group-menu-two' ? ' active' : ''}`}>{t('groupMenu2')}</Link>
                 </div>
               </div>
-              <Link to="/specialities" className="p__opensans navbar-link">{t('specialities')}</Link>
-              <Link to="/events" className="p__opensans navbar-link">{t('events')}</Link>
-              <Link to="/reservations" className='p__opensans navbar-link'>{t('reservations')}</Link>
+              <Link to="/specialities" className={`p__opensans navbar-link${location.pathname === '/specialities' ? ' active' : ''}`}>{t('specialities')}</Link>
+              <Link to="/events" className={`p__opensans navbar-link${location.pathname === '/events' ? ' active' : ''}`}>{t('events')}</Link>
+              <Link to="/reservations" className={`p__opensans navbar-link${location.pathname === '/reservations' ? ' active' : ''}`}>{t('reservations')}</Link>
           </nav>
       </div>
 

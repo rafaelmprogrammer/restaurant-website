@@ -8,7 +8,7 @@ export const pratos = [
     id: 1,
     nome: "Bife à Portuguesa",
     descricao: "Bife de vaca grelhado, com ovo e batatas fritas.",
-    imagem: images.gallery01,
+    imagem: images.gallery03,
     categorias: ["carne", "takeaway"],
     nomeKey: "bifePortuguesaNome",
     descricaoKey: "bifePortuguesaDescricao"
@@ -26,7 +26,7 @@ export const pratos = [
     id: 3,
     nome: "Sopa de Legumes",
     descricao: "Sopa do dia com legumes frescos da estação.",
-    imagem: images.gallery03,
+    imagem: images.gallery01,
     categorias: ["vegetariano", "entradas"],
     nomeKey: "sopaLegumesNome",
     descricaoKey: "sopaLegumesDescricao"
@@ -45,7 +45,7 @@ export const pratos = [
     id: 5,
     nome: "Bitoque",
     descricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-    imagem: images.gallery03,
+    imagem: images.gallery05,
     categorias: ["carne", "takeaway"],
     nomeKey: "bitoqueNome",
     descricaoKey: "bitoqueDescricao"
@@ -55,7 +55,7 @@ export const pratos = [
     id: 6,
     nome: "Bifana",
     descricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-    imagem: images.gallery01,
+    imagem: images.gallery06,
     categorias: ["carne", "takeaway"],
     nomeKey: "bifanaNome",
     descricaoKey: "bifanaDescricao"

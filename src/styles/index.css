@@ -61,3 +61,8 @@ a {
             transform: translateY(0);
   }
 }
+
+
+.active{
+  color: var(--color-golden);
+}

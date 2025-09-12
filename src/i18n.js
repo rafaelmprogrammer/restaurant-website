@@ -228,7 +228,7 @@ const resources = {
       make_reservation_button: "Make Reservation",
       required_message: "Please fill in all required fields.",
       daily_limit_reached: "Sorry, the daily reservation limit for this day has been reached.",
-      reservation_success: "Your reservation was sent successfully! A confirmation email has been sent.",
+      reservation_success: "Your reservation was sent successfully!",
       reservation_error: "An error occurred while sending your reservation. Please try again.",
       network_error: "Could not send the reservation. Check your internet connection.",
       find_us: "Find Us",
@@ -236,6 +236,7 @@ const resources = {
       opening_hours: "Opening Hours",
       weekday_hours: "Mon - Fri: 10:00 Am - 02:00 Am",
       weekend_hours: "Sat - Sun: 10:00 Am - 03:00 Am",
+      invalid_phone_message: "Phone number must have 9 numbers",
       
       //Privacy Policy
       privacy_policy: {
@@ -606,7 +607,7 @@ const resources = {
       make_reservation_button: "Fazer Reserva",
       required_message: "Por favor, preencha todos os campos obrigatórios.",
       daily_limit_reached: "Desculpe, o limite diário de reservas para este dia foi atingido.",
-      reservation_success: "A sua reserva foi enviada com sucesso! Um email de confirmação foi enviado.",
+      reservation_success: "A sua reserva foi enviada com sucesso!",
       reservation_error: "Ocorreu um erro ao enviar a sua reserva. Por favor, tente novamente.",
       network_error: "Não foi possível enviar a reserva. Verifique a sua ligação à internet.",
       find_us: "Onde Estamos",
@@ -614,6 +615,8 @@ const resources = {
       opening_hours: "Horário de Funcionamento",
       weekday_hours: "Seg - Sex: 10:00 - 02:00",
       weekend_hours: "Sáb - Dom: 10:00 - 03:00",
+      invalid_phone_message: "O número de telefone deve ter 9 números",
+
 
       //Privacy Policy
       privacy_policy: {

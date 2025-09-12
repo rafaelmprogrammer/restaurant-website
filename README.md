@@ -1,70 +1,110 @@
-# Getting Started with Create React App
+# Casulo Lounge - Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Este é o website oficial do restaurante Casulo Lounge, desenvolvido em React. Permite aos utilizadores consultar menus, especialidades, eventos, efetuar reservas online e muito mais.
 
-## Available Scripts
+## Índice
 
-In the project directory, you can run:
+- [Sobre](#sobre)
+- [Funcionalidades](#funcionalidades)
+- [Tecnologias Utilizadas](#tecnologias-utilizadas)
+- [Setup e Configuração](#setup-e-configuração)
+  - [Requisitos do Ambiente](#requisitos-do-ambiente)
+  - [Como Executar o Projeto](#como-executar-o-projeto)
+  - [Variáveis de Ambiente](#variáveis-de-ambiente)
+- [Estrutura de Pastas](#estrutura-de-pastas)
+- [Internacionalização](#internacionalização)
+- [Licença](#licença)
+- [Contacto](#contacto)
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Sobre
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Este projeto visa proporcionar uma experiência digital moderna para os clientes do Casulo Lounge, permitindo reservas online, consulta de menus e informações sobre eventos.
 
-### `npm test`
+## Funcionalidades
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Consulta de menus e especialidades
+- Reservas online com validação e limite diário
+- Visualização de localização no Google Maps
+- Suporte a múltiplos idiomas (Português e Inglês)
+- Consentimento de cookies
+- Responsivo para dispositivos móveis
 
-### `npm run build`
+## Tecnologias Utilizadas
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- [React](https://react.dev/)
+- [React Router](https://reactrouter.com/)
+- [react-i18next](https://react.i18next.com/) (internacionalização)
+- [React Bootstrap](https://react-bootstrap.github.io/)
+- [Google Maps JavaScript API](https://developers.google.com/maps/documentation/javascript)
+- [Formspree](https://formspree.io/) (envio de formulários)
+- CSS personalizado
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Setup e Configuração
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Requisitos do Ambiente
 
-### `npm run eject`
+- Node.js (v16 ou superior)
+- npm (Node Package Manager)
+- Editor de código (ex: VS Code)
+- Git (opcional)
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Como Executar o Projeto
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+1. **Clonar o repositório**
+   ```bash
+   git clone https://github.com/teu-utilizador/casulo-lounge.git
+   cd casulo-lounge
+   ```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+2. **Instalar as dependências**
+   ```bash
+   npm install
+   ```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+3. **Configurar variáveis de ambiente**
+   - Cria um ficheiro `.env` na raiz do projeto com a tua chave da API do Google Maps:
+     ```
+     REACT_APP_GOOGLE_MAPS_API_KEY=a_tua_chave_google_maps
+     ```
 
-## Learn More
+4. **Iniciar o servidor de desenvolvimento**
+   ```bash
+   npm start
+   ```
+   O site ficará disponível em [http://localhost:3000](http://localhost:3000).
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Variáveis de Ambiente
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- `REACT_APP_GOOGLE_MAPS_API_KEY`: Chave da API do Google Maps.
 
-### Code Splitting
+> **Nota:** Nunca partilhes o ficheiro `.env` publicamente.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Estrutura de Pastas
 
-### Analyzing the Bundle Size
+```
+src/
+  components/      # Componentes reutilizáveis (Navbar, Footer, etc.)
+  pages/           # Páginas principais (reservas, eventos, etc.)
+  i18n.js          # Configuração de internacionalização
+  App.js           # Componente principal
+  index.js         # Ponto de entrada da aplicação
+public/
+  index.html
+.env               # Variáveis de ambiente (não incluído no repositório)
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## Internacionalização
 
-### Making a Progressive Web App
+O site suporta Português e Inglês. O utilizador pode alternar entre idiomas na barra de navegação. As traduções são geridas com `react-i18next`.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## Licença
 
-### Advanced Configuration
+Este projeto é apenas para fins educativos e não deve ser utilizado para fins comerciais sem autorização.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## Contacto
 
-### Deployment
+Para dúvidas ou sugestões, contacta: [rafaelmatos.programmer@gmail.com](mailto:rafaelmatos.programmer@gmail.com)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---

@@ -10,9 +10,30 @@ import './reservations.css';
 function Reservations() {
   const { t } = useTranslation();
 
+  const availableTimes = ['12:00', '13:00', '14:00', '18:00', '19:00', '20:00', '21:00', '22:00'];
   const [numberOfGuests, setNumberOfGuests] = useState(2);
   const [selectedDate, setSelectedDate] = useState(new Date());
-  const [selectedTime, setSelectedTime] = useState('19:00');
+  // Sets the initial time state to the next available time
+  const [selectedTime, setSelectedTime] = useState(() => {
+    const now = new Date();
+    const isToday = now.toDateString() === new Date().toDateString();
+    
+    // If not today, the default value is the first available hour
+    if (!isToday) {
+      return availableTimes[0];
+    }
+    
+    // Find the next available time slot for today
+    const nextAvailableTime = availableTimes.find(time => {
+      const [hours, minutes] = time.split(':').map(Number);
+      const timeSlot = new Date();
+      timeSlot.setHours(hours, minutes, 0, 0);
+      return timeSlot > now;
+    });
+
+    // Returns the next available time or the first one, if all have already passed
+    return nextAvailableTime || availableTimes[0];
+  });
   const [showGuestsModal, setShowGuestsModal] = useState(false);
   const [showDateModal, setShowDateModal] = useState(false);
   const [showTimeModal, setShowTimeModal] = useState(false);
@@ -40,8 +61,7 @@ function Reservations() {
   useEffect(() => {
     const loadGoogleMapsScript = () => {
       const script = document.createElement('script');
-      //NOTE: The API KEY must be loaded from a secure environment variable
-      const apiKey = 'REMOVED_API_KEY';
+      const apiKey =process.env.REACT_APP_GOOGLE_MAPS_API_KEY;
       script.src = `https://maps.googleapis.com/maps/api/js?key=${apiKey}&callback=initMap`;
       script.async = true;
       script.defer = true;
@@ -97,73 +117,87 @@ function Reservations() {
   };
 
   const handleGuestsChange = (increment) => {
-    setNumberOfGuests(prev => Math.max(1, prev + increment));
+    setNumberOfGuests(prev => {
+      const newCount = prev + increment; 
+      return Math.max(1, Math.min(30, newCount));
+      });
   };
 
   const handleSubmit = async (e) => {
-    e.preventDefault();
+  e.preventDefault();
 
-    if (showGuestsModal || showDateModal || showTimeModal) {
+  if (showGuestsModal || showDateModal || showTimeModal) {
+    return;
+  }
+
+  if (!formData.firstName || !formData.lastName || !formData.email || !formData.phone) {
+    showFeedbackMessage(t('required_message'), true);
+    return;
+  }
+
+  //The phone number must have 9 numbers
+  const phoneDigits = formData.phone.replace(/\D/g, ''); 
+    if (phoneDigits.length !== 9) {
+      showFeedbackMessage(t('invalid_phone_message'), true);
       return;
-    }
+  }
+  
+  // Daily booking limit
+  const selectedDateString = selectedDate.toLocaleDateString('pt-PT');
+  const storedReservations = JSON.parse(localStorage.getItem('dailyReservations')) || {};
+  const dailyReservationsForSelectedDate = storedReservations[selectedDateString] || 0;
 
-    if (!formData.firstName || !formData.lastName || !formData.email || !formData.phone) {
-      showFeedbackMessage(t('required_message'), true);
-      return;
-    }
-    
-    //Daily booking limit
-    const today = new Date().toLocaleDateString('pt-PT');
-    if (dailyReservations >= 10) {
-      showFeedbackMessage(t('daily_limit_reached'), true);
-      return;
-    }
+  if (dailyReservationsForSelectedDate >= 10) {
+    showFeedbackMessage(t('daily_limit_reached'), true);
+    return;
+  }
 
-    const allData = {
-      ...formData,
-      numberOfGuests: numberOfGuests,
-      reservationDate: selectedDate.toLocaleDateString('pt-PT'),
-      reservationTime: selectedTime,
-    };
-
-    const formspreeUrl = 'https://formspree.io/f/meqpgddw';
-    
-    try {
-      //Sends the form data to Formspree
-      const response = await fetch(formspreeUrl, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(allData),
-      });
-
-      if (response.ok) {
-        showFeedbackMessage(t('reservation_success'), false);
-        
-        const storedReservations = JSON.parse(localStorage.getItem('dailyReservations')) || {};
-        storedReservations[today] = (storedReservations[today] || 0) + 1;
-        localStorage.setItem('dailyReservations', JSON.stringify(storedReservations));
-        setDailyReservations(prev => prev + 1);
-
-        setFormData({
-          prefix: '',
-          firstName: '',
-          lastName: '',
-          email: '',
-          phone: '',
-        });
-        setNumberOfGuests(2);
-        setSelectedDate(new Date());
-        setSelectedTime('19:00');
-      } else {
-        showFeedbackMessage(t('reservation_error'), true);
-      }
-    } catch (error) {
-      console.error('Submission error:', error);
-      showFeedbackMessage(t('network_error'), true);
-    }
+  const allData = {
+    ...formData,
+    numberOfGuests: numberOfGuests,
+    reservationDate: selectedDateString,
+    reservationTime: selectedTime,
   };
+
+  const formspreeUrl = 'https://formspree.io/f/mldlknov';
+  
+  try {
+    // Sends the form data to Formspree
+    const response = await fetch(formspreeUrl, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify(allData),
+    });
+
+    if (response.ok) {
+      showFeedbackMessage(t('reservation_success'), false);
+      
+      storedReservations[selectedDateString] = (storedReservations[selectedDateString] || 0) + 1;
+      localStorage.setItem('dailyReservations', JSON.stringify(storedReservations));
+      
+      // Since the state tracks the current day, it's safer to not update it here
+      // setDailyReservations(prev => prev + 1);
+      
+      setFormData({
+        prefix: '',
+        firstName: '',
+        lastName: '',
+        email: '',
+        phone: '',
+      });
+      setNumberOfGuests(2);
+      setSelectedDate(new Date());
+      setSelectedTime('12:00');
+    } else {
+      showFeedbackMessage(t('reservation_error'), true);
+    }
+  } catch (error) {
+    console.error('Submission error:', error);
+    showFeedbackMessage(t('network_error'), true);
+  }
+};
 
   return (
     //Main container
@@ -226,11 +260,28 @@ function Reservations() {
                 <button className="modal-close-button" onClick={() => setShowTimeModal(false)}>X</button>
                 <div className="time-picker-container">
                   <select value={selectedTime} onChange={handleTimeChange}>
-                    <option value="19:00">19:00</option>
-                    <option value="19:30">19:30</option>
-                    <option value="20:00">20:00</option>
-                    <option value="20:30">20:30</option>
-                    <option value="21:00">21:00</option>
+                    {['12:00', '13:00', '14:00', '18:00', '19:00', '20:00', '21:00', '22:00'].map(time => {
+                      const now = new Date();
+                      const [hours, minutes] = time.split(':').map(Number);
+                      
+                      // Create a Date object for the selected date and the current time option
+                      const timeToCompare = new Date(
+                        selectedDate.getFullYear(),
+                        selectedDate.getMonth(),
+                        selectedDate.getDate(),
+                        hours,
+                        minutes
+                      );
+                      
+                      const isToday = selectedDate.toDateString() === now.toDateString();
+                      const isDisabled = isToday && (timeToCompare < now);
+
+                      return (
+                        <option key={time} value={time} disabled={isDisabled}>
+                          {time}
+                        </option>
+                      );
+                    })}
                   </select>
                 </div>
               </div>

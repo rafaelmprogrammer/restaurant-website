@@ -4,8 +4,9 @@ import { useTranslation } from 'react-i18next';
 import { GiHamburgerMenu } from 'react-icons/gi';
 import { MdOutlineRestaurantMenu } from 'react-icons/md';
 import { IoIosArrowDown } from 'react-icons/io';
+
 //Importing the Link's component for navegation (using this component for efficient client-side navigation)
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import images from '../../constants/images';
 
 // Importing the CSS file for Navbar styles
@@ -40,20 +41,32 @@ const Navbar = () => {
         if (match) i18n.changeLanguage(match[1]);
     }, [i18n]);
 
+    const location = useLocation(); 
+
     // Render the Navbar component
     return (
         <nav className="app__navbar">
             {/* Left section of the navbar with links to menu and specialities */}
             <div className="app__navbar-section left">
-                <Link to="/menu-and-takeaway" className="p__opensans navbar-link">{t('menu')}</Link>
+                <Link
+                    to="/menu-and-takeaway"
+                    className={`p__opensans navbar-link${location.pathname === '/menu-and-takeaway' ? ' active' : ''}`}
+                >
+                    {t('menu')}
+                </Link>
                 <div className="navbar-dropdown">
-                    <Link to="/group-menu" className='p__opensans navbar-link'>{t('groupMenu')}</Link>
+                    <Link
+                        to="/group-menu"
+                        className={`p__opensans navbar-link${location.pathname === '/group-menu' ? ' active' : ''}`}
+                    >
+                        {t('groupMenu')}
+                    </Link>
                     <div className="navbar-dropdown-content">
-                        <Link to="/group-menu-one" className='p__opensans navbar-link'>{t('groupMenu1')}</Link>
-                        <Link to="/group-menu-two"className='p__opensans navbar-link'>{t('groupMenu2')}</Link>
+                        <Link to="/group-menu-one" className={`p__opensans navbar-link${location.pathname === '/group-menu-one' ? ' active' : ''}`}>{t('groupMenu1')}</Link>
+                        <Link to="/group-menu-two"className={`p__opensans navbar-link${location.pathname === '/group-menu-two' ? ' active' : ''}`}>{t('groupMenu2')}</Link>
                     </div>
                 </div>
-                <Link to="/specialities" className="p__opensans navbar-link">{t('specialities')}</Link>
+                <Link to="/specialities" className={`p__opensans navbar-link${location.pathname === '/specialities' ? ' active' : ''}`}>{t('specialities')}</Link> 
             </div>
             {/* Center section of the navbar with the logo */}
             <div className="app__navbar-logo-center">
@@ -65,8 +78,8 @@ const Navbar = () => {
             </div>
             {/* Right section of the navbar with links to events, reservations, and language selection */}
             <div className="app__navbar-section right">
-                <Link to="/events" className='p__opensans navbar-link'>{t('events')}</Link>
-                <Link to="/reservations" className='p__opensans navbar-link'>{t('reservations')}</Link>
+                <Link to="/events" className={`p__opensans navbar-link${location.pathname === '/events' ? ' active' : ''}`}>{t('events')}</Link>
+                <Link to="/reservations" className={`p__opensans navbar-link${location.pathname === '/reservations' ? ' active' : ''}`}>{t('reservations')}</Link>
                 <div className='navbar-languages'>
                     <button type="button" className='p__opensans navbar-link' onClick={() => changeLanguage('en')}>EN</button>
                     <button type="button" className='p__opensans navbar-link' onClick={() => changeLanguage('pt')}>PT</button>
