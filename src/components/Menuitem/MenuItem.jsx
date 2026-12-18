@@ -21,12 +21,13 @@ const MenuItem = ({ title, price, tags }) => (
           {title}
         </p>
       </div>
-      {/* Render a horizontal line (dash) for separation */}
-      <div className="app__menuitem-dash" />
-      {/* Render the price of the menu item */}
-      <div className="app__menuitem-price">
-        <p className="p__cormorant">{price}</p>
-      </div>
+      {/* Dash and price only when the item has its own price (group menus are priced per person) */}
+      {price && <div className="app__menuitem-dash" />}
+      {price && (
+        <div className="app__menuitem-price">
+          <p className="p__cormorant">{price}</p>
+        </div>
+      )}
     </div>
     {/* Render the tags or description of the menu item */}
     <div className="app__menuitem-sub">

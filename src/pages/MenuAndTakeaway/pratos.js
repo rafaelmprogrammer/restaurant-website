@@ -34,7 +34,7 @@ export const pratos = [
    {
     id: 4,
     nome: "Kebab no prato",
-    descricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    descricao: "Kebab de frango grelhado com batata frita, salada e molho de alho.",
     imagem: images.gallery04,
     categorias: ["carne", "takeaway"],
     nomeKey: "kebabPratoNome",
@@ -44,7 +44,7 @@ export const pratos = [
   {
     id: 5,
     nome: "Bitoque",
-    descricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    descricao: "Bife fino de vaca com ovo estrelado, arroz e batata frita.",
     imagem: images.gallery05,
     categorias: ["carne", "takeaway"],
     nomeKey: "bitoqueNome",
@@ -54,7 +54,7 @@ export const pratos = [
   {
     id: 6,
     nome: "Bifana",
-    descricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    descricao: "Carne de porco marinada em pão fresco, com mostarda à parte.",
     imagem: images.gallery06,
     categorias: ["carne", "takeaway"],
     nomeKey: "bifanaNome",

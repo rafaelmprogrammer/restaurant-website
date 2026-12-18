@@ -21,7 +21,7 @@ const resources = {
       cookiesPolicy: "Cookies Policy",
       chaseTheNewFlavour: "Chase the new flavour",
       homePageTitle: "The Key to Fine Dining",
-      homePageDescription: "Come and discover our services and specialities. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
+      homePageDescription: "Seasonal Portuguese cooking with a modern touch, in a relaxed lounge in the heart of the city. Come for lunch, stay for a drink, or book a table for a special night.",
       exploreMenu: "Explore Menu",
       menuTakeawayTitle: "Menu & Takeaway",
       todos: "All",
@@ -37,20 +37,20 @@ const resources = {
       sopaLegumesNome: "Sopa de Legumes",
       sopaLegumesDescricao: "Today's soup with fresh seasonal vegetables.",
       kebabPratoNome: "Kebab on Plate",
-      kebabPratoDescricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      kebabPratoDescricao: "Grilled chicken kebab with fries, salad and garlic sauce.",
       bitoqueNome: "Bitoque",
-      bitoqueDescricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      bitoqueDescricao: "Thin beef steak with a fried egg, rice and fries.",
       bifanaNome: "Bifana",
-      bifanaDescricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      specialitiesTitle: "Menu that fits palatte",
+      bifanaDescricao: "Marinated pork in a fresh bread roll, with mustard on the side.",
+      specialitiesTitle: "A menu for every palate",
       specialitiesSubTitle: "House's Special",
       groupMenuTitle: "Group Menu",
-      groupMenuDescription: "Discover our group menu, perfect for events and celebrations. A selection of delicious dishes that cater to all tastes. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
+      groupMenuDescription: "Planning a birthday, a team lunch or a family gathering? Our group menus include a starter, a main course of your choice, drinks and coffee, for groups of 8 or more. Book at least 48 hours in advance.",
       reservationButton: "Reservation",
-      groupMenu1Title: "Group Menu 1",
-      groupMenu2Title: "Group Menu 2",
-      segundoPrato: "2nd Dish",
-      primeiroPrato: "1st Dish",
+      groupMenu1Title: "Tradition Menu · €25 per person",
+      groupMenu2Title: "Celebration Menu · €35 per person",
+      segundoPrato: "Meat",
+      primeiroPrato: "Fish & Vegetarian",
       bebidas: "Drinks",
       eventNotFound: "Event not found",
       eventNotFoundMessage: "The event you are looking for does not exist.",
@@ -68,149 +68,71 @@ const resources = {
       ],
       //Menu Item
       menu_items: {
-        entradas: {
-          chapel_hill_shiraz: {
-            title: 'Chapel Hill Shiraz',
-            tags: 'AU | Bottle',
+        m1: {
+          entradas: {
+            pao: { title: "Homemade bread with herb butter", tags: "Slow-rise bread | garlic and parsley butter" },
+            azeitonas: { title: "Marinated olives", tags: "Galega olives | garlic | oregano" },
+            caldo_verde: { title: "Caldo verde soup", tags: "Kale | potato | chouriço slice" },
           },
-          catena_malbee: {
-            title: 'Catena Malbee',
-            tags: 'AU | Bottle',
+          primeiro_prato: {
+            bacalhau: { title: "Bacalhau à Brás", tags: "Shredded cod | straw potatoes | egg | olives" },
+            polvo: { title: "Lagareiro-style octopus", tags: "Roasted octopus | crushed potatoes | olive oil and garlic" },
+            risotto: { title: "Mushroom risotto", tags: "Wild mushrooms | parmesan | thyme (vegetarian)" },
           },
-          la_vieillw_rose: {
-            title: 'La Vieillw Rose',
-            tags: 'FR | 750 ml',
+          segundo_prato: {
+            bife: { title: "Portuguese-style steak", tags: "Beef | garlic and bay leaf sauce | egg | fries" },
+            bochechas: { title: "Black pork cheeks", tags: "Braised in red wine | mashed potatoes" },
+            frango: { title: "Chargrilled chicken", tags: "Mild piri-piri | mixed salad | fries" },
           },
-          rhino_pale_ale: {
-            title: 'Rhino Pale Ale',
-            tags: 'CA | 750 ml',
-          },
-          irish_guinness: {
-            title: 'Irish Guinness',
-            tags: 'IE | 750 ml',
-          },
-        },
-        segundo_prato: {
-          chapel_hill_shiraz: {
-            title: 'Chapel Hill Shiraz',
-            tags: 'AU | Bottle',
-          },
-          catena_malbee: {
-            title: 'Catena Malbee',
-            tags: 'AU | Bottle',
-          },
-          la_vieillw_rose: {
-            title: 'La Vieillw Rose',
-            tags: 'FR | 750 ml',
-          },
-          rhino_pale_ale: {
-            title: 'Rhino Pale Ale',
-            tags: 'CA | 750 ml',
-          },
-          irish_guinness: {
-            title: 'Irish Guinness',
-            tags: 'IE | 750 ml',
+          bebidas: {
+            tinto: { title: "Alentejo red wine", tags: "One bottle for 4 people" },
+            verde: { title: "Vinho verde", tags: "One bottle for 4 people" },
+            agua: { title: "Water and soft drinks", tags: "One drink per person" },
+            cafe: { title: "Coffee", tags: "Espresso or decaf" },
           },
         },
-        primeiro_prato: {
-          aperol_sprtiz: {
-            title: 'Aperol Sprtiz',
-            tags: 'Aperol | Villa Marchesi prosecco | soda | 30 ml',
+        m2: {
+          entradas: {
+            queijo: { title: "Azeitão cheese", tags: "Pumpkin jam | toasts" },
+            enchidos: { title: "Cured ham and sausage board", tags: "Cured ham | paio | black pork chouriço" },
+            salada_polvo: { title: "Octopus salad", tags: "Octopus | red onion | peppers | coriander" },
           },
-          dark_n_stormy: {
-            title: "Dark 'N' Stormy",
-            tags: 'Dark rum | Ginger beer | Slice of lime',
+          primeiro_prato: {
+            salmao: { title: "Grilled salmon fillet", tags: "Saffron rice | sautéed vegetables" },
+            arroz_marisco: { title: "Seafood rice", tags: "Prawns | clams | mussels | coriander" },
+            lasanha: { title: "Vegetable lasagne", tags: "Aubergine | courgette | tomato sauce (vegetarian)" },
           },
-          daiquiri: {
-            title: 'Daiquiri',
-            tags: 'Rum | Citrus juice | Sugar',
+          segundo_prato: {
+            naco: { title: "Beef steak on the stone", tags: "Pepper sauce | grilled vegetables" },
+            cabrito: { title: "Oven-roasted kid goat", tags: "Roast potatoes | sautéed turnip greens" },
+            secretos: { title: "Black pork secretos", tags: "Asparagus migas | orange" },
           },
-          old_fashioned: {
-            title: 'Old Fashioned',
-            tags: 'Bourbon | Brown sugar | Angostura Bitters',
-          },
-          negroni: {
-            title: 'Negroni',
-            tags: 'Gin | Sweet Vermouth | Campari | Orange garnish',
-          },
-        },
-        bebidas: {
-          aperol_sprtiz: {
-            title: 'Aperol Sprtiz',
-            tags: 'Aperol | Villa Marchesi prosecco | soda | 30 ml',
-          },
-          dark_n_stormy: {
-            title: "Dark 'N' Stormy",
-            tags: 'Dark rum | Ginger beer | Slice of lime',
-          },
-          daiquiri: {
-            title: 'Daiquiri',
-            tags: 'Rum | Citrus juice | Sugar',
-          },
-          old_fashioned: {
-            title: 'Old Fashioned',
-            tags: 'Bourbon | Brown sugar | Angostura Bitters',
-          },
-          negroni: {
-            title: 'Negroni',
-            tags: 'Gin | Sweet Vermouth | Campari | Orange garnish',
+          bebidas: {
+            espumante: { title: "Bairrada sparkling wine", tags: "Welcome toast" },
+            douro: { title: "Douro red wine", tags: "One bottle for 4 people" },
+            sumos: { title: "Fresh juices and water", tags: "One drink per person" },
+            cafe_digestivo: { title: "Coffee and digestif", tags: "Espresso | liqueur or brandy" },
           },
         },
       },
       //Events
       events_section: {
         list: {
-          "1": {
-            title: 'Event 1',
-            text: 'A short description of Event 1. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "2": {
-            title: 'Event 2',
-            text: 'A short description of Event 2. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "3": {
-            title: 'Event 3',
-            text: 'A short description of Event 3. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "4": {
-            title: 'Event 4',
-            text: 'A short description of Event 4. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "5": {
-            title: 'Event 5',
-            text: 'A short description of Event 5. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "6": {
-            title: 'Event 6',
-            text: 'A short description of Event 6. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "7": {
-            title: 'Event 7',
-            text: 'A short description of Event 7. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "8": {
-            title: 'Event 8',
-            text: 'A short description of Event 8. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "9": {
-            title: 'Event 9',
-            text: 'A short description of Event 9. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "10": {
-            title: 'Event 10',
-            text: 'A short description of Event 10. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "11": {
-            title: 'Event 11',
-            text: 'A short description of Event 11. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "12": {
-            title: 'Event 12',
-            text: 'A short description of Event 12. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
+          "1": { title: "Fado Night", text: "An intimate evening with local fado singers, Portuguese petiscos and wine by the glass. Limited seats." },
+          "2": { title: "Sunday Brunch", text: "Eggs, pancakes, fresh juices and bread straight from the oven, from 10am to 1pm." },
+          "3": { title: "Alentejo Wine Tasting", text: "Five wines from small producers, paired with cheeses and cured meats." },
+          "4": { title: "Christmas Dinner", text: "A special Christmas menu for groups and companies, with cod, turkey and traditional sweets." },
+          "5": { title: "New Year's Eve", text: "A five-course dinner, sparkling wine at midnight and live music until late." },
+          "6": { title: "Portuguese Cooking Workshop", text: "Learn to make bacalhau à Brás and pastéis de nata with our chef." },
+          "7": { title: "Jazz Night", text: "A live jazz trio on the first Friday of every month, with a cocktail menu." },
+          "8": { title: "Seafood Festival", text: "For one week: seafood rice, clams Bulhão Pato style and seafood platters to share." },
+          "9": { title: "Valentine's Day", text: "A tasting menu for two, with a special dessert and a glass of sparkling wine." },
+          "10": { title: "Popular Saints Festival", text: "Grilled sardines, caldo verde and basil pots on the terrace throughout June." },
+          "11": { title: "Company Lunch", text: "Group menus with a private room, a projector and an invoice in your company's name." },
+          "12": { title: "Birthday Parties", text: "Celebrate with us: a cake of your choice, table decoration and a menu adapted to your group." },
         }
       },
-      
+
       //Reservation
       guests_count: "{{count}} Guests",
       specific_table_warning: "If you want a specific table in one of our rooms/terraces, you should contact the restaurant.",
@@ -401,7 +323,7 @@ const resources = {
       cookiesPolicy: "Política de Cookies",
       chaseTheNewFlavour: "Siga o novo sabor",
       homePageTitle: "O sabor da elegância",
-      homePageDescription: "Vem conhecer os nossos serviços e especialidades. Lorem Ipsum é simplesmente texto fictício da indústria de impressão e composição tipográfica. Lorem Ipsum tem sido o texto padrão da indústria desde os anos 1500, quando um impressor desconhecido pegou uma bandeja de tipos e os embaralhou para fazer um livro de amostra de tipos.",
+      homePageDescription: "Cozinha portuguesa de época com um toque moderno, num lounge descontraído no centro da cidade. Venha almoçar, fique para um copo ou reserve mesa para uma noite especial.",
       exploreMenu: "Explorar Menu",
       menuTakeawayTitle: "Menu & Takeaway",
       todos: "Todos",
@@ -417,20 +339,20 @@ const resources = {
       sopaLegumesNome: "Sopa de Legumes",
       sopaLegumesDescricao: "Sopa do dia com legumes frescos da estação.",
       kebabPratoNome: "Kebab no prato",
-      kebabPratoDescricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      kebabPratoDescricao: "Kebab de frango grelhado com batata frita, salada e molho de alho.",
       bitoqueNome: "Bitoque",
-      bitoqueDescricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+      bitoqueDescricao: "Bife fino de vaca com ovo estrelado, arroz e batata frita.",
       bifanaNome: "Bifana",
-      bifanaDescricao: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-      specialitiesTitle: "Menu que se adapta ao seu paladar",
+      bifanaDescricao: "Carne de porco marinada em pão fresco, com mostarda à parte.",
+      specialitiesTitle: "Um menu para todos os paladares",
       specialitiesSubTitle: "Especialidades da Casa",
       groupMenuTitle: "Menu de Grupo",
-      groupMenuDescription: "Descubra o nosso menu de grupo, ideal para eventos e celebrações. Uma seleção de pratos deliciosos que agradam a todos os gostos. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.",
+      groupMenuDescription: "Vai organizar um aniversário, um almoço de equipa ou um encontro de família? Os nossos menus de grupo incluem entrada, prato principal à escolha, bebidas e café, para grupos a partir de 8 pessoas. Reserve com pelo menos 48 horas de antecedência.",
       reservationButton: "Reservar",
-      groupMenu1Title: "Menu de Grupo 1",
-      groupMenu2Title: "Menu de Grupo 2",
-      segundoPrato: "2º Prato",
-      primeiroPrato: "1º Prato",
+      groupMenu1Title: "Menu Tradição · 25 € por pessoa",
+      groupMenu2Title: "Menu Celebração · 35 € por pessoa",
+      segundoPrato: "Carne",
+      primeiroPrato: "Peixe e Vegetariano",
       bebidas: "Bebidas",
       eventNotFound: "Evento não encontrado",
       eventNotFoundMessage: "O evento que procura não existe.",
@@ -448,146 +370,68 @@ const resources = {
       ],
       //Menu Item
       menu_items: {
-        entradas: {
-          chapel_hill_shiraz: {
-            title: 'Chapel Hill Shiraz',
-            tags: 'AU | Garrafa',
+        m1: {
+          entradas: {
+            pao: { title: "Pão caseiro com manteiga de ervas", tags: "Pão de fermentação lenta | manteiga de alho e salsa" },
+            azeitonas: { title: "Azeitonas temperadas", tags: "Azeitonas galegas | alho | orégãos" },
+            caldo_verde: { title: "Caldo verde", tags: "Couve | batata | rodela de chouriço" },
           },
-          catena_malbee: {
-            title: 'Catena Malbee',
-            tags: 'AU | Garrafa',
+          primeiro_prato: {
+            bacalhau: { title: "Bacalhau à Brás", tags: "Bacalhau desfiado | batata palha | ovo | azeitonas" },
+            polvo: { title: "Polvo à lagareiro", tags: "Polvo assado | batata a murro | azeite e alho" },
+            risotto: { title: "Risotto de cogumelos", tags: "Cogumelos silvestres | parmesão | tomilho (vegetariano)" },
           },
-          la_vieillw_rose: {
-            title: 'La Vieillw Rose',
-            tags: 'FR | 750 ml',
+          segundo_prato: {
+            bife: { title: "Bife à portuguesa", tags: "Novilho | molho de alho e louro | ovo | batata frita" },
+            bochechas: { title: "Bochechas de porco preto", tags: "Estufadas em vinho tinto | puré de batata" },
+            frango: { title: "Frango no churrasco", tags: "Piri-piri suave | salada mista | batata frita" },
           },
-          rhino_pale_ale: {
-            title: 'Rhino Pale Ale',
-            tags: 'CA | 750 ml',
-          },
-          irish_guinness: {
-            title: 'Irish Guinness',
-            tags: 'IE | 750 ml',
-          },
-        },
-        segundo_prato: {
-          chapel_hill_shiraz: {
-            title: 'Chapel Hill Shiraz',
-            tags: 'AU | Garrafa',
-          },
-          catena_malbee: {
-            title: 'Catena Malbee',
-            tags: 'AU | Garrafa',
-          },
-          la_vieillw_rose: {
-            title: 'La Vieillw Rose',
-            tags: 'FR | 750 ml',
-          },
-          rhino_pale_ale: {
-            title: 'Rhino Pale Ale',
-            tags: 'CA | 750 ml',
-          },
-          irish_guinness: {
-            title: 'Irish Guinness',
-            tags: 'IE | 750 ml',
+          bebidas: {
+            tinto: { title: "Vinho tinto do Alentejo", tags: "Garrafa para 4 pessoas" },
+            verde: { title: "Vinho verde", tags: "Garrafa para 4 pessoas" },
+            agua: { title: "Água e refrigerantes", tags: "Uma bebida por pessoa" },
+            cafe: { title: "Café", tags: "Expresso ou descafeinado" },
           },
         },
-        primeiro_prato: {
-          aperol_sprtiz: {
-            title: 'Aperol Spritz',
-            tags: 'Aperol | Villa Marchesi prosecco | refrigerante | 30 ml',
+        m2: {
+          entradas: {
+            queijo: { title: "Queijo de Azeitão", tags: "Compota de abóbora | tostas" },
+            enchidos: { title: "Tábua de presunto e enchidos", tags: "Presunto | paio | chouriço de porco preto" },
+            salada_polvo: { title: "Salada de polvo", tags: "Polvo | cebola roxa | pimentos | coentros" },
           },
-          dark_n_stormy: {
-            title: "Dark 'N' Stormy",
-            tags: 'Rum escuro | Cerveja de gengibre | Rodela de limão',
+          primeiro_prato: {
+            salmao: { title: "Lombo de salmão grelhado", tags: "Arroz de açafrão | legumes salteados" },
+            arroz_marisco: { title: "Arroz de marisco", tags: "Camarão | amêijoa | mexilhão | coentros" },
+            lasanha: { title: "Lasanha de legumes", tags: "Beringela | curgete | molho de tomate (vegetariano)" },
           },
-          daiquiri: {
-            title: 'Daiquiri',
-            tags: 'Rum | Sumo de citrinos | Açúcar',
+          segundo_prato: {
+            naco: { title: "Naco de novilho", tags: "Na pedra | molho de pimenta | legumes grelhados" },
+            cabrito: { title: "Cabrito assado no forno", tags: "Batata assada | grelos salteados" },
+            secretos: { title: "Secretos de porco preto", tags: "Migas de espargos | laranja" },
           },
-          old_fashioned: {
-            title: 'Old Fashioned',
-            tags: 'Bourbon | Açúcar mascavo | Angostura Bitters',
-          },
-          negroni: {
-            title: 'Negroni',
-            tags: 'Gin | Vermute doce | Campari | Enfeite de laranja',
-          },
-        },
-        bebidas: {
-          aperol_sprtiz: {
-            title: 'Aperol Spritz',
-            tags: 'Aperol | Villa Marchesi prosecco | refrigerante | 30 ml',
-          },
-          dark_n_stormy: {
-            title: "Dark 'N' Stormy",
-            tags: 'Rum escuro | Cerveja de gengibre | Rodela de limão',
-          },
-          daiquiri: {
-            title: 'Daiquiri',
-            tags: 'Rum | Sumo de citrinos | Açúcar',
-          },
-          old_fashioned: {
-            title: 'Old Fashioned',
-            tags: 'Bourbon | Açúcar mascavo | Angostura Bitters',
-          },
-          negroni: {
-            title: 'Negroni',
-            tags: 'Gin | Vermute doce | Campari | Enfeite de laranja',
+          bebidas: {
+            espumante: { title: "Espumante da Bairrada", tags: "Brinde de boas-vindas" },
+            douro: { title: "Vinho tinto do Douro", tags: "Garrafa para 4 pessoas" },
+            sumos: { title: "Sumos naturais e água", tags: "Uma bebida por pessoa" },
+            cafe_digestivo: { title: "Café e digestivo", tags: "Expresso | licor ou aguardente" },
           },
         },
       },
       //Events
       events_section: {
         list: {
-          "1": {
-            title: 'Evento 1',
-            text: 'Uma breve descrição do Evento 1. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "2": {
-            title: 'Evento 2',
-            text: 'Uma breve descrição do Evento 2. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "3": {
-            title: 'Evento 3',
-            text: 'Uma breve descrição do Evento 3.Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "4": {
-            title: 'Evento 4',
-            text: 'Uma breve descrição do Evento 4. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "5": {
-            title: 'Evento 5',
-            text: 'Uma breve descrição do Evento 5. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "6": {
-            title: 'Evento 6',
-            text: 'Uma breve descrição do Evento 6. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "7": {
-            title: 'Evento 7',
-            text: 'Uma breve descrição do Evento 7. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "8": {
-            title: 'Evento 8',
-            text: 'Uma breve descrição do Evento 8. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "9": {
-            title: 'Evento 9',
-            text: 'Uma breve descrição do Evento 9. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "10": {
-            title: 'Evento 10',
-            text: 'Uma breve descrição do Evento 10. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "11": {
-            title: 'Evento 11',
-            text: 'Uma breve descrição do Evento 11. Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
-          "12": {
-            title: 'Evento 12',
-            text: 'Uma breve descrição do Evento 12.Lorem Ipsum is simply dummy text of the printing and typesetting industry.',
-          },
+          "1": { title: "Noite de Fado", text: "Uma noite intimista com fadistas da região, petiscos portugueses e vinho a copo. Lugares limitados." },
+          "2": { title: "Brunch de Domingo", text: "Ovos, panquecas, sumos naturais e pão acabado de sair do forno, das 10h às 13h." },
+          "3": { title: "Prova de Vinhos do Alentejo", text: "Cinco vinhos de pequenos produtores, harmonizados com queijos e enchidos." },
+          "4": { title: "Jantar de Natal", text: "Menu especial de Natal para grupos e empresas, com bacalhau, peru e doces tradicionais." },
+          "5": { title: "Passagem de Ano", text: "Jantar de cinco pratos, espumante à meia-noite e música ao vivo até de madrugada." },
+          "6": { title: "Workshop de Cozinha Portuguesa", text: "Aprenda a fazer bacalhau à Brás e pastéis de nata com o nosso chef." },
+          "7": { title: "Noite de Jazz", text: "Trio de jazz ao vivo todas as primeiras sextas-feiras do mês, com carta de cocktails." },
+          "8": { title: "Festival do Marisco", text: "Durante uma semana, arroz de marisco, amêijoas à Bulhão Pato e mariscada para partilhar." },
+          "9": { title: "Dia dos Namorados", text: "Menu de degustação para dois, com sobremesa especial e um copo de espumante." },
+          "10": { title: "Santos Populares", text: "Sardinhas assadas, caldo verde e manjericos na esplanada, durante o mês de junho." },
+          "11": { title: "Almoço de Empresa", text: "Menus de grupo com sala reservada, projetor e fatura com NIF da empresa." },
+          "12": { title: "Aniversários", text: "Festeje connosco: bolo à escolha, decoração da mesa e menu adaptado ao grupo." },
         }
       },
 

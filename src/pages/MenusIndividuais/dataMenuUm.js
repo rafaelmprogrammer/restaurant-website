@@ -1,97 +1,28 @@
-export const entradas = [
-  {
-    key: 'menu_items.entradas.chapel_hill_shiraz',
-    price: '$56',
-  },
-  {
-    key: 'menu_items.entradas.catena_malbee',
-    price: '$59',
-  },
-  {
-    key: 'menu_items.entradas.la_vieillw_rose',
-    price: '$44',
-  },
-  {
-    key: 'menu_items.entradas.rhino_pale_ale',
-    price: '$31',
-  },
-  {
-    key: 'menu_items.entradas.irish_guinness',
-    price: '$26',
-  },
-];
+// Group menu items: the texts live in i18n.js (menu_items.m1); prices are per person, in the title
 
-export const segundoPrato = [
-  {
-    key: 'menu_items.segundo_prato.chapel_hill_shiraz',
-    price: '$56',
-  },
-  {
-    key: 'menu_items.segundo_prato.catena_malbee',
-    price: '$59',
-  },
-  {
-    key: 'menu_items.segundo_prato.la_vieillw_rose',
-    price: '$44',
-  },
-  {
-    key: 'menu_items.segundo_prato.rhino_pale_ale',
-    price: '$31',
-  },
-  {
-    key: 'menu_items.segundo_prato.irish_guinness',
-    price: '$26',
-  },
+export const entradas = [
+  { key: 'menu_items.m1.entradas.pao', price: '' },
+  { key: 'menu_items.m1.entradas.azeitonas', price: '' },
+  { key: 'menu_items.m1.entradas.caldo_verde', price: '' },
 ];
 
 export const primeiroPrato = [
-  {
-    key: 'menu_items.primeiro_prato.aperol_sprtiz',
-    price: '$20',
-  },
-  {
-    key: 'menu_items.primeiro_prato.dark_n_stormy',
-    price: '$16',
-  },
-  {
-    key: 'menu_items.primeiro_prato.daiquiri',
-    price: '$10',
-  },
-  {
-    key: 'menu_items.primeiro_prato.old_fashioned',
-    price: '$31',
-  },
-  {
-    key: 'menu_items.primeiro_prato.negroni',
-    price: '$26',
-  },
+  { key: 'menu_items.m1.primeiro_prato.bacalhau', price: '' },
+  { key: 'menu_items.m1.primeiro_prato.polvo', price: '' },
+  { key: 'menu_items.m1.primeiro_prato.risotto', price: '' },
+];
+
+export const segundoPrato = [
+  { key: 'menu_items.m1.segundo_prato.bife', price: '' },
+  { key: 'menu_items.m1.segundo_prato.bochechas', price: '' },
+  { key: 'menu_items.m1.segundo_prato.frango', price: '' },
 ];
 
 export const bebidas = [
-  {
-    key: 'menu_items.bebidas.aperol_sprtiz',
-    price: '$20',
-  },
-  {
-    key: 'menu_items.bebidas.dark_n_stormy',
-    price: '$16',
-  },
-  {
-    key: 'menu_items.bebidas.daiquiri',
-    price: '$10',
-  },
-  {
-    key: 'menu_items.bebidas.daiquiri',
-    price: '$10',
-  },
-  {
-    key: 'menu_items.bebidas.old_fashioned',
-    price: '$31',
-  },
-  {
-    key: 'menu_items.bebidas.negroni',
-    price: '$26',
-  },
+  { key: 'menu_items.m1.bebidas.tinto', price: '' },
+  { key: 'menu_items.m1.bebidas.verde', price: '' },
+  { key: 'menu_items.m1.bebidas.agua', price: '' },
+  { key: 'menu_items.m1.bebidas.cafe', price: '' },
 ];
 
 const dataMenuUm = { entradas, segundoPrato, primeiroPrato, bebidas };
