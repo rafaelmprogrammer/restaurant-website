@@ -9,7 +9,23 @@
 
 A responsive, bilingual (Portuguese and English) website for a restaurant, built with React as the **final project of the Front-end module at Tokio School (grade: 96/100)**. Visitors can browse the menu and specialities, see group menus and events, and book a table online.
 
-> **Seda Lounge is a fictional restaurant.** The project was first designed around a real restaurant in Leiria; for the public portfolio version the name, logo and map location were replaced, and a banner on every page says it is a demo. Reservations made on the demo are not real.
+> **Seda Lounge is a fictional restaurant.** The project was first designed around a real restaurant in Leiria; for the public portfolio version the name, logo and map location were replaced (the map now points to a generic spot in Évora), and a banner on every page says it is a demo. Reservations made on the demo are not real.
+
+## 🎥 Demo
+
+![Demo: home page, menu filters in Portuguese and English, specialities, events, and the booking form with validation](docs/restaurant-demo.gif)
+
+*A short tour (personal data in the form is blurred). [Watch it in full quality (MP4)](docs/restaurant-demo.mp4).*
+
+## 📸 Screenshots
+
+| Home | Menu & takeaway |
+|---|---|
+| ![Home page with the demo banner, logo and dish gallery](docs/screenshots/1-home.jpg) | ![Menu with filters for meat, fish, vegetarian, starters and takeaway](docs/screenshots/2-menu.jpg) |
+| **House specialities** | **Events** |
+| ![Specialities page with three signature dishes](docs/screenshots/3-specialities.jpg) | ![Events carousel with Fado Night and Sunday Brunch](docs/screenshots/4-events.jpg) |
+| **Event page** | **Reservations** |
+| ![Fado Night event page](docs/screenshots/5-event-detail.jpg) | ![Booking form with guests, date and time pickers](docs/screenshots/6-reservations.jpg) |
 
 ## 🚀 Features
 

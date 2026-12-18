@@ -317,7 +317,7 @@ function Reservations() {
         <iframe
           className="map-container"
           title={t('find_us')}
-          src="https://maps.google.com/maps?q=39.7436,-8.8071&z=15&output=embed"
+          src="https://maps.google.com/maps?q=38.5714,-7.9087&z=16&output=embed"
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
         ></iframe>
