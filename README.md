@@ -19,6 +19,13 @@ A responsive, bilingual (Portuguese and English) website for a restaurant, built
 * **Responsive layout** for mobile, tablet and desktop.
 * **Location map** using a Google Maps embed (no API key needed).
 
+## 📊 Lighthouse (PageSpeed Insights, 18 Dec 2026)
+
+| | Performance | Accessibility | Best Practices | SEO |
+|---|---|---|---|---|
+| **Mobile** | 98 | 100 | 100 | 100 |
+| **Desktop** | 100 | 100 | 100 | 100 |
+
 ## 💻 Tech stack
 
 | Technology | Purpose |
