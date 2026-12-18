@@ -3,6 +3,7 @@
 [![Build and deploy](https://github.com/rafaelmprogrammer/restaurant-website/actions/workflows/deploy.yml/badge.svg)](https://github.com/rafaelmprogrammer/restaurant-website/actions/workflows/deploy.yml)
 ![React 19](https://img.shields.io/badge/React-19-61DAFB)
 ![React Router 7](https://img.shields.io/badge/React%20Router-7-CA4245)
+[![License: All rights reserved](https://img.shields.io/badge/License-All%20rights%20reserved-lightgrey.svg)](LICENSE)
 
 **Live demo:** https://rafaelmprogrammer.github.io/restaurant-website/
 
@@ -68,6 +69,10 @@ src/
 3. **No API key in the browser:** the Google Maps JavaScript API was replaced by a simple map embed.
 4. **Lighter images:** the background and gallery photos went from about 15 MB to under 1 MB in total.
 5. **Clean build:** every lint warning was fixed, and the build now fails if a new one appears.
+
+## 📄 License
+
+**All rights reserved.** The code is public so it can be read and evaluated (for example, by recruiters), but it may not be copied, modified, reused or submitted as someone else's work without my written permission. See [LICENSE](LICENSE).
 
 ## 🙏 Credits
 
