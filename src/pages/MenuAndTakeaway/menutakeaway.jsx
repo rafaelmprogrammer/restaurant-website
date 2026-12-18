@@ -103,7 +103,9 @@ const MenuAndTakeaway = () => {
 
       {/* Carousel */}
       <div className="app__menu-carousel">
-        <Carousel indicators={false} controls={showControls}>
+        {/* key: changing the filter restarts the carousel on its first slide,
+            otherwise it could stay on a slide that no longer exists and show nothing */}
+        <Carousel key={filtroAtivo} indicators={false} controls={showControls}>
           {pratosEmGrupos.map((grupo, index) => (
             <Carousel.Item key={index}>
               <Container>

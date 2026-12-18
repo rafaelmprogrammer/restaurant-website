@@ -42,7 +42,7 @@ const Footer = () => {
 
       {/*Right section with logo and social media icons*/}
       <div className="app__footer-right">
-        <Link href="/"><img src={images.logo} alt="footer__logo" className="footer-logo"/></Link>
+        <Link to="/"><img src={images.logo} alt="Seda Lounge" className="footer-logo"/></Link>
         <div className="footer__social-icons">
           <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label='Facebook'>
             <FiFacebook />
