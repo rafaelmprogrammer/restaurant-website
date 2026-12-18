@@ -14,7 +14,8 @@ const resources = {
       events: "Events",
       reservations: "Reservations",
       menuTakeaway: "Menu & Takeaway",
-      footerText: "Casulo Lounge. All Rights reserved.",
+      footerText: "Seda Lounge. All Rights reserved.",
+      demoBanner: "Portfolio demo: Seda Lounge is a fictional restaurant. Reservations made here are not real.",
       privacyPolicy: "Privacy Policy",
       legalWarn: "Legal Warning",
       cookiesPolicy: "Cookies Policy",
@@ -60,8 +61,8 @@ const resources = {
       imageSpecialities: "specialitiesEN",
       descriptionWarning: [
         "This website is provided for informational purposes only. The information and content provided herein does not constitute professional advice of any kind.",
-        "• Intellectual Property: All content on this website, including text, images, graphics, logos, icons and code, is the exclusive property of Casulo Lounge or its content providers, and is protected by copyright and other intellectual property laws.",
-        "• Limitation of Liability: Casulo Lounge is not liable for any losses or damages, direct or indirect, resulting from the use or inability to use this website or from reliance on the information contained therein.",
+        "• Intellectual Property: All content on this website, including text, images, graphics, logos, icons and code, is the exclusive property of Seda Lounge or its content providers, and is protected by copyright and other intellectual property laws.",
+        "• Limitation of Liability: Seda Lounge is not liable for any losses or damages, direct or indirect, resulting from the use or inability to use this website or from reliance on the information contained therein.",
         "• Third-Party Content: This website may contain links to third-party websites. These links are provided for convenience only and do not imply any endorsement or responsibility for the content of those websites. We have no control over the content or privacy practices of third-party websites.",
         "• Changes to Legal Notice: We reserve the right to change this legal notice at any time without prior notice. We recommend that you review this page periodically to stay informed about our policies."
       ],
@@ -249,13 +250,13 @@ const resources = {
               "",
               "Interpretation",
               "For the purposes of this Privacy Policy:",
-              "• Company (referred to as \"the Company\", \"We\", \"Us\" or \"Our\") refers to Casulo Lounge.",
+              "• Company (referred to as \"the Company\", \"We\", \"Us\" or \"Our\") refers to Seda Lounge.",
               "• Cookies are small files placed on Your computer, mobile device or any other device by a website.",
               "• Country refers to: Portugal",
               "• Device means any device that can access the Service such as a computer, a cellphone or a digital tablet.",
               "• Personal Data is any information that relates to an identified or identifiable individual.",
               "• Service refers to the Website.",
-              "• Website refers to Casulo Lounge, accessible from localhost.",
+              "• Website refers to Seda Lounge, accessible from localhost.",
               "• You means the individual accessing or using the Service, or the company or other legal entity on behalf of which such individual is accessing or using the Service, as applicable."
             ]
           },
@@ -327,7 +328,7 @@ const resources = {
             title: "Contact Us",
             description: [
               "If you have any questions about this Privacy Policy, you can contact us:",
-              "• By email: testcasulo@gmail.com",
+              "• By email: reservas@sedalounge.example",
               "• By phone number: 999999999"
             ]
           }
@@ -375,7 +376,7 @@ const resources = {
             title: "Contact Us",
             description: [
               "If you have any questions about this Cookies Policy, you can contact us:",
-              "• By email: testcasulo@gmail.com",
+              "• By email: reservas@sedalounge.example",
               "• By phone number: 999999999",
             ]
           },
@@ -393,7 +394,8 @@ const resources = {
       events: "Eventos",
       reservations: "Reservas",
       menuTakeaway: "Menu & Takeaway",
-      footerText: "Casulo Lounge. Todos os direitos reservados.",
+      footerText: "Seda Lounge. Todos os direitos reservados.",
+      demoBanner: "Demonstração de portfólio: o Seda Lounge é um restaurante fictício. As reservas feitas aqui não são reais.",
       privacyPolicy: "Política de Privacidade",
       legalWarn: "Aviso Legal",
       cookiesPolicy: "Política de Cookies",
@@ -439,8 +441,8 @@ const resources = {
       imageSpecialities: "specialitiesPT",
       descriptionWarning: [
         "Este website é fornecido apenas para fins informativos. As informações e os conteúdos aqui disponibilizados não constituem aconselhamento profissional de qualquer tipo.",
-        "• Propriedade Intelectual: Todo o conteúdo presente neste website, incluindo textos, imagens, gráficos, logotipos, ícones e código, é propriedade exclusiva do Casulo Lounge ou dos seus fornecedores de conteúdo, e está protegido por leis de direitos de autor e outras leis de propriedade intelectual.",
-        "• Limitação de Responsabilidade: O Casulo Lounge não se responsabiliza por quaisquer perdas ou danos, diretos ou indiretos, resultantes do uso ou da incapacidade de usar este website ou da confiança na informação nele contida.",
+        "• Propriedade Intelectual: Todo o conteúdo presente neste website, incluindo textos, imagens, gráficos, logotipos, ícones e código, é propriedade exclusiva do Seda Lounge ou dos seus fornecedores de conteúdo, e está protegido por leis de direitos de autor e outras leis de propriedade intelectual.",
+        "• Limitação de Responsabilidade: O Seda Lounge não se responsabiliza por quaisquer perdas ou danos, diretos ou indiretos, resultantes do uso ou da incapacidade de usar este website ou da confiança na informação nele contida.",
         "• Conteúdo de Terceiros: Este website pode conter links para sites de terceiros. Estes links são fornecidos apenas para conveniência e não implicam qualquer endosso ou responsabilidade pelo conteúdo desses sites. Não temos controlo sobre o conteúdo ou as práticas de privacidade de sites de terceiros.",
         "• Alterações ao Aviso Legal: Reservamo-nos o direito de alterar este aviso legal a qualquer momento, sem aviso prévio. Recomendamos que reveja esta página periodicamente para se manter informado sobre as nossas políticas."
       ],
@@ -629,13 +631,13 @@ const resources = {
               "",
               "Interpretação",
               "Para efeitos desta Política de Privacidade:",
-              "• Empresa: (referida como \"a Empresa\", \"Nós\", \"Nosso\") refere-se a Casulo Lounge.",
+              "• Empresa: (referida como \"a Empresa\", \"Nós\", \"Nosso\") refere-se a Seda Lounge.",
               "• Cookies: são pequenos ficheiros que são colocados no seu computador, dispositivo móvel ou qualquer outro dispositivo por um website.",
               "• País: refere-se a: Portugal",
               "• Dispositivo: significa qualquer dispositivo que possa aceder ao Serviço, como um computador, um telemóvel ou um tablet digital.",
               "• Dados Pessoais: é qualquer informação que se relaciona com um indivíduo identificado ou identificável.",
               "• Serviço: refere-se ao Website.",
-              "• Website: refere-se a Casulo Lounge, acessível a partir de localhost.",
+              "• Website: refere-se a Seda Lounge, acessível a partir de localhost.",
               "• Você: significa o indivíduo que acede ou usa o Serviço, ou a empresa ou outra entidade legal em nome da qual essa pessoa está a aceder ou usar o Serviço, conforme aplicável.",
             ]
           },
@@ -707,7 +709,7 @@ const resources = {
             title: "Contactos",
             description: [
               "Se tiver alguma dúvida sobre esta Política de Privacidade, pode contactar-nos:",
-              "• Por email: testcasulo@gmail.com",
+              "• Por email: reservas@sedalounge.example",
               "• Por número de telefone: 999999999",
             ]
           }
@@ -754,7 +756,7 @@ const resources = {
           title: "Contactos",
           description: [
             "Se tiver alguma dúvida ou questão sobre esta Política de Cookies, por favor, não hesite em contactar-nos:",
-            "• Por email: testcasulo@gmail.com",
+            "• Por email: reservas@sedalounge.example",
             "• Por telefone: 999999999",
           ]
         },

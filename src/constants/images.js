@@ -1,6 +1,6 @@
 /*Centralise the import of all images*/
 
-import bg from '../assets/bg.png';
+import bg from '../assets/bg.jpg';
 import gallery01 from '../assets/gallery01.png';
 import gallery02 from '../assets/gallery02.jpg';
 import gallery03 from '../assets/gallery03.jpg';
@@ -15,7 +15,7 @@ import specialitiesPT from '../assets/specialitiesPT.png';
 import specialitiesEN from '../assets/specialitiesEN.png'
 
 
-export default {
+const images = {
   bg,
   gallery01,
   gallery02,
@@ -30,3 +30,5 @@ export default {
   specialitiesPT,
   specialitiesEN
 };
+
+export default images;

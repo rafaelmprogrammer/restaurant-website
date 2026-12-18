@@ -7,13 +7,13 @@ export const policySections = [
       '',
       'Interpretação',
       'Para efeitos desta Política de Privacidade:',
-      '• Empresa: (referida como "a Empresa", "Nós", "Nosso") refere-se a Casulo Lounge.',
+      '• Empresa: (referida como "a Empresa", "Nós", "Nosso") refere-se a Seda Lounge.',
       '• Cookies: são pequenos ficheiros que são colocados no seu computador, dispositivo móvel ou qualquer outro dispositivo por um website.',
       '• País: refere-se a: Portugal',
       '• Dispositivo: significa qualquer dispositivo que possa aceder ao Serviço, como um computador, um telemóvel ou um tablet digital.',
       '• Dados Pessoais: é qualquer informação que se relaciona com um indivíduo identificado ou identificável.',
       '• Serviço: refere-se ao Website.',
-      '• Website: refere-se a Casulo Lounge, acessível a partir de localhost.',
+      '• Website: refere-se a Seda Lounge, acessível a partir de localhost.',
       '• Você: significa o indivíduo que acede ou usa o Serviço, ou a empresa ou outra entidade legal em nome da qual essa pessoa está a aceder ou usar o Serviço, conforme aplicável.',
     ]
   },
@@ -91,7 +91,7 @@ export const policySections = [
     icon: 'box-icon',
     description: [
       'Se tiver alguma dúvida sobre esta Política de Privacidade, pode contactar-nos:',
-      '• Por email: testcasulo@gmail.com',
+      '• Por email: reservas@sedalounge.example',
       '• Por número de telefone: 999999999',
     ]
   },

@@ -6,6 +6,7 @@ import '../src/styles/index.css';
 import Navbar from './components/Navbar/Navbar';
 import Footer from './components/Footer/Footer';
 import CookieConsent from './components/CookiesConsent/CookieConsent';
+import DemoBanner from './components/DemoBanner/DemoBanner';
 
 // Import page components
 import Home from './pages/Home/Home';
@@ -28,7 +29,9 @@ import CookiesPolicy from './pages/CookiesPolicy/cookiespolicy';
 const App = () => (
   // The main page container
   <div className="page-container">
-    <Router>
+    {/* basename lets the app run under /restaurant-website/ on GitHub Pages */}
+    <Router basename={process.env.PUBLIC_URL}>
+      <DemoBanner />
       <Navbar />
       <main className="app__content">
         {/* Defines the application's routes */}

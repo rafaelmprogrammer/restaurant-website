@@ -94,4 +94,6 @@ export const bebidas = [
   },
 ];
 
-export default { entradas, segundoPrato, primeiroPrato, bebidas };
+const dataMenuDois = { entradas, segundoPrato, primeiroPrato, bebidas };
+
+export default dataMenuDois;

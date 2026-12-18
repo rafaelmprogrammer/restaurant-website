@@ -1,110 +1,72 @@
-# Casulo Lounge - Website
+# 🍽️ Seda Lounge: Restaurant Website
 
-Este é o website oficial do restaurante Casulo Lounge, desenvolvido em React. Permite aos utilizadores consultar menus, especialidades, eventos, efetuar reservas online e muito mais.
+[![Build and deploy](https://github.com/rafaelmprogrammer/restaurant-website/actions/workflows/deploy.yml/badge.svg)](https://github.com/rafaelmprogrammer/restaurant-website/actions/workflows/deploy.yml)
+![React 19](https://img.shields.io/badge/React-19-61DAFB)
+![React Router 7](https://img.shields.io/badge/React%20Router-7-CA4245)
 
-## Índice
+**Live demo:** https://rafaelmprogrammer.github.io/restaurant-website/
 
-- [Sobre](#sobre)
-- [Funcionalidades](#funcionalidades)
-- [Tecnologias Utilizadas](#tecnologias-utilizadas)
-- [Setup e Configuração](#setup-e-configuração)
-  - [Requisitos do Ambiente](#requisitos-do-ambiente)
-  - [Como Executar o Projeto](#como-executar-o-projeto)
-  - [Variáveis de Ambiente](#variáveis-de-ambiente)
-- [Estrutura de Pastas](#estrutura-de-pastas)
-- [Internacionalização](#internacionalização)
-- [Licença](#licença)
-- [Contacto](#contacto)
+A responsive, bilingual (Portuguese and English) website for a restaurant, built with React as the **final project of the Front-end module at Tokio School (grade: 96/100)**. Visitors can browse the menu and specialities, see group menus and events, and book a table online.
 
----
+> **Seda Lounge is a fictional restaurant.** The project was first designed around a real restaurant in Leiria; for the public portfolio version the name, logo and map location were replaced, and a banner on every page says it is a demo. Reservations made on the demo are not real.
 
-## Sobre
+## 🚀 Features
 
-Este projeto visa proporcionar uma experiência digital moderna para os clientes do Casulo Lounge, permitindo reservas online, consulta de menus e informações sobre eventos.
+* **Online reservations:** date picker, time slots, form validation (required fields, 9-digit phone number) and a daily booking limit; the form is sent with Formspree.
+* **Menu & takeaway, specialities, group menus and events,** each with its own page and detail views.
+* **Portuguese and English** with `react-i18next`; the language can be switched from the navigation bar.
+* **Cookie consent** and pages for the privacy policy, cookies policy and legal notice (GDPR).
+* **Responsive layout** for mobile, tablet and desktop.
+* **Location map** using a Google Maps embed (no API key needed).
 
-## Funcionalidades
+## 💻 Tech stack
 
-- Consulta de menus e especialidades
-- Reservas online com validação e limite diário
-- Visualização de localização no Google Maps
-- Suporte a múltiplos idiomas (Português e Inglês)
-- Consentimento de cookies
-- Responsivo para dispositivos móveis
+| Technology | Purpose |
+|---|---|
+| **React 19** | User interface |
+| **React Router 7** | Client-side routing |
+| **React Bootstrap / Bootstrap 5** | Layout and components |
+| **react-i18next** | Portuguese and English translations |
+| **react-calendar**, **react-phone-input-2** | Reservation form |
+| **Formspree** | Sending the reservation form |
+| **GitHub Actions + GitHub Pages** | Build and publish on every push |
 
-## Tecnologias Utilizadas
+## ▶️ Run it locally
 
-- [React](https://react.dev/)
-- [React Router](https://reactrouter.com/)
-- [react-i18next](https://react.i18next.com/) (internacionalização)
-- [React Bootstrap](https://react-bootstrap.github.io/)
-- [Google Maps JavaScript API](https://developers.google.com/maps/documentation/javascript)
-- [Formspree](https://formspree.io/) (envio de formulários)
-- CSS personalizado
+You need **Node.js 18 or newer**.
 
-## Setup e Configuração
-
-### Requisitos do Ambiente
-
-- Node.js (v16 ou superior)
-- npm (Node Package Manager)
-- Editor de código (ex: VS Code)
-- Git (opcional)
-
-### Como Executar o Projeto
-
-1. **Clonar o repositório**
-   ```bash
-   git clone https://github.com/teu-utilizador/casulo-lounge.git
-   cd casulo-lounge
-   ```
-
-2. **Instalar as dependências**
-   ```bash
-   npm install
-   ```
-
-3. **Configurar variáveis de ambiente**
-   - Cria um ficheiro `.env` na raiz do projeto com a tua chave da API do Google Maps:
-     ```
-     REACT_APP_GOOGLE_MAPS_API_KEY=a_tua_chave_google_maps
-     ```
-
-4. **Iniciar o servidor de desenvolvimento**
-   ```bash
-   npm start
-   ```
-   O site ficará disponível em [http://localhost:3000](http://localhost:3000).
-
-### Variáveis de Ambiente
-
-- `REACT_APP_GOOGLE_MAPS_API_KEY`: Chave da API do Google Maps.
-
-> **Nota:** Nunca partilhes o ficheiro `.env` publicamente.
-
-## Estrutura de Pastas
-
+```bash
+npm install
+npm start          # http://localhost:3000/restaurant-website
+npm run build      # production build in the build/ folder
 ```
+
+## 📂 Project structure
+
+```text
 src/
-  components/      # Componentes reutilizáveis (Navbar, Footer, etc.)
-  pages/           # Páginas principais (reservas, eventos, etc.)
-  i18n.js          # Configuração de internacionalização
-  App.js           # Componente principal
-  index.js         # Ponto de entrada da aplicação
-public/
-  index.html
-.env               # Variáveis de ambiente (não incluído no repositório)
+├── assets/          # Images and logo
+├── components/      # Navbar, Footer, CookieConsent, DemoBanner, MenuItem, SubHeading
+├── constants/       # Central imports for images and data
+├── pages/           # One folder per page (Home, Reservas, Eventos, menus, legal pages...)
+├── styles/          # Global CSS: variables, layout, typography, utilities
+├── i18n.js          # Portuguese and English texts
+└── App.js           # Routes
 ```
 
-## Internacionalização
+## ✨ Improvements after grading
 
-O site suporta Português e Inglês. O utilizador pode alternar entre idiomas na barra de navegação. As traduções são geridas com `react-i18next`.
+1. **Published online** with GitHub Pages, built automatically by GitHub Actions on every push.
+2. **Fictional brand** (name, logo, map location) and a demo banner, so the site cannot be mistaken for a real restaurant.
+3. **No API key in the browser:** the Google Maps JavaScript API was replaced by a simple map embed.
+4. **Lighter images:** the background and gallery photos went from about 15 MB to under 1 MB in total.
+5. **Clean build:** every lint warning was fixed, and the build now fails if a new one appears.
 
-## Licença
+## 🙏 Credits
 
-Este projeto é apenas para fins educativos e não deve ser utilizado para fins comerciais sem autorização.
+* **Developer:** Rafael Matos
+* **Academic context:** final project of the Front-end module at Tokio School.
+* **Design base:** the layout started from the free *Gericht* restaurant template (JavaScript Mastery) and was rebuilt and extended with new pages, reservations, translations and legal pages.
+* **Photos:** used for study purposes only.
 
-## Contacto
-
-Para dúvidas ou sugestões, contacta: [rafaelmatos.programmer@gmail.com](mailto:rafaelmatos.programmer@gmail.com)
-
----
+This is a non-commercial study project.

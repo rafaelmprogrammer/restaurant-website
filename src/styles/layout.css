@@ -27,7 +27,7 @@ body,
 
 /* Application background */
 .app__bg {
-  background: url('../assets/bg.png');
+  background: url('../assets/bg.jpg');
   background-position: center;
   background-size: cover;
   background-repeat: repeat;

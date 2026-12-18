@@ -1,0 +1,9 @@
+.demo-banner {
+  background-color: #dcca87;
+  color: #0c0c0c;
+  font-family: var(--font-alt, 'Open Sans', sans-serif);
+  font-size: 0.9rem;
+  line-height: 1.4;
+  text-align: center;
+  padding: 0.5rem 1rem;
+}

@@ -1,5 +1,4 @@
-import React, { useState, useEffect } from 'react';
-import { useParams } from 'react-router-dom';
+import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import SubHeading from '../../components/SubHeading/SubHeading.jsx';
 import Calendar from 'react-calendar';
@@ -47,48 +46,7 @@ function Reservations() {
 
   const [message, setMessage] = useState('');
   const [isError, setIsError] = useState(false);
-  const [dailyReservations, setDailyReservations] = useState(0);
 
-  //Load the daily reservation count from localStorage
-  useEffect(() => {
-    const today = new Date().toLocaleDateString('pt-PT');
-    const storedReservations = JSON.parse(localStorage.getItem('dailyReservations')) || {};
-    const count = storedReservations[today] || 0;
-    setDailyReservations(count);
-  }, []);
-
-  //Logic for loading the Google Maps script and initialising the map
-  useEffect(() => {
-    const loadGoogleMapsScript = () => {
-      const script = document.createElement('script');
-      const apiKey =process.env.REACT_APP_GOOGLE_MAPS_API_KEY;
-      script.src = `https://maps.googleapis.com/maps/api/js?key=${apiKey}&callback=initMap`;
-      script.async = true;
-      script.defer = true;
-      document.head.appendChild(script);
-    };
-
-    window.initMap = () => {
-      const restaurantLocation = { lat: 39.7388861245753, lng: -8.802868330792872 };
-      const mapOptions = {
-        zoom: 15,
-        center: restaurantLocation,
-        gestureHandling: 'cooperative',
-      };
-      const map = new window.google.maps.Map(document.getElementById('map'), mapOptions);
-      new window.google.maps.Marker({
-        position: restaurantLocation,
-        map: map,
-        title: 'Casulo Lounge',
-      });
-    };
-
-    loadGoogleMapsScript();
-    
-    return () => {
-      delete window.initMap;
-    };
-  }, []);
 
   const showFeedbackMessage = (text, isError) => {
     setMessage(text);
@@ -176,9 +134,6 @@ function Reservations() {
       
       storedReservations[selectedDateString] = (storedReservations[selectedDateString] || 0) + 1;
       localStorage.setItem('dailyReservations', JSON.stringify(storedReservations));
-      
-      // Since the state tracks the current day, it's safer to not update it here
-      // setDailyReservations(prev => prev + 1);
       
       setFormData({
         prefix: '',
@@ -358,7 +313,14 @@ function Reservations() {
       </div>
       {/*Map*/}
       <div className="app__map">
-        <div id="map" className="map-container"></div>
+        {/* Embedded Google map: no API key needed */}
+        <iframe
+          className="map-container"
+          title={t('find_us')}
+          src="https://maps.google.com/maps?q=39.7436,-8.8071&z=15&output=embed"
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+        ></iframe>
       </div>
     </div>
   );

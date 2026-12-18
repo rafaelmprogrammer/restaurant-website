@@ -1,10 +1,7 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
 import SubHeading from '../../components/SubHeading/SubHeading.jsx'; 
-import images from '../../constants/images.js';
 
-//Import data
-import policySections from '../../pages/PrivacyPolicy/dataPrivacyPolicy.js'; 
 
 //Import CSS for the privacy policy page
 import './privacypolicy.css';
